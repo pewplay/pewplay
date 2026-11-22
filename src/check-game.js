@@ -35,6 +35,8 @@ else {
   const g = normalizeGame(raw, { slug: path.basename(dir) });
   ok.push(`game.json: "${g.title}" · ${g.category}${g.draft ? ' · bozza' : ''}`);
   if (g.draft) warnings.push('"draft": true → il gioco NON va sul sito pubblico anche se è su main');
+  const repoName = (process.env.GITHUB_REPOSITORY || '').split('/')[1] || path.basename(path.resolve(dir));
+  if (repoName !== repoName.toLowerCase()) warnings.push(`il nome del repo "${repoName}" ha lettere maiuscole: l'indirizzo sarà comunque /${repoName.toLowerCase()}/, ma conviene rinominare il repo tutto in minuscolo`);
   // Contenuti consigliati: più testo utile = pagina migliore per Google e per i giocatori
   const missingContent = [
     !g.about && '"about"', !g.howToPlay && '"howToPlay"', !g.controls.length && '"controls"', !g.tips.length && '"tips"', !g.faq.length && '"faq"',

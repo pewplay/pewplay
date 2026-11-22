@@ -4,9 +4,10 @@ import { esc, shortHash } from './util.js';
 
 export function sitemapXml(site, games) {
   const today = new Date().toISOString().slice(0, 10);
+  // lastmod solo quando è una data vera: se cambia a ogni build Google smette di fidarsi.
   const entry = (urlPath, lastmod, images = []) => `  <url>
-    <loc>${esc(site.baseUrl + urlPath)}</loc>
-    <lastmod>${lastmod}</lastmod>${images.map(img => `
+    <loc>${esc(site.baseUrl + urlPath)}</loc>${lastmod ? `
+    <lastmod>${lastmod}</lastmod>` : ''}${images.map(img => `
     <image:image><image:loc>${esc(site.baseUrl + img)}</image:loc></image:image>`).join('')}
   </url>`;
   const day = g => (g.updatedAt || today).slice(0, 10);
@@ -17,17 +18,16 @@ ${entry('/', newest(games))}
 ${(site.categories || []).length ? entry('/categories/', newest(games)) : ''}
 ${(site.categories || []).map(c => entry(`/${c.slug}/`, newest(c.games))).join('\n')}
 ${games.map(g => entry(`/${g.slug}/`, day(g), [g.images.cover.webp[1280], g.images.preview.webp[512], ...g.images.shots.map(s => s.full)])).join('\n')}
-${entry('/about/', today)}
-${entry('/contact/', today)}
-${entry('/terms-of-service/', today)}
-${entry('/privacy-policy/', site.config.privacy.updated)}
+${entry('/about/')}
+${entry('/contact/')}
+${entry('/terms-of-service/', site.config.termsUpdated)}
 </urlset>
 `;
 }
 
 /** Tutti gli URL pubblici del sito (per IndexNow). */
 export function siteUrls(site, games) {
-  return ['/', ...((site.categories || []).length ? ['/categories/'] : []), ...(site.categories || []).map(c => `/${c.slug}/`), ...games.map(g => `/${g.slug}/`), '/about/', '/contact/', '/terms-of-service/', '/privacy-policy/']
+  return ['/', ...((site.categories || []).length ? ['/categories/'] : []), ...(site.categories || []).map(c => `/${c.slug}/`), ...games.map(g => `/${g.slug}/`), '/about/', '/contact/', '/terms-of-service/']
     .map(p => site.baseUrl + p);
 }
 
@@ -98,6 +98,10 @@ export function headersFile(site) {
     '/:game/play/*',
     '  X-Robots-Tag: noindex',
     '',
+
+    // Cloudflare pubblica il sito anche su <progetto>.pages.dev: è una copia identica
+    // di www.pewplay.com e non deve finire su Google.
+    ...(!site.isPreview ? [`https://${site.config.cloudflare.pagesProject}.pages.dev/*`, '  X-Robots-Tag: noindex, nofollow', ''] : []),
 
     '/assets/*',
     '  Cache-Control: public, max-age=31536000, immutable',

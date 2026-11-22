@@ -99,10 +99,28 @@ async function main() {
     for (const f of failures) warn(`${f.slug} non scaricato`, `${f.message}. Non compare in questa anteprima; rilancia la build.`);
   }
 
+  // Indirizzi sempre in minuscolo: il repo "Pac-Man" diventa /pac-man/.
+  // Il vecchio indirizzo con le maiuscole resta come pagina di reindirizzamento (vedi passo 3).
+  const seen = new Set();
+  sources = sources.filter(src => {
+    const lower = src.slug.toLowerCase();
+    if (seen.has(lower)) {
+      warn(`${src.slug} ignorato`, `esiste già un gioco con indirizzo /${lower}/ (i nomi dei repo differiscono solo per maiuscole)`);
+      return false;
+    }
+    seen.add(lower);
+    if (lower !== src.slug) {
+      src.legacySlug = src.slug;
+      src.slug = lower;
+    }
+    return true;
+  });
+
   if (opt.only) {
-    const missing = opt.only.filter(slug => !sources.some(s => s.slug === slug));
+    const only = opt.only.map(s => s.toLowerCase());
+    const missing = only.filter(slug => !sources.some(s => s.slug === slug));
     for (const slug of missing) warn(`--only ${slug}`, 'nessun gioco con questo nome');
-    sources = sources.filter(s => opt.only.includes(s.slug));
+    sources = sources.filter(s => only.includes(s.slug));
   }
   info(`   ${sources.length} gioc${sources.length === 1 ? 'o' : 'hi'} da preparare`);
 
@@ -206,6 +224,22 @@ async function main() {
   for (const game of games) {
     writeFile(path.join(opt.outDir, game.slug, 'index.html'), renderGame(site, game, relatedFor(game, games, config.build.relatedGames)));
   }
+  // Vecchi indirizzi con le maiuscole (es. /Pac-Man/) → redirect al nuovo in minuscolo.
+  // Su un disco che non distingue maiuscole/minuscole (Windows, macOS) la cartella sarebbe
+  // la stessa del gioco: in quel caso il redirect non viene scritto (online la build gira su Linux).
+  const published = new Set(games.map(g => g.slug));
+  let legacyCount = 0;
+  for (const src of sources) {
+    if (!src.legacySlug || !published.has(src.slug)) continue;
+    if (fs.existsSync(path.join(opt.outDir, src.legacySlug))) {
+      info(`   (redirect /${src.legacySlug}/ non scritto: questo disco non distingue maiuscole e minuscole)`);
+      continue;
+    }
+    writeFile(path.join(opt.outDir, src.legacySlug, 'index.html'), legacyRedirectHtml(site, `/${src.slug}/`));
+    writeFile(path.join(opt.outDir, src.legacySlug, 'play', 'index.html'), legacyRedirectHtml(site, `/${src.slug}/play/`));
+    legacyCount++;
+  }
+  if (legacyCount) info(`   ${legacyCount} vecchi indirizzi con maiuscole reindirizzati alla versione in minuscolo`);
   writeFile(path.join(opt.outDir, '404.html'), renderNotFound(site, games.slice(0, 6)));
   info(`   home, about, contact, terms, privacy, 404, elenco categorie, ${site.categories.length} pagin${site.categories.length === 1 ? 'a' : 'e'} categoria + ${games.length} pagin${games.length === 1 ? 'a' : 'e'} gioco`);
 
@@ -324,6 +358,23 @@ async function prepareGame(src, row, site, opt) {
  * Copia il font Outfit (pacchetto npm @fontsource-variable/outfit) in dist/assets/fonts
  * e ritorna la regola @font-face. Se il pacchetto manca si usano i font di sistema (avviso).
  */
+/** Pagina che sposta subito al nuovo indirizzo (Google la tratta come un redirect permanente). */
+function legacyRedirectHtml(site, target) {
+  const url = site.baseUrl + target;
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved</title>
+<link rel="canonical" href="${url}">
+<meta http-equiv="refresh" content="0; url=${target}">
+<script>location.replace(${JSON.stringify(target)} + location.search + location.hash)</script>
+</head>
+<body><p>This page has moved: <a href="${target}">${url}</a></p></body>
+</html>
+`;
+}
+
 function installFont(outDir) {
   const dir = path.join(ROOT, 'node_modules', '@fontsource-variable', 'outfit', 'files');
   const file = fs.existsSync(dir) && fs.readdirSync(dir).find(f => /latin-wght-normal\.woff2$/.test(f) && !/ext/.test(f));

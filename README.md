@@ -26,7 +26,7 @@ Vale per **tutti** i repo, sia `pewplay` (il sito) sia i giochi:
 ## Flusso di lavoro
 
 ### Nuovo gioco
-1. **Use this template** sul repo `pewplay-game-template` → crea il repo nell'organizzazione. Il nome del repo diventa l'URL: `space-invaders` → `pewplay.com/space-invaders/`.
+1. **Use this template** sul repo `pewplay-game-template` → crea il repo nell'organizzazione. Il nome del repo diventa l'URL: `space-invaders` → `pewplay.com/space-invaders/`. Usa solo **minuscole** e trattini: l'indirizzo viene comunque messo in minuscolo (`Pac-Man` → `/pac-man/`, con redirect dal vecchio `/Pac-Man/`).
 2. Crea il branch `preview` e lavora lì. Ogni push aggiorna l'anteprima; nel riepilogo della GitHub Action del gioco trovi il link diretto.
 3. Quando è pronto: togli `"draft": true` da `game.json` e fai il merge di `preview` in `main` → online.
 
