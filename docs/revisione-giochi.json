@@ -58,9 +58,9 @@
    "kind": "special",
    "why": "riscrivere da zero (originale di Gabriele Cirulli)",
    "multiplayer": false,
-   "status": "in-progress",
-   "licenses_done": false,
-   "notes": ""
+   "status": "done",
+   "licenses_done": true,
+   "notes": "Riscritto da zero (codice, grafica navy/gradiente, suoni generati), undo di una mossa, timer con record di tempo, pausa; non salva la partita in corso (lo fa 2048-with-save). Licenze PewPlay."
   },
   {
    "repo": "2048-with-save",
