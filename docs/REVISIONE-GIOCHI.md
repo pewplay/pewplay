@@ -1,0 +1,117 @@
+# Revisione di tutti i giochi PewPlay — manuale per ogni esecuzione
+
+Questo file guida l'attività programmata che sistema i giochi **a gruppi**. Ogni esecuzione parte
+senza memoria delle precedenti: legge questo manuale e `docs/revisione-giochi.json` (branch `preview`
+del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e aggiorna il file di stato.
+
+## Obiettivo (richiesto dal proprietario)
+
+1. **Tutto deve essere di PewPlay**: codice, grafica, suoni, font e testi originali. Niente che richieda
+   di citare qualcun altro. Se un gioco o un suo pezzo viene da terzi (anche con licenza libera), si
+   **riscrive da zero** — non si cita.
+2. **Ogni gioco ha un aspetto suo**: palette, forme, tipografia (solo font di sistema o disegnati in
+   codice), menu e schermate proprie, coerenti con lo stile PewPlay (pulito, moderno, angoli
+   arrotondati, contrasto buono, accento viola `#7C5CFC` usato con misura). Niente look "generato tutti
+   uguali": molti giochi condividono `art.js` con gli stessi gradienti/ombre — va personalizzato.
+3. **Usabilità**: comandi da tastiera, mouse e touch (Pointer Events, bersagli ≥ 44 px), pausa con
+   `visibilitychange`, schermate di inizio / pausa / fine dentro la pagina, nessun `alert()`. Spazio e
+   frecce non devono attivare pulsanti dell'interfaccia del gioco (usa `preventDefault` e togli il focus
+   dai pulsanti dopo il clic).
+4. **Multiplayer** dove ha senso (campo `"multiplayer": true` nel file di stato): online con il modulo
+   comune di `pewplay-game-template@preview` → cartella `multiplayer/` (lobby pronta
+   `PewPlayLobby.open`, stanza con codice, partita pubblica in coda, **nessuna chat**). Il gioco resta
+   giocabile offline. Leggi `multiplayer/README.md` del template.
+5. **SEO**: NON cambiare il nome del repo (= indirizzo) né il `title` se il gioco resta lo stesso.
+   Aggiorna `description`, `about`, `howToPlay`, `controls`, `tips`, `faq` perché descrivano il gioco
+   com'è dopo le modifiche (in inglese, regole del README del template). Multiplayer: `"playMode":
+   "Both"` (o `"MultiPlayer"`), tag `"multiplayer"`, una FAQ sul gioco online.
+
+## Regole fisse
+
+- Lavora **solo sul branch `preview`** di ogni repo (crealo da `main` se manca). **Mai** push su `main`,
+  mai force push, mai cancellare branch o repo. Il merge su `main` lo decide il proprietario alla fine.
+- Commit con autore e committer `PewPlay <contact@pewplay.com>`
+  (`git config user.name PewPlay; git config user.email contact@pewplay.com`). **Nessuna** riga
+  `Co-Authored-By` o firma di Claude nei messaggi. Messaggi in italiano. Aggiungi `[skip ci]` ai commit
+  dei giochi (il sito di anteprima si ricostruisce una volta alla fine dell'esecuzione).
+- Per scrivere in un repo: `add_repo` con `access: "push"`, poi clona come indicato dalla risposta.
+- Mai chat o testo libero tra giocatori. Mai richieste di rete esterne (eccezione: SDK Firebase da
+  gstatic.com solo nel multiplayer). Niente moduli ES: script classici, il gioco deve aprirsi anche
+  con doppio clic da `index.html`.
+- Non mettere segreti nei repo. La config web Firebase in `multiplayer/firebase-config.js` non è un
+  segreto.
+
+## Cosa fare per tipo (`kind` nel file di stato)
+
+### `original` — gioco originale PewPlay
+1. Restyling grafico proprio (vedi Obiettivo 2) e correzioni di usabilità/bug che trovi giocando.
+2. Se `licenses_done` è `false`: copia `LICENSE` e `LICENSE-ASSETS` dal template, scrivi `CREDITS.md`
+   e `README.md` come in `tools/apply-ownership.py` (`build_files`), oppure usa quella funzione.
+3. Multiplayer se `multiplayer: true`.
+4. Rifai `cover.png` (1280×720), `preview.png` (512×512) e gli screenshot (1280×720) se l'aspetto è
+   cambiato: catturali dal gioco vero (Playwright + `/usr/bin/google-chrome`).
+
+### `original-pieces` — originale con un pezzo di terzi
+- `capitals-quiz`, `flag-quiz`: togli `flags/` (flag-icons, MIT) e disegna le bandiere in codice
+  (geometrie semplici: bande, croci, cerchi, stelle) per tutti i paesi usati; se una bandiera è troppo
+  complessa, togli quel paese dal quiz.
+- `letter-grid`, `word-hive`, `word-ladder`, `word-scramble`: il dizionario viene da hunspell (richiede
+  attribuzione). Sostituiscilo con un elenco che non richieda crediti, costruito da te (parole inglesi
+  comuni) — mantieni il formato di `dict.js`. Niente nomi propri né parole volgari.
+- Poi come `original`.
+
+### `rewrite` — derivato da terzi o senza fonte
+Riscrivi **da zero**: nuovo `index.html`, `style.css`, `game.js` e grafica/suoni generati in codice.
+**Non** copiare né parafrasare il codice originale riga per riga: leggi il `game.json` e gioca
+l'originale per capire regole e sensazione, poi scrivi una tua implementazione. Le meccaniche di gioco si
+possono tenere; codice, immagini, suoni, testi e nomi di personaggi no. Cancella tutti i file del
+vecchio gioco (comprese le cartelle `assets/`, `js/`, font, `PEWPLAY-ADAPTATION.md`, vecchie LICENSE di
+terzi). Poi licenze PewPlay + `CREDITS.md` + `README.md` come per gli originali, e rifai cover,
+preview e screenshot. Mantieni `title` e slug; aggiorna i testi di `game.json`.
+
+### `special`
+- `ping-pong-multiplayer`: riscrivi un ping pong originale con modalità contro il computer, 2 giocatori
+  sullo stesso schermo e **online** con il modulo comune (codice + partita pubblica). Host autoritativo
+  per palla e punteggio, 15–20 aggiornamenti/s con interpolazione. Togli il vecchio Firebase
+  `ping-pong-masone`. Il vecchio "due schermi affiancati" può restare come idea solo se lo rifai tu.
+- `dino`: riscrivi codice e grafica (niente sprite né codice Chromium): un runner a scorrimento con un
+  dinosauro disegnato da te, stile proprio. Stesso slug `dino`, titolo "T-Rex Dino", stessi comandi.
+- `Pac-Man`: gioco a labirinto **originale**, titolo **"Maze Muncher"**, personaggi, labirinti, suoni e
+  nomi nuovi (niente "Pac", niente fantasmi con i nomi/colori dell'originale, niente frutti dell'arcade).
+  Il repo va rinominato in `maze-muncher` **dal proprietario** (da qui non si può): annotalo in `notes`.
+  Nel repo `pewplay` su `preview` aggiungi a `public/_redirects`:
+  `/pac-man/* /maze-muncher/:splat 301` e `/Pac-Man/* /maze-muncher/:splat 301`.
+- `solitario-google`: su `preview` metti `"draft": true` in `game.json` e lascia il resto (codice di
+  Google: non va più pubblicato). In `pewplay/public/_redirects` su `preview`:
+  `/solitario-google/* /solitario/ 301`. Annota in `notes` che il repo può essere archiviato dopo il merge.
+- `solitario`: riscrittura completa di un Klondike originale (vedi `rewrite`).
+- `2048`, `2048-with-save`, `2048-with-ai`: riscrivi un 2048 tuo (stile proprio per ognuno):
+  `2048-with-save` con salvataggio automatico della partita, `2048-with-ai` con un suggeritore/autoplay
+  scritto da te (expectimax semplice). Niente codice di Gabriele Cirulli.
+
+## Controlli prima di ogni push (obbligatori)
+
+1. `node --check` su ogni file JS; nessun errore in console aprendo `index.html` con Playwright.
+2. Prova il gioco con Playwright a 1280×720, 390×844 (telefono verticale) e 844×390 (orizzontale):
+   si vede tutto, si inizia, si gioca con tastiera e con tap. Guarda davvero gli screenshot.
+3. `node src/check-game.js <cartella-gioco>` dal repo `pewplay` deve dire "pronto per PewPlay".
+4. `grep` nel repo: nessuna traccia di autori/marchi di terzi (Google, Chromium, Namco, Cirulli, nomi
+   degli autori js13k, URL di CodePen/GitHub di altri).
+
+## Ogni esecuzione
+
+1. Clona `pewplay/pewplay` (push), `git checkout preview`, leggi questo file e il file di stato.
+2. Se tutti i giochi sono `done`: lancia la build dell'anteprima (Actions → Deploy → workflow_dispatch,
+   target preview, oppure `gh workflow run deploy.yml --ref preview -f target=preview` se il workflow lo
+   accetta), controllala, invia al proprietario un riepilogo (giochi fatti, note, cosa deve fare lui:
+   rinominare `Pac-Man`, lanciare `tools/apply-ownership.py` per il campo Website, poi il merge) e fermati
+   senza fare altro.
+3. Altrimenti prendi i prossimi **5** giochi con `status: "todo"` nell'ordine del file (prima quelli
+   `in-progress` lasciati a metà). Mettili `in-progress` e committa subito il file di stato.
+4. Per ognuno: lavoro → controlli → commit → push su `preview` → nel file di stato `status: "done"`,
+   `notes` con 1–2 righe (cosa è cambiato, cosa resta), commit e push del file di stato.
+   Se un gioco non si riesce a finire, lascialo `in-progress` con una nota precisa: la prossima
+   esecuzione riparte da lì.
+5. A fine esecuzione: se hai cambiato qualcosa nel repo `pewplay` o in almeno un gioco, avvia una build
+   dell'anteprima (push di un commit senza `[skip ci]` sul file di stato basta: il sito si ricostruisce
+   ai push su `preview`). Invia un breve riepilogo al proprietario con SendUserMessage.
