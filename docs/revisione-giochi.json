@@ -658,9 +658,9 @@
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
    "multiplayer": true,
-   "status": "in-progress",
+   "status": "done",
    "licenses_done": true,
-   "notes": ""
+   "notes": "Restyling 'tavolo in noce' crema/teal/rosso, codice autonomo (tolto kit.js), online con modulo comune (host autoritativo 15/s, ospite con tavolo girato e interpolazione, rivincita), 2 giocatori anche da tastiera. Online provato solo con finto server: da provare dal vivo."
   },
   {
    "repo": "alien-wave",
