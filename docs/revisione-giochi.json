@@ -568,9 +568,9 @@
    "kind": "rewrite",
    "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
    "multiplayer": false,
-   "status": "in-progress",
-   "licenses_done": false,
-   "notes": ""
+   "status": "done",
+   "licenses_done": true,
+   "notes": "Riscritto da zero: match-3 a turni 7×7 con pezzi disegnati in canvas (teschio, zucca, pipistrello, fantasma, pozione, luna), power-up lama/raggio/scintilla/bomba a catena, bot 3 livelli o 2 giocatori, tastiera+touch, suoni generati. Autore PewPlay, licenze MIT+CC BY."
   },
   {
    "repo": "stacker",
