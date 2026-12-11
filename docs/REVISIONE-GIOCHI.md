@@ -13,10 +13,12 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
    parte di PewPlay. Interfaccia del gioco (menu, schermate di pausa/fine, pulsanti, icone, HUD) con gli
    stessi valori del sito in tema scuro:
    sfondo `#0a0a0f`, pannelli `#14141d`, pulsanti secondari `#1c1c27`, bordi `#252532` (1px),
-   testo `#f2f2f7` / secondario `#a1a1b3`, pulsante principale viola `#7C5CFC`, angoli 12–20 px,
+   testo `#f2f2f7` / secondario `#a1a1b3` / etichette `#8e8ea3`, pulsante principale viola `#6a4af0` con testo bianco (contrasto ≥ 4.5), angoli 12–20 px,
    font di sistema (`system-ui`), icone pausa/audio in SVG da 44 px. Niente bordi spessi, ombre
    sfalsate, titoli in gradiente arcobaleno o font "a tema". Il **campo di gioco** può avere la sua
-   palette (pezzi, personaggi, tavolo), ma pulita e su sfondo scuro coerente. Nei giochi con `kit.js`
+   palette (pezzi, personaggi, tavolo), ma **semplice**: forme piene, niente texture, riflessi o
+   bagliori, poche linee sottili (esempio: `air-hockey`). Mai testo scuro su fondo scuro o bianco su
+   colori chiari (giallo, verde, arancio): controlla il contrasto. Nei giochi con `kit.js`
    basta `--bg: #0a0a0f; --accent: #7c5cfc` in `index.html` e il menu del kit, senza sovrascriverlo.
    Togli `art.js` (bagliori e gradienti generici) e disegna il campo con forme pulite.
    **Il pannello non cambia tra gli stati** (menu, pausa, fine partita, online): stessa larghezza
