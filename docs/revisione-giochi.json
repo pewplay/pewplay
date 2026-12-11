@@ -1,1606 +1,1606 @@
 {
-  "updated": "2026-12-11",
-  "rules": "vedi docs/REVISIONE-GIOCHI.md",
-  "games": [
-    {
-      "repo": "ping-pong-multiplayer",
-      "title": "Ping Pong Multiplayer",
-      "kind": "special",
-      "why": "riscrivere: origine non tua; nuovo multiplayer con il modulo comune (codice + partita pubblica)",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto."
-    },
-    {
-      "repo": "dino",
-      "title": "T-Rex Dino",
-      "kind": "special",
-      "why": "riscrivere grafica e codice: sprite Google, codice Chromium. Stesso slug e titolo",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto."
-    },
-    {
-      "repo": "Pac-Man",
-      "title": "Pac-Man",
-      "kind": "special",
-      "why": "riscrivere da zero: GPL-3.0 + sprite/suoni Namco + marchio. Nuovo gioco a labirinto originale, nuovo titolo \"Maze Muncher\", nuovo slug maze-muncher con redirect 301",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto."
-    },
-    {
-      "repo": "solitario-google",
-      "title": "Modern Solitaire",
-      "kind": "special",
-      "why": "codice Google proprietario: draft true + redirect 301 a /solitario/",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto. Il redirect /solitario-google/* va aggiunto insieme a draft:true."
-    },
-    {
-      "repo": "solitario",
-      "title": "Classic Solitaire",
-      "kind": "special",
-      "why": "riscrivere: origine sconosciuta (Klondike)",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto."
-    },
-    {
-      "repo": "2048",
-      "title": "2048",
-      "kind": "special",
-      "why": "riscrivere da zero (originale di Gabriele Cirulli)",
-      "multiplayer": false,
-      "status": "done",
-      "licenses_done": true,
-      "notes": "Riscritto da zero (codice, grafica navy/gradiente, suoni generati), undo di una mossa, timer con record di tempo, pausa; non salva la partita in corso (lo fa 2048-with-save). Licenze PewPlay. 11/12: grafica riallineata allo stile del sito."
-    },
-    {
-      "repo": "2048-with-save",
-      "title": "2048 with Save",
-      "kind": "special",
-      "why": "riscrivere da zero (Cirulli)",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "2048-with-ai",
-      "title": "2048 AI",
-      "kind": "special",
-      "why": "riscrivere da zero (Cirulli + AI di terzi)",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "capitals-quiz",
-      "title": "Capitals Quiz",
-      "kind": "original-pieces",
-      "why": "originale con pezzi di terzi: bandiere flag-icons (MIT) da ridisegnare",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "flag-quiz",
-      "title": "Flag Quiz",
-      "kind": "original-pieces",
-      "why": "originale con pezzi di terzi: bandiere flag-icons (MIT) da ridisegnare",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "letter-grid",
-      "title": "Letter Grid",
-      "kind": "original-pieces",
-      "why": "originale con pezzi di terzi: dizionario hunspell da sostituire con lista di pubblico dominio o generata",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "word-hive",
-      "title": "Word Hive",
-      "kind": "original-pieces",
-      "why": "originale con pezzi di terzi: dizionario hunspell da sostituire con lista di pubblico dominio o generata",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "word-ladder",
-      "title": "Word Ladder",
-      "kind": "original-pieces",
-      "why": "originale con pezzi di terzi: dizionario hunspell da sostituire con lista di pubblico dominio o generata",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "word-scramble",
-      "title": "Word Scramble",
-      "kind": "original-pieces",
-      "why": "originale con pezzi di terzi: dizionario hunspell da sostituire con lista di pubblico dominio o generata",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "90-Second-Minesweeper",
-      "title": "90-Second Minesweeper",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "Tower-of-Hanoi",
-      "title": "Tower of Hanoi",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "angle",
-      "title": "Angle",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "archery-duel",
-      "title": "Archery Duel",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (ISC License): riscrivere da zero",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "audio-dash",
-      "title": "Audio Dash",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (The MIT License (MIT)): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "back-to-the-island",
-      "title": "Back to the Island",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (ISC License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "bridge-the-gap",
-      "title": "Bridge the Gap",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (The MIT License (MIT)): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "castle-conquest",
-      "title": "Castle Conquest",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "catculus",
-      "title": "Catculus",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (Copyright for portions of project are he): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "cathedral-builder",
-      "title": "Cathedral Builder",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "chess-ai",
-      "title": "Chess AI",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "click-game",
-      "title": "Click Game",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "color-collision",
-      "title": "Color Collision",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "color-guess",
-      "title": "Color Guess",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "coloron",
-      "title": "Coloron",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "cosmic-merge",
-      "title": "Cosmic Merge",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (ISC License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "cube-ninja",
-      "title": "Cube Ninja",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "datacentre-simulator",
-      "title": "Datacentre Simulator",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "dont-step-on-thirteen",
-      "title": "Don't Step on Thirteen",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (ISC License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "dry-land",
-      "title": "Dry Land",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (The MIT License (MIT)): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "errands-of-iris",
-      "title": "Errands of Iris",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "escape-from-earth",
-      "title": "Escape from Earth",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "escape-the-pit",
-      "title": "Escape the Pit",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (The MIT License (MIT)): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "fall-back-hero",
-      "title": "Fall Back Hero",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "fishing",
-      "title": "Fishing Game",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "get-gerry-home",
-      "title": "Get Gerry Home",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (ISC License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "ghost-river",
-      "title": "Ghost River",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "glitch-hunter",
-      "title": "Glitch Hunter",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (ISC License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "glitched-15-puzzle",
-      "title": "Glitched 15 Puzzle",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (The MIT License (MIT)): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "glyph-o-tron",
-      "title": "Glyph-O-Tron",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (The MIT License (MIT)): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "huecorn",
-      "title": "Huecorn",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (ISC License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "khan-westward-conquest",
-      "title": "Khan: Westward Conquest",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "lock-picking",
-      "title": "Lock Picking",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "low-battery",
-      "title": "Low Battery",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "match-the-color",
-      "title": "Match the Color",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "neon-loop",
-      "title": "Neon Loop",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "number-sort",
-      "title": "Number Sort",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (ISC License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "rainbow-runner",
-      "title": "Rainbow Runner",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "reconnect",
-      "title": "Reconnect",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (Reconnect (originally \"Connect\", js13kGa): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "rooftop-cat",
-      "title": "Rooftop Cat",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "sasso-carta-forbici",
-      "title": "Rock Paper Scissors",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "shooting-ball",
-      "title": "Shooting Ball",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "skull-match",
-      "title": "Skull Match",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "done",
-      "licenses_done": true,
-      "notes": "Riscritto da zero: match-3 a turni 7×7 con pezzi disegnati in canvas (teschio, zucca, pipistrello, fantasma, pozione, luna), power-up lama/raggio/scintilla/bomba a catena, bot 3 livelli o 2 giocatori, tastiera+touch, suoni generati. Autore PewPlay, licenze MIT+CC BY. 11/12: grafica riallineata allo stile del sito."
-    },
-    {
-      "repo": "stacker",
-      "title": "Stacker",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "stranded-in-space",
-      "title": "Stranded in Space",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "sudoku",
-      "title": "Sudoku",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "tic-tac-toe",
-      "title": "Tic Tac Toe",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "tower-blocks",
-      "title": "Tower Blocks",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "train-puzzle",
-      "title": "Train Puzzle",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "typing-race",
-      "title": "Typing Race",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "web-crawler",
-      "title": "Web Crawler",
-      "kind": "rewrite",
-      "why": "derivato da progetto di terzi (DO WHAT THE FUCK YOU WANT TO PUBLIC LICE): riscrivere da zero",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "air-hockey",
-      "title": "Air Hockey",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "done",
-      "licenses_done": true,
-      "notes": "Restyling 'tavolo in noce' crema/teal/rosso, codice autonomo (tolto kit.js), online con modulo comune (host autoritativo 15/s, ospite con tavolo girato e interpolazione, rivincita), 2 giocatori anche da tastiera. Online provato solo con finto server: da provare dal vivo. 11/12: grafica riallineata allo stile del sito."
-    },
-    {
-      "repo": "alien-wave",
-      "title": "Alien Wave",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "done",
-      "licenses_done": true,
-      "notes": "Restyling 'tramonto arcade' piatto con contorni (alieni ciclopi, sole a righe, griglia neon, mattoncini viola), tolto art.js, menu del kit con tema proprio, HUD monospace; immagini rifatte in PNG. 11/12: grafica riallineata allo stile del sito."
-    },
-    {
-      "repo": "area-claim",
-      "title": "Area Claim",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "done",
-      "licenses_done": true,
-      "notes": "Restyling 'manifesto stampato': pagina color carta, campo ardesia a tratteggio, 4 quadri piatti nuovi (tramonto, barca, montagne, città), groviglio senza arcobaleno, tolto art.js, menu a tema; rinominato 'qix' nel codice; immagini PNG. 11/12: grafica riallineata allo stile del sito."
-    },
-    {
-      "repo": "arena-survivor",
-      "title": "Arena Survivor",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "in-progress",
-      "licenses_done": true,
-      "notes": ""
-    },
-    {
-      "repo": "backgammon",
-      "title": "Backgammon",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "in-progress",
-      "licenses_done": true,
-      "notes": ""
-    },
-    {
-      "repo": "ball-sort",
-      "title": "Ball Sort",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "in-progress",
-      "licenses_done": true,
-      "notes": ""
-    },
-    {
-      "repo": "beach-volley",
-      "title": "Beach Volley",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "in-progress",
-      "licenses_done": true,
-      "notes": ""
-    },
-    {
-      "repo": "blackjack",
-      "title": "Blackjack",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "in-progress",
-      "licenses_done": true,
-      "notes": ""
-    },
-    {
-      "repo": "blast-maze",
-      "title": "Blast Maze",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": true,
-      "notes": ""
-    },
-    {
-      "repo": "block-drop",
-      "title": "Block Drop",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": true,
-      "notes": ""
-    },
-    {
-      "repo": "block-fit",
-      "title": "Block Fit",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": true,
-      "notes": ""
-    },
-    {
-      "repo": "bowling",
-      "title": "Bowling",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "box-pusher",
-      "title": "Box Pusher",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "brick-breaker",
-      "title": "Brick Breaker",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "briscola",
-      "title": "Briscola",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "bubble-melon",
-      "title": "Bubble Melon",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "bubble-shooter",
-      "title": "Bubble Shooter",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "cave-flyer",
-      "title": "Cave Flyer",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "checkers",
-      "title": "Checkers",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "city-shield",
-      "title": "City Shield",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "clay-shooting",
-      "title": "Clay Shooting",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "code-breaker",
-      "title": "Code Breaker",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "color-echo",
-      "title": "Color Echo",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "crazy-eights",
-      "title": "Crazy Eights",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "curling",
-      "title": "Curling",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "darts",
-      "title": "Darts",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "dominoes",
-      "title": "Dominoes",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "dots-and-boxes",
-      "title": "Dots and Boxes",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "five-in-a-row",
-      "title": "Five in a Row",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "four-in-a-row",
-      "title": "Four in a Row",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "fraction-pizza",
-      "title": "Fraction Pizza",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "free-throw",
-      "title": "Free Throw",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "freecell",
-      "title": "FreeCell",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "fruit-slash",
-      "title": "Fruit Slash",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "gem-swap",
-      "title": "Gem Swap",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "gin-rummy",
-      "title": "Gin Rummy",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "go",
-      "title": "Go",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "golf-solitaire",
-      "title": "Golf Solitaire",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "hangman",
-      "title": "Hangman",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "hearts",
-      "title": "Hearts",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "hex",
-      "title": "Hex",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "jigsaw",
-      "title": "Jigsaw Puzzle",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "light-bikes",
-      "title": "Light Bikes",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "lights-out",
-      "title": "Lights Out",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "ludo",
-      "title": "Ludo",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "magic-cube",
-      "title": "Magic Cube",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "mahjong-connect",
-      "title": "Mahjong Connect",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "mahjong-solitaire",
-      "title": "Mahjong Solitaire",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "mancala",
-      "title": "Mancala",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "math-sprint",
-      "title": "Math Sprint",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "memory-match",
-      "title": "Memory Match",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "mill",
-      "title": "Mill",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "mini-golf",
-      "title": "Mini Golf",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "moon-lander",
-      "title": "Moon Lander",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "number-path",
-      "title": "Number Path",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "paper-plane",
-      "title": "Paper Plane",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "parking-jam",
-      "title": "Parking Jam",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "peg-solitaire",
-      "title": "Peg Solitaire",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "penalty-shootout",
-      "title": "Penalty Shootout",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "picture-cross",
-      "title": "Picture Cross",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "pinball",
-      "title": "Pinball",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "pool",
-      "title": "Pool",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "pyramid-solitaire",
-      "title": "Pyramid Solitaire",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "retro-racer",
-      "title": "Retro Racer",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "reversi",
-      "title": "Reversi",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "road-hopper",
-      "title": "Road Hopper",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "roll-block",
-      "title": "Roll the Block",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "rubamazzo",
-      "title": "Rubamazzo",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "scopa",
-      "title": "Scopa",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "sea-battle",
-      "title": "Sea Battle",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "sette-e-mezzo",
-      "title": "Sette e Mezzo",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "ski-slalom",
-      "title": "Ski Slalom",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "sky-jumper",
-      "title": "Sky Jumper",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "snake",
-      "title": "Snake",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "snakes-and-ladders",
-      "title": "Snakes and Ladders",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "space-rocks",
-      "title": "Space Rocks",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "spider-solitaire",
-      "title": "Spider Solitaire",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "star-checkers",
-      "title": "Star Checkers",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "star-dodger",
-      "title": "Star Dodger",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "tangram",
-      "title": "Tangram",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "tank-duel",
-      "title": "Tank Duel",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "tap-tiles",
-      "title": "Tap Tiles",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "tell-the-time",
-      "title": "Tell the Time",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "tennis",
-      "title": "Tennis",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "times-tables",
-      "title": "Times Tables",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "tower-defense",
-      "title": "Tower Defense",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "tressette",
-      "title": "Tressette",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "tripeaks",
-      "title": "TriPeaks",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "umbrella-cat",
-      "title": "Umbrella Cat",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "video-poker",
-      "title": "Video Poker",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "whack-a-mole",
-      "title": "Whack a Mole",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "word-guess",
-      "title": "Word Guess",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "word-search",
-      "title": "Word Search",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "yacht-dice",
-      "title": "Yacht Dice",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": true,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    },
-    {
-      "repo": "yukon",
-      "title": "Yukon Solitaire",
-      "kind": "original",
-      "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-      "multiplayer": false,
-      "status": "todo",
-      "licenses_done": false,
-      "notes": ""
-    }
-  ]
+ "updated": "2026-12-11",
+ "rules": "vedi docs/REVISIONE-GIOCHI.md",
+ "games": [
+  {
+   "repo": "ping-pong-multiplayer",
+   "title": "Ping Pong Multiplayer",
+   "kind": "special",
+   "why": "riscrivere: origine non tua; nuovo multiplayer con il modulo comune (codice + partita pubblica)",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto."
+  },
+  {
+   "repo": "dino",
+   "title": "T-Rex Dino",
+   "kind": "special",
+   "why": "riscrivere grafica e codice: sprite Google, codice Chromium. Stesso slug e titolo",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto."
+  },
+  {
+   "repo": "Pac-Man",
+   "title": "Pac-Man",
+   "kind": "special",
+   "why": "riscrivere da zero: GPL-3.0 + sprite/suoni Namco + marchio. Nuovo gioco a labirinto originale, nuovo titolo \"Maze Muncher\", nuovo slug maze-muncher con redirect 301",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto."
+  },
+  {
+   "repo": "solitario-google",
+   "title": "Modern Solitaire",
+   "kind": "special",
+   "why": "codice Google proprietario: draft true + redirect 301 a /solitario/",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto. Il redirect /solitario-google/* va aggiunto insieme a draft:true."
+  },
+  {
+   "repo": "solitario",
+   "title": "Classic Solitaire",
+   "kind": "special",
+   "why": "riscrivere: origine sconosciuta (Klondike)",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto."
+  },
+  {
+   "repo": "2048",
+   "title": "2048",
+   "kind": "special",
+   "why": "riscrivere da zero (originale di Gabriele Cirulli)",
+   "multiplayer": false,
+   "status": "done",
+   "licenses_done": true,
+   "notes": "Riscritto da zero (codice, grafica navy/gradiente, suoni generati), undo di una mossa, timer con record di tempo, pausa; non salva la partita in corso (lo fa 2048-with-save). Licenze PewPlay. 11/12: grafica riallineata allo stile del sito."
+  },
+  {
+   "repo": "2048-with-save",
+   "title": "2048 with Save",
+   "kind": "special",
+   "why": "riscrivere da zero (Cirulli)",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "2048-with-ai",
+   "title": "2048 AI",
+   "kind": "special",
+   "why": "riscrivere da zero (Cirulli + AI di terzi)",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "capitals-quiz",
+   "title": "Capitals Quiz",
+   "kind": "original-pieces",
+   "why": "originale con pezzi di terzi: bandiere flag-icons (MIT) da ridisegnare",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "flag-quiz",
+   "title": "Flag Quiz",
+   "kind": "original-pieces",
+   "why": "originale con pezzi di terzi: bandiere flag-icons (MIT) da ridisegnare",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "letter-grid",
+   "title": "Letter Grid",
+   "kind": "original-pieces",
+   "why": "originale con pezzi di terzi: dizionario hunspell da sostituire con lista di pubblico dominio o generata",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "word-hive",
+   "title": "Word Hive",
+   "kind": "original-pieces",
+   "why": "originale con pezzi di terzi: dizionario hunspell da sostituire con lista di pubblico dominio o generata",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "word-ladder",
+   "title": "Word Ladder",
+   "kind": "original-pieces",
+   "why": "originale con pezzi di terzi: dizionario hunspell da sostituire con lista di pubblico dominio o generata",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "word-scramble",
+   "title": "Word Scramble",
+   "kind": "original-pieces",
+   "why": "originale con pezzi di terzi: dizionario hunspell da sostituire con lista di pubblico dominio o generata",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "90-Second-Minesweeper",
+   "title": "90-Second Minesweeper",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "Tower-of-Hanoi",
+   "title": "Tower of Hanoi",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "angle",
+   "title": "Angle",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "archery-duel",
+   "title": "Archery Duel",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (ISC License): riscrivere da zero",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "audio-dash",
+   "title": "Audio Dash",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (The MIT License (MIT)): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "back-to-the-island",
+   "title": "Back to the Island",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (ISC License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "bridge-the-gap",
+   "title": "Bridge the Gap",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (The MIT License (MIT)): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "castle-conquest",
+   "title": "Castle Conquest",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "catculus",
+   "title": "Catculus",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (Copyright for portions of project are he): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "cathedral-builder",
+   "title": "Cathedral Builder",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "chess-ai",
+   "title": "Chess AI",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "click-game",
+   "title": "Click Game",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "color-collision",
+   "title": "Color Collision",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "color-guess",
+   "title": "Color Guess",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "coloron",
+   "title": "Coloron",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "cosmic-merge",
+   "title": "Cosmic Merge",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (ISC License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "cube-ninja",
+   "title": "Cube Ninja",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "datacentre-simulator",
+   "title": "Datacentre Simulator",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "dont-step-on-thirteen",
+   "title": "Don't Step on Thirteen",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (ISC License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "dry-land",
+   "title": "Dry Land",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (The MIT License (MIT)): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "errands-of-iris",
+   "title": "Errands of Iris",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "escape-from-earth",
+   "title": "Escape from Earth",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "escape-the-pit",
+   "title": "Escape the Pit",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (The MIT License (MIT)): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "fall-back-hero",
+   "title": "Fall Back Hero",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "fishing",
+   "title": "Fishing Game",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "get-gerry-home",
+   "title": "Get Gerry Home",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (ISC License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "ghost-river",
+   "title": "Ghost River",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "glitch-hunter",
+   "title": "Glitch Hunter",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (ISC License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "glitched-15-puzzle",
+   "title": "Glitched 15 Puzzle",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (The MIT License (MIT)): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "glyph-o-tron",
+   "title": "Glyph-O-Tron",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (The MIT License (MIT)): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "huecorn",
+   "title": "Huecorn",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (ISC License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "khan-westward-conquest",
+   "title": "Khan: Westward Conquest",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "lock-picking",
+   "title": "Lock Picking",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "low-battery",
+   "title": "Low Battery",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "match-the-color",
+   "title": "Match the Color",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "neon-loop",
+   "title": "Neon Loop",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "number-sort",
+   "title": "Number Sort",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (ISC License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "rainbow-runner",
+   "title": "Rainbow Runner",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "reconnect",
+   "title": "Reconnect",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (Reconnect (originally \"Connect\", js13kGa): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "rooftop-cat",
+   "title": "Rooftop Cat",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "sasso-carta-forbici",
+   "title": "Rock Paper Scissors",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "shooting-ball",
+   "title": "Shooting Ball",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "skull-match",
+   "title": "Skull Match",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "done",
+   "licenses_done": true,
+   "notes": "Riscritto da zero: match-3 a turni 7×7 con pezzi disegnati in canvas (teschio, zucca, pipistrello, fantasma, pozione, luna), power-up lama/raggio/scintilla/bomba a catena, bot 3 livelli o 2 giocatori, tastiera+touch, suoni generati. Autore PewPlay, licenze MIT+CC BY. 11/12: grafica riallineata allo stile del sito."
+  },
+  {
+   "repo": "stacker",
+   "title": "Stacker",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "stranded-in-space",
+   "title": "Stranded in Space",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "sudoku",
+   "title": "Sudoku",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "tic-tac-toe",
+   "title": "Tic Tac Toe",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "tower-blocks",
+   "title": "Tower Blocks",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "train-puzzle",
+   "title": "Train Puzzle",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (senza licenza/fonte): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "typing-race",
+   "title": "Typing Race",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "web-crawler",
+   "title": "Web Crawler",
+   "kind": "rewrite",
+   "why": "derivato da progetto di terzi (DO WHAT THE FUCK YOU WANT TO PUBLIC LICE): riscrivere da zero",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "air-hockey",
+   "title": "Air Hockey",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "done",
+   "licenses_done": true,
+   "notes": "Restyling 'tavolo in noce' crema/teal/rosso, codice autonomo (tolto kit.js), online con modulo comune (host autoritativo 15/s, ospite con tavolo girato e interpolazione, rivincita), 2 giocatori anche da tastiera. Online provato solo con finto server: da provare dal vivo. 11/12: grafica riallineata allo stile del sito."
+  },
+  {
+   "repo": "alien-wave",
+   "title": "Alien Wave",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "done",
+   "licenses_done": true,
+   "notes": "Restyling 'tramonto arcade' piatto con contorni (alieni ciclopi, sole a righe, griglia neon, mattoncini viola), tolto art.js, menu del kit con tema proprio, HUD monospace; immagini rifatte in PNG. 11/12: grafica riallineata allo stile del sito."
+  },
+  {
+   "repo": "area-claim",
+   "title": "Area Claim",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "done",
+   "licenses_done": true,
+   "notes": "Restyling 'manifesto stampato': pagina color carta, campo ardesia a tratteggio, 4 quadri piatti nuovi (tramonto, barca, montagne, città), groviglio senza arcobaleno, tolto art.js, menu a tema; rinominato 'qix' nel codice; immagini PNG. 11/12: grafica riallineata allo stile del sito."
+  },
+  {
+   "repo": "arena-survivor",
+   "title": "Arena Survivor",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "in-progress",
+   "licenses_done": true,
+   "notes": ""
+  },
+  {
+   "repo": "backgammon",
+   "title": "Backgammon",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "in-progress",
+   "licenses_done": true,
+   "notes": ""
+  },
+  {
+   "repo": "ball-sort",
+   "title": "Ball Sort",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "in-progress",
+   "licenses_done": true,
+   "notes": ""
+  },
+  {
+   "repo": "beach-volley",
+   "title": "Beach Volley",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "in-progress",
+   "licenses_done": true,
+   "notes": ""
+  },
+  {
+   "repo": "blackjack",
+   "title": "Blackjack",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "in-progress",
+   "licenses_done": true,
+   "notes": ""
+  },
+  {
+   "repo": "blast-maze",
+   "title": "Blast Maze",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": true,
+   "notes": ""
+  },
+  {
+   "repo": "block-drop",
+   "title": "Block Drop",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": true,
+   "notes": ""
+  },
+  {
+   "repo": "block-fit",
+   "title": "Block Fit",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": true,
+   "notes": ""
+  },
+  {
+   "repo": "bowling",
+   "title": "Bowling",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "box-pusher",
+   "title": "Box Pusher",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "brick-breaker",
+   "title": "Brick Breaker",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "briscola",
+   "title": "Briscola",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "bubble-melon",
+   "title": "Bubble Melon",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "bubble-shooter",
+   "title": "Bubble Shooter",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "cave-flyer",
+   "title": "Cave Flyer",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "checkers",
+   "title": "Checkers",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "city-shield",
+   "title": "City Shield",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "clay-shooting",
+   "title": "Clay Shooting",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "code-breaker",
+   "title": "Code Breaker",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "color-echo",
+   "title": "Color Echo",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "crazy-eights",
+   "title": "Crazy Eights",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "curling",
+   "title": "Curling",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "darts",
+   "title": "Darts",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "dominoes",
+   "title": "Dominoes",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "dots-and-boxes",
+   "title": "Dots and Boxes",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "five-in-a-row",
+   "title": "Five in a Row",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "four-in-a-row",
+   "title": "Four in a Row",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "fraction-pizza",
+   "title": "Fraction Pizza",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "free-throw",
+   "title": "Free Throw",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "freecell",
+   "title": "FreeCell",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "fruit-slash",
+   "title": "Fruit Slash",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "gem-swap",
+   "title": "Gem Swap",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "gin-rummy",
+   "title": "Gin Rummy",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "go",
+   "title": "Go",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "golf-solitaire",
+   "title": "Golf Solitaire",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "hangman",
+   "title": "Hangman",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "hearts",
+   "title": "Hearts",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "hex",
+   "title": "Hex",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "jigsaw",
+   "title": "Jigsaw Puzzle",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "light-bikes",
+   "title": "Light Bikes",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "lights-out",
+   "title": "Lights Out",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "ludo",
+   "title": "Ludo",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "magic-cube",
+   "title": "Magic Cube",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "mahjong-connect",
+   "title": "Mahjong Connect",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "mahjong-solitaire",
+   "title": "Mahjong Solitaire",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "mancala",
+   "title": "Mancala",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "math-sprint",
+   "title": "Math Sprint",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "memory-match",
+   "title": "Memory Match",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "mill",
+   "title": "Mill",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "mini-golf",
+   "title": "Mini Golf",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "moon-lander",
+   "title": "Moon Lander",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "number-path",
+   "title": "Number Path",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "paper-plane",
+   "title": "Paper Plane",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "parking-jam",
+   "title": "Parking Jam",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "peg-solitaire",
+   "title": "Peg Solitaire",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "penalty-shootout",
+   "title": "Penalty Shootout",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "picture-cross",
+   "title": "Picture Cross",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "pinball",
+   "title": "Pinball",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "pool",
+   "title": "Pool",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "pyramid-solitaire",
+   "title": "Pyramid Solitaire",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "retro-racer",
+   "title": "Retro Racer",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "reversi",
+   "title": "Reversi",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "road-hopper",
+   "title": "Road Hopper",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "roll-block",
+   "title": "Roll the Block",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "rubamazzo",
+   "title": "Rubamazzo",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "scopa",
+   "title": "Scopa",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "sea-battle",
+   "title": "Sea Battle",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "sette-e-mezzo",
+   "title": "Sette e Mezzo",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "ski-slalom",
+   "title": "Ski Slalom",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "sky-jumper",
+   "title": "Sky Jumper",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "snake",
+   "title": "Snake",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "snakes-and-ladders",
+   "title": "Snakes and Ladders",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "space-rocks",
+   "title": "Space Rocks",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "spider-solitaire",
+   "title": "Spider Solitaire",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "star-checkers",
+   "title": "Star Checkers",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "star-dodger",
+   "title": "Star Dodger",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "tangram",
+   "title": "Tangram",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "tank-duel",
+   "title": "Tank Duel",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "tap-tiles",
+   "title": "Tap Tiles",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "tell-the-time",
+   "title": "Tell the Time",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "tennis",
+   "title": "Tennis",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "times-tables",
+   "title": "Times Tables",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "tower-defense",
+   "title": "Tower Defense",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "tressette",
+   "title": "Tressette",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "tripeaks",
+   "title": "TriPeaks",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "umbrella-cat",
+   "title": "Umbrella Cat",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "video-poker",
+   "title": "Video Poker",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "whack-a-mole",
+   "title": "Whack a Mole",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "word-guess",
+   "title": "Word Guess",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "word-search",
+   "title": "Word Search",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "yacht-dice",
+   "title": "Yacht Dice",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": true,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  },
+  {
+   "repo": "yukon",
+   "title": "Yukon Solitaire",
+   "kind": "original",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
+   "multiplayer": false,
+   "status": "todo",
+   "licenses_done": false,
+   "notes": ""
+  }
+ ]
 }
