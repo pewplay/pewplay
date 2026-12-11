@@ -60,7 +60,7 @@
    "multiplayer": false,
    "status": "done",
    "licenses_done": true,
-   "notes": "Riscritto da zero (codice, grafica navy/gradiente, suoni generati), undo di una mossa, timer con record di tempo, pausa; non salva la partita in corso (lo fa 2048-with-save). Licenze PewPlay."
+   "notes": "Riscritto da zero (codice, grafica navy/gradiente, suoni generati), undo di una mossa, timer con record di tempo, pausa; non salva la partita in corso (lo fa 2048-with-save). Licenze PewPlay. 11/12: grafica riallineata allo stile del sito."
   },
   {
    "repo": "2048-with-save",
@@ -570,7 +570,7 @@
    "multiplayer": false,
    "status": "done",
    "licenses_done": true,
-   "notes": "Riscritto da zero: match-3 a turni 7×7 con pezzi disegnati in canvas (teschio, zucca, pipistrello, fantasma, pozione, luna), power-up lama/raggio/scintilla/bomba a catena, bot 3 livelli o 2 giocatori, tastiera+touch, suoni generati. Autore PewPlay, licenze MIT+CC BY."
+   "notes": "Riscritto da zero: match-3 a turni 7×7 con pezzi disegnati in canvas (teschio, zucca, pipistrello, fantasma, pozione, luna), power-up lama/raggio/scintilla/bomba a catena, bot 3 livelli o 2 giocatori, tastiera+touch, suoni generati. Autore PewPlay, licenze MIT+CC BY. 11/12: grafica riallineata allo stile del sito."
   },
   {
    "repo": "stacker",
@@ -660,7 +660,7 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "Restyling 'tavolo in noce' crema/teal/rosso, codice autonomo (tolto kit.js), online con modulo comune (host autoritativo 15/s, ospite con tavolo girato e interpolazione, rivincita), 2 giocatori anche da tastiera. Online provato solo con finto server: da provare dal vivo."
+   "notes": "Restyling 'tavolo in noce' crema/teal/rosso, codice autonomo (tolto kit.js), online con modulo comune (host autoritativo 15/s, ospite con tavolo girato e interpolazione, rivincita), 2 giocatori anche da tastiera. Online provato solo con finto server: da provare dal vivo. 11/12: grafica riallineata allo stile del sito."
   },
   {
    "repo": "alien-wave",
@@ -670,7 +670,7 @@
    "multiplayer": false,
    "status": "done",
    "licenses_done": true,
-   "notes": "Restyling 'tramonto arcade' piatto con contorni (alieni ciclopi, sole a righe, griglia neon, mattoncini viola), tolto art.js, menu del kit con tema proprio, HUD monospace; immagini rifatte in PNG."
+   "notes": "Restyling 'tramonto arcade' piatto con contorni (alieni ciclopi, sole a righe, griglia neon, mattoncini viola), tolto art.js, menu del kit con tema proprio, HUD monospace; immagini rifatte in PNG. 11/12: grafica riallineata allo stile del sito."
   },
   {
    "repo": "area-claim",
@@ -680,7 +680,7 @@
    "multiplayer": false,
    "status": "done",
    "licenses_done": true,
-   "notes": "Restyling 'manifesto stampato': pagina color carta, campo ardesia a tratteggio, 4 quadri piatti nuovi (tramonto, barca, montagne, città), groviglio senza arcobaleno, tolto art.js, menu a tema; rinominato 'qix' nel codice; immagini PNG."
+   "notes": "Restyling 'manifesto stampato': pagina color carta, campo ardesia a tratteggio, 4 quadri piatti nuovi (tramonto, barca, montagne, città), groviglio senza arcobaleno, tolto art.js, menu a tema; rinominato 'qix' nel codice; immagini PNG. 11/12: grafica riallineata allo stile del sito."
   },
   {
    "repo": "arena-survivor",
