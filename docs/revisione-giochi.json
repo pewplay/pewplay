@@ -10,7 +10,7 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": ""
+   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto."
   },
   {
    "repo": "dino",
@@ -20,7 +20,7 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": ""
+   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto."
   },
   {
    "repo": "Pac-Man",
@@ -30,7 +30,7 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": ""
+   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto."
   },
   {
    "repo": "solitario-google",
@@ -40,7 +40,7 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": ""
+   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto. Il redirect /solitario-google/* va aggiunto insieme a draft:true."
   },
   {
    "repo": "solitario",
@@ -50,7 +50,7 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": ""
+   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto."
   },
   {
    "repo": "2048",
@@ -58,7 +58,7 @@
    "kind": "special",
    "why": "riscrivere da zero (originale di Gabriele Cirulli)",
    "multiplayer": false,
-   "status": "todo",
+   "status": "in-progress",
    "licenses_done": false,
    "notes": ""
   },
@@ -568,7 +568,7 @@
    "kind": "rewrite",
    "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
    "multiplayer": false,
-   "status": "todo",
+   "status": "in-progress",
    "licenses_done": false,
    "notes": ""
   },
@@ -658,7 +658,7 @@
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
    "multiplayer": true,
-   "status": "todo",
+   "status": "in-progress",
    "licenses_done": true,
    "notes": ""
   },
@@ -668,7 +668,7 @@
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
    "multiplayer": false,
-   "status": "todo",
+   "status": "in-progress",
    "licenses_done": true,
    "notes": ""
   },
@@ -678,7 +678,7 @@
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
    "multiplayer": false,
-   "status": "todo",
+   "status": "in-progress",
    "licenses_done": true,
    "notes": ""
   },
