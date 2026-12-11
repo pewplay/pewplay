@@ -19,6 +19,13 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
    palette (pezzi, personaggi, tavolo), ma pulita e su sfondo scuro coerente. Nei giochi con `kit.js`
    basta `--bg: #0a0a0f; --accent: #7c5cfc` in `index.html` e il menu del kit, senza sovrascriverlo.
    Togli `art.js` (bagliori e gradienti generici) e disegna il campo con forme pulite.
+   **Il pannello non cambia tra gli stati** (menu, pausa, fine partita, online): stessa larghezza
+   (360 px), stessa intestazione (icona 52 px + stato in piccolo maiuscolo + nome del gioco grande),
+   pulsanti impilati a tutta larghezza (uno solo viola = azione principale). Giochi senza kit: copia
+   `ui/pewplay-ui.css` del template e usa le classi `pp-overlay`, `pp-panel`, `pp-head`, `pp-icon`,
+   `pp-eyebrow`, `pp-title`, `pp-text`, `pp-actions`, `pp-row`, `pp-btn` (`primary`), `pp-iconbtn`
+   (esempi: `air-hockey`, `skull-match`, `2048`). Giochi con kit: copia `kit.js` e il blocco
+   "PewPlay UI" in fondo a `style.css` da `alien-wave`. Lobby online: `PewPlayLobby.open({ …, gameTitle })`.
 3. **Usabilità**: comandi da tastiera, mouse e touch (Pointer Events, bersagli ≥ 44 px), pausa con
    `visibilitychange`, schermate di inizio / pausa / fine dentro la pagina, nessun `alert()`. Spazio e
    frecce non devono attivare pulsanti dell'interfaccia del gioco (usa `preventDefault` e togli il focus
