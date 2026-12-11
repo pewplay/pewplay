@@ -146,7 +146,7 @@ export function footer(site) {
   const c = site.config;
   // Nel footer solo le categorie con più giochi; tutte le altre sono in /categories/
   const all = site.categories || [];
-  const cats = all.slice(0, FOOTER_CATEGORIES).map(cat => `<a href="/${cat.slug}/">${esc(cat.label)}</a>`).join('')
+  const cats = [...(site.collections || []), ...all.slice(0, FOOTER_CATEGORIES)].map(cat => `<a href="/${cat.slug}/">${esc(cat.label)}</a>`).join('')
     + (all.length > FOOTER_CATEGORIES ? `<a href="/categories/">${esc(s.allCategories)}</a>` : '');
   return `<footer class="footer">
     <div class="footer__inner">

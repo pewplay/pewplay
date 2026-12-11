@@ -125,6 +125,15 @@ export const CATEGORY_INFO = {
   },
 };
 
+// Raccolte trasversali alle categorie: pagine in più, non sostituiscono le categorie
+// (un gioco resta nella sua categoria e nel suo indirizzo).
+export const MULTIPLAYER_COLLECTION = {
+  name: 'Multiplayer',
+  slug: 'multiplayer-games',
+  label: 'Multiplayer Games',
+  intro: 'Play free multiplayer games with friends or with other players online. Share a code to play together or jump into a quick match — no download, no sign-up and no chat, right in your browser.',
+};
+
 export const CATEGORIES = Object.keys(CATEGORY_INFO);
 
 export function categoryInfo(category) {

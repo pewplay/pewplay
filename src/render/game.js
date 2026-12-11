@@ -27,9 +27,11 @@ export function renderGame(site, game, related) {
 
   const tags = [
     cat ? `<a class="tag" href="/${cat.slug}/">${esc(game.category)}</a>` : `<span class="tag">${esc(game.category)}</span>`,
-    `<span class="tag tag--muted">${esc(T.players[game.playMode])}</span>`,
+    game.multiplayerPage
+      ? `<a class="tag" href="/${game.multiplayerPage.slug}/">${esc(T.players[game.playMode])}</a>`
+      : `<span class="tag tag--muted">${esc(T.players[game.playMode])}</span>`,
     `<span class="tag tag--muted" title="${esc(T.allDevicesLong)}">${ICONS.devices}${esc(T.allDevices)}</span>`,
-    ...game.tags.filter(k => k.toLowerCase() !== game.category.toLowerCase()).slice(0, 6).map(k => `<span class="tag tag--muted">${esc(k)}</span>`),
+    ...game.tags.filter(k => k.toLowerCase() !== game.category.toLowerCase() && !(game.multiplayerPage && k.toLowerCase() === 'multiplayer')).slice(0, 6).map(k => `<span class="tag tag--muted">${esc(k)}</span>`),
   ].join('');
 
   const sections = [];
