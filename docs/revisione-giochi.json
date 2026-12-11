@@ -58,9 +58,9 @@
    "kind": "special",
    "why": "riscrivere da zero (originale di Gabriele Cirulli)",
    "multiplayer": false,
-   "status": "done",
+   "status": "in-progress",
    "licenses_done": true,
-   "notes": "Riscritto da zero (codice, grafica navy/gradiente, suoni generati), undo di una mossa, timer con record di tempo, pausa; non salva la partita in corso (lo fa 2048-with-save). Licenze PewPlay. 11/12: grafica riallineata allo stile del sito."
+   "notes": "Riscritto da zero (codice, grafica navy/gradiente, suoni generati), undo di una mossa, timer con record di tempo, pausa; non salva la partita in corso (lo fa 2048-with-save). Licenze PewPlay. 12/12: DA RIALLINEARE al modello air-hockey (schermata iniziale a schede, tema chiaro/scuro). Il campo di gioco va bene."
   },
   {
    "repo": "2048-with-save",
@@ -568,9 +568,9 @@
    "kind": "rewrite",
    "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
    "multiplayer": false,
-   "status": "done",
+   "status": "in-progress",
    "licenses_done": true,
-   "notes": "Riscritto da zero: match-3 a turni 7×7 con pezzi disegnati in canvas (teschio, zucca, pipistrello, fantasma, pozione, luna), power-up lama/raggio/scintilla/bomba a catena, bot 3 livelli o 2 giocatori, tastiera+touch, suoni generati. Autore PewPlay, licenze MIT+CC BY. 11/12: grafica riallineata allo stile del sito."
+   "notes": "Riscritto da zero: match-3 a turni 7×7 con pezzi disegnati in canvas (teschio, zucca, pipistrello, fantasma, pozione, luna), power-up lama/raggio/scintilla/bomba a catena, bot 3 livelli o 2 giocatori, tastiera+touch, suoni generati. Autore PewPlay, licenze MIT+CC BY. 12/12: DA RIALLINEARE al modello air-hockey (schermata iniziale a schede, tema chiaro/scuro). Il campo di gioco va bene."
   },
   {
    "repo": "stacker",
@@ -660,7 +660,7 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "Restyling 'tavolo in noce' crema/teal/rosso, codice autonomo (tolto kit.js), online con modulo comune (host autoritativo 15/s, ospite con tavolo girato e interpolazione, rivincita), 2 giocatori anche da tastiera. Online provato solo con finto server: da provare dal vivo. 11/12: grafica riallineata allo stile del sito."
+   "notes": "12/12: MODELLO approvato dal proprietario. Tavolo chiaro con bordo grafite, schermata iniziale a schede (pp-start), pannello unico per pausa/fine, tema chiaro/scuro del sito, online con collegamento diretto WebRTC + Firebase, previsione del disco, colpi decisi da chi li fa, ping, attesa/uscita avversario, rivincita."
   },
   {
    "repo": "alien-wave",
@@ -668,9 +668,9 @@
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
    "multiplayer": false,
-   "status": "done",
+   "status": "in-progress",
    "licenses_done": true,
-   "notes": "Restyling 'tramonto arcade' piatto con contorni (alieni ciclopi, sole a righe, griglia neon, mattoncini viola), tolto art.js, menu del kit con tema proprio, HUD monospace; immagini rifatte in PNG. 11/12: grafica riallineata allo stile del sito."
+   "notes": "Restyling 'tramonto arcade' piatto con contorni (alieni ciclopi, sole a righe, griglia neon, mattoncini viola), tolto art.js, menu del kit con tema proprio, HUD monospace; immagini rifatte in PNG. 12/12: DA RIALLINEARE al modello air-hockey (schermata iniziale a schede, tema chiaro/scuro). Il campo di gioco va bene."
   },
   {
    "repo": "area-claim",
@@ -678,9 +678,9 @@
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
    "multiplayer": false,
-   "status": "done",
+   "status": "in-progress",
    "licenses_done": true,
-   "notes": "Restyling 'manifesto stampato': pagina color carta, campo ardesia a tratteggio, 4 quadri piatti nuovi (tramonto, barca, montagne, città), groviglio senza arcobaleno, tolto art.js, menu a tema; rinominato 'qix' nel codice; immagini PNG. 11/12: grafica riallineata allo stile del sito."
+   "notes": "Restyling 'manifesto stampato': pagina color carta, campo ardesia a tratteggio, 4 quadri piatti nuovi (tramonto, barca, montagne, città), groviglio senza arcobaleno, tolto art.js, menu a tema; rinominato 'qix' nel codice; immagini PNG. 12/12: DA RIALLINEARE al modello air-hockey (schermata iniziale a schede, tema chiaro/scuro). Il campo di gioco va bene."
   },
   {
    "repo": "arena-survivor",

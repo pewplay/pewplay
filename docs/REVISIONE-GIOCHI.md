@@ -9,35 +9,39 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
 1. **Tutto deve essere di PewPlay**: codice, grafica, suoni, font e testi originali. Niente che richieda
    di citare qualcun altro. Se un gioco o un suo pezzo viene da terzi (anche con licenza libera), si
    **riscrive da zero** — non si cita.
-2. **Grafica pulita e integrata con il sito** (richiesta del proprietario, 11/12): tutto deve sembrare
-   parte di PewPlay. Interfaccia del gioco (menu, schermate di pausa/fine, pulsanti, icone, HUD) con gli
-   stessi valori del sito in tema scuro:
-   sfondo `#0a0a0f`, pannelli `#14141d`, pulsanti secondari `#1c1c27`, bordi `#252532` (1px),
-   testo `#f2f2f7` / secondario `#a1a1b3` / etichette `#8e8ea3`, pulsante principale viola `#6a4af0` con testo bianco (contrasto ≥ 4.5), angoli 12–20 px,
-   font di sistema (`system-ui`), icone pausa/audio in SVG da 44 px. Niente bordi spessi, ombre
-   sfalsate, titoli in gradiente arcobaleno o font "a tema". Il **campo di gioco** può avere la sua
-   palette (pezzi, personaggi, tavolo), ma **semplice**: forme piene, niente texture, riflessi o
-   bagliori, poche linee sottili (esempio: `air-hockey`). Mai testo scuro su fondo scuro o bianco su
-   colori chiari (giallo, verde, arancio): controlla il contrasto. Nei giochi con `kit.js`
-   basta `--bg: #0a0a0f; --accent: #7c5cfc` in `index.html` e il menu del kit, senza sovrascriverlo.
-   Togli `art.js` (bagliori e gradienti generici) e disegna il campo con forme pulite.
-   **Il pannello non cambia tra gli stati** (menu, pausa, fine partita, online): stessa larghezza
-   (360 px), stessa intestazione (icona 52 px + stato in piccolo maiuscolo + nome del gioco grande),
-   pulsanti impilati a tutta larghezza (uno solo viola = azione principale). Giochi senza kit: copia
-   `ui/pewplay-ui.css` del template e usa le classi `pp-overlay`, `pp-panel`, `pp-head`, `pp-icon`,
-   `pp-eyebrow`, `pp-title`, `pp-text`, `pp-actions`, `pp-row`, `pp-btn` (`primary`), `pp-iconbtn`
-   (esempi: `air-hockey`, `skull-match`, `2048`). Giochi con kit: copia `kit.js` e il blocco
-   "PewPlay UI" in fondo a `style.css` da `alien-wave`. Lobby online: `PewPlayLobby.open({ …, gameTitle })`.
+2. **Grafica pulita, chiara e integrata con il sito** (decisione del proprietario, 11–12/12): segui la
+   sezione **"Interfaccia e grafica"** del `README.md` di `pewplay-game-template@preview` e copia la
+   cartella `ui/` (`pewplay-ui.css` + `pewplay-theme.js`). **Modello da imitare: `air-hockey@preview`**
+   (approvato dal proprietario). In breve:
+   - **Schermata iniziale a schede** (`pp-start`): icona SVG, titolo, una frase, una scheda `pp-mode` per
+     ogni modo di giocare (disegnino SVG, titolo, frase, opzioni `pp-seg`, UN pulsante viola). Sul
+     telefono deve stare in una schermata senza scorrere (390×844, 360×640, 320×568, 844×390).
+   - **Pausa / fine / attesa**: pannello piccolo `pp-panel`, sempre uguale (icona, stato in piccolo,
+     nome del gioco, frase, pulsanti impilati, uno viola). "Main menu" torna alla schermata iniziale.
+   - **Tema chiaro e scuro come il sito** (`pewplay-theme.js`, variabili `--pp-*`; nel canvas due
+     palette cambiate sull'evento `pewplay-theme`). Prova sempre i due temi.
+   - **Campo di gioco**: tenere ciò che funziona (il proprietario preferisce non stravolgere il campo
+     se è già bello), pulirlo: forme piene, poche linee sottili, niente texture rumorose, bagliori,
+     ombre sfalsate, titoli a gradiente, font "a tema". Niente `art.js`.
+   - **Contrasto ≥ 4.5:1**: mai testo scuro su scuro o bianco su colori chiari; viola pulsanti `#6a4af0`.
+   - Giochi con `kit.js`: sostituisci il menu del kit con `pp-start` + `pp-panel` come in
+     `air-hockey` (il kit può restare per canvas, loop e audio). Già fatti con il vecchio stile da
+     riallineare: `2048`, `skull-match`, `alien-wave`, `area-claim` (+ i 9 kit con solo il contrasto
+     sistemato: `arena-survivor` … `snake`).
 3. **Usabilità**: comandi da tastiera, mouse e touch (Pointer Events, bersagli ≥ 44 px), pausa con
    `visibilitychange`, schermate di inizio / pausa / fine dentro la pagina, nessun `alert()`. Spazio e
    frecce non devono attivare pulsanti dell'interfaccia del gioco (usa `preventDefault` e togli il focus
    dai pulsanti dopo il clic).
 4. **Multiplayer** dove ha senso (campo `"multiplayer": true` nel file di stato): online con il modulo
-   comune di `pewplay-game-template@preview` → cartella `multiplayer/` (lobby pronta
-   `PewPlayLobby.open`, stanza con codice, partita pubblica in coda, **nessuna chat**). Il gioco resta
-   giocabile offline. Leggi `multiplayer/README.md` del template. Copia sempre l'ultima versione di
-   `multiplayer/pewplay-mp.js` (≥ 1.1.0: SDK con versioni di riserva e diagnosi in console); se trovi
-   giochi con una copia vecchia, aggiornala.
+   comune di `pewplay-game-template@preview` → cartella `multiplayer/` (lobby `PewPlayLobby.open({ …,
+   gameTitle })`, stanza con codice, partita pubblica, **nessuna chat**). Il gioco resta giocabile
+   offline. Copia sempre l'ultima versione di `multiplayer/` (`pewplay-mp.js` ≥ 1.2.0: collegamento
+   diretto WebRTC con ritorno automatico a Firebase); se trovi giochi con una copia vecchia, aggiornala.
+   Per i giochi in tempo reale segui **"Giochi in tempo reale: come evitare lag e blocchi"** in
+   `multiplayer/README.md` (host arbitro, 60/s diretto e 30/s Firebase, previsione, azioni decise da chi
+   le fa, ping a schermo, attesa 4 s / fine 15 s, rivincita). Modello: `air-hockey`. Prova sempre con
+   `tools/mp-test/online-test.cjs` (con e senza `--no-direct`) e, per lag/rivincita/uscite, con una
+   copia del gioco con hook di test.
 5. **SEO**: NON cambiare il nome del repo (= indirizzo) né il `title` se il gioco resta lo stesso.
    Aggiorna `description`, `about`, `howToPlay`, `controls`, `tips`, `faq` perché descrivano il gioco
    com'è dopo le modifiche (in inglese, regole del README del template). Multiplayer: `"playMode":
@@ -52,8 +56,9 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
   `Co-Authored-By` o firma di Claude nei messaggi. Messaggi in italiano. Aggiungi `[skip ci]` ai commit
   dei giochi (il sito di anteprima si ricostruisce una volta alla fine dell'esecuzione).
 - Per scrivere in un repo: `add_repo` con `access: "push"`, poi clona come indicato dalla risposta.
-- Mai chat o testo libero tra giocatori. Mai richieste di rete esterne (eccezione: SDK Firebase da
-  gstatic.com solo nel multiplayer). Niente moduli ES: script classici, il gioco deve aprirsi anche
+- Mai chat o testo libero tra giocatori. Mai richieste di rete esterne. Eccezioni, solo nel
+  multiplayer: SDK Firebase da gstatic.com e server STUN pubblici gratuiti (Google, Cloudflare) per il
+  collegamento diretto (approvato dal proprietario il 12/12). Niente moduli ES: script classici, il gioco deve aprirsi anche
   con doppio clic da `index.html`.
 - Non mettere segreti nei repo. La config web Firebase in `multiplayer/firebase-config.js` non è un
   segreto.
@@ -109,11 +114,17 @@ preview e screenshot. Mantieni `title` e slug; aggiorna i testi di `game.json`.
 ## Controlli prima di ogni push (obbligatori)
 
 1. `node --check` su ogni file JS; nessun errore in console aprendo `index.html` con Playwright.
-2. Prova il gioco con Playwright a 1280×720, 390×844 (telefono verticale) e 844×390 (orizzontale):
-   si vede tutto, si inizia, si gioca con tastiera e con tap. Guarda davvero gli screenshot.
-3. `node src/check-game.js <cartella-gioco>` dal repo `pewplay` deve dire "pronto per PewPlay".
-4. `grep` nel repo: nessuna traccia di autori/marchi di terzi (Google, Chromium, Namco, Cirulli, nomi
-   degli autori js13k, URL di CodePen/GitHub di altri).
+2. Prova il gioco con Playwright a 1280×720, 390×844 (telefono verticale) e 844×390 (orizzontale),
+   **in tema chiaro e scuro** (`colorScheme`): si vede tutto, la schermata iniziale sta nello schermo
+   senza scorrere, si inizia, si gioca con tastiera e con tap, pausa e fine partita usano lo stesso
+   pannello. Guarda davvero gli screenshot e controlla il contrasto dei testi (≥ 4.5:1).
+3. Multiplayer: `node tools/mp-test/online-test.cjs <url>` e con `--no-direct` (vedi `tools/mp-test/`).
+4. `node src/check-game.js <cartella-gioco>` dal repo `pewplay` deve dire "pronto per PewPlay".
+5. `grep` nel repo: nessuna traccia di autori/marchi di terzi (Google, Chromium, Namco, Cirulli, nomi
+   degli autori js13k, URL di CodePen/GitHub di altri). Google/gstatic/Firebase/STUN solo dentro
+   `multiplayer/`.
+6. I commit che cambiano solo file `.md` non ricostruiscono l'anteprima: in quel caso lanciala a mano
+   (`gh api -X POST repos/pewplay/pewplay/actions/workflows/deploy.yml/dispatches -f ref=preview -f 'inputs[target]=preview'`).
 
 ## Ogni esecuzione
 
