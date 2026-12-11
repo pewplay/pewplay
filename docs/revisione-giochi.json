@@ -678,9 +678,9 @@
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
    "multiplayer": false,
-   "status": "in-progress",
+   "status": "done",
    "licenses_done": true,
-   "notes": ""
+   "notes": "Restyling 'manifesto stampato': pagina color carta, campo ardesia a tratteggio, 4 quadri piatti nuovi (tramonto, barca, montagne, città), groviglio senza arcobaleno, tolto art.js, menu a tema; rinominato 'qix' nel codice; immagini PNG."
   },
   {
    "repo": "arena-survivor",
