@@ -83,7 +83,7 @@ export function layout(site, p) {
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/manifest.json">
+  <link rel="manifest" href="/manifest.json" crossorigin="use-credentials">
   <meta name="theme-color" content="${esc(site.config.themeColor)}">
   <meta name="robots" content="${site.isPreview || p.noindex ? 'noindex,nofollow' : 'index,follow,max-image-preview:large'}">
   <meta name="description" content="${esc(p.description)}">
