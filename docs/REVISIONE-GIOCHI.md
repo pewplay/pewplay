@@ -32,6 +32,13 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
    `visibilitychange`, schermate di inizio / pausa / fine dentro la pagina, nessun `alert()`. Spazio e
    frecce non devono attivare pulsanti dell'interfaccia del gioco (usa `preventDefault` e togli il focus
    dai pulsanti dopo il clic).
+3b. **Comandi sul telefono** (decisione del proprietario, 12/12): nei giochi in tempo reale lo swipe da
+   solo non basta. Segui il punto 9 di "Interfaccia e grafica" nel README del template: croce direzionale
+   (o levetta) e pulsanti disegnati a schermo, solo col touch, in uno spazio riservato che non copre il
+   campo (verticale sotto, orizzontale di lato); **in "2 players" comandi separati per ogni giocatore**
+   (verticale sotto/sopra, orizzontale sinistra/destra, etichette P1/P2, due dita insieme). Modello:
+   `snake@preview`. Prova con due tocchi contemporanei (CDP `Input.dispatchTouchEvent`). Se trovi un gioco
+   "done" in tempo reale che si comanda solo con swipe o trascinando sul campo, rimettilo `in-progress`.
 4. **Multiplayer** dove ha senso (campo `"multiplayer": true` nel file di stato): online con il modulo
    comune di `pewplay-game-template@preview` → cartella `multiplayer/` (lobby `PewPlayLobby.open({ …,
    gameTitle })`, stanza con codice, partita pubblica, **nessuna chat**). Il gioco resta giocabile
@@ -48,7 +55,7 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
    3. **Online** con il modulo comune `multiplayer/`: partita con **codice** da condividere, **entra con un codice** e **partita pubblica** (Quick match). La lobby `PewPlayLobby.open` le offre già tutte e tre.
    
    Nella schermata iniziale sono tre schede separate ("vs Computer", "2 players", "Online"). Vale anche se nel file di stato `multiplayer` è `false`. In `game.json`: `"playMode": "Both"`, tag `"multiplayer"` e una FAQ sul gioco online e una sul gioco in due sullo stesso dispositivo.
-   Modelli: `air-hockey` (tempo reale) e `scopa` (a turni, carte nascoste). Se trovi un gioco per due già "done" senza uno dei tre modi, rimettilo `in-progress`.
+   Modelli: `air-hockey` (tempo reale), `snake` (da soli + duello, croci separate) e `scopa` (a turni, carte nascoste). Se trovi un gioco per due già "done" senza uno dei tre modi, rimettilo `in-progress`.
 4c. **Anche i giochi "da soli" che hanno una versione a sfida naturale** (decisione del proprietario, 12/12,
    esempio `snake`): duello sullo stesso campo (snake, area-claim), versus con campi affiancati (block-drop),
    gara 1 contro 1 (retro-racer), stessa partita con seme comune e chi fa più punti (whack-a-mole, tap-tiles,

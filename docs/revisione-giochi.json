@@ -676,7 +676,7 @@
    "repo": "area-claim",
    "title": "Area Claim",
    "kind": "original",
-   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): duello di territorio sulla stessa tavola: chi conquista più area allo scadere o taglia la scia dell'altro; vs computer, 2 in locale, online",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): duello di territorio sulla stessa tavola: chi conquista più area allo scadere o taglia la scia dell'altro; vs computer, 2 in locale, online | 12/12: anche croce direzionale a schermo (regola 3b), oggi solo swipe/tocco.",
    "multiplayer": true,
    "status": "in-progress",
    "licenses_done": true,
@@ -1390,7 +1390,7 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey (Solo con Walls/No walls e velocità). 12/12 (richiesta proprietario): aggiunto il duello con tre modi: vs Computer Easy/Normal/Hard, 2 giocatori sullo stesso dispositivo (W A S D + frecce, swipe sulla propria metà), Online con codice/entra con codice/partita pubblica (host arbitro, collegamento diretto + Firebase, ping, attesa 4 s/fine 15 s, rivincita); provato con mp-test con e senza --no-direct. Corretto link in CREDITS/README."
+   "notes": "12/12: FATTO nel modello air-hockey (Solo con Walls/No walls e velocità). 12/12 (richiesta proprietario): aggiunto il duello con tre modi: vs Computer Easy/Normal/Hard, 2 giocatori sullo stesso dispositivo (W A S D + frecce, swipe sulla propria metà), Online con codice/entra con codice/partita pubblica (host arbitro, collegamento diretto + Firebase, ping, attesa 4 s/fine 15 s, rivincita); provato con mp-test con e senza --no-direct. Corretto link in CREDITS/README. 12/12: aggiunte croci direzionali a schermo (una per giocatore in 2 players): modello per la regola 3b."
   },
   {
    "repo": "snakes-and-ladders",
