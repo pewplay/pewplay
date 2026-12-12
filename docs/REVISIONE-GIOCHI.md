@@ -43,6 +43,11 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
    contemporanei (CDP `Input.dispatchTouchEvent`). Se trovi un gioco "done" in tempo reale che si comanda
    solo con swipe o trascinando sul campo, o con i comandi in posti che sprecano spazio, rimettilo
    `in-progress`.
+3c. **Margini dal bordo dello schermo** (decisione del proprietario, 12/12): sul telefono niente tocca il
+   bordo. Punto 10 di "Interfaccia e grafica" nel README del template: campo, punteggio e scritte a ≥ 16 px
+   dai bordi, comandi a schermo a ≥ 24 px dai lati e ≥ 26 px dal fondo con 14 px dal campo, pulsanti in alto
+   a 12 px, più `env(safe-area-inset-*)`. Modelli: `snake`, `blast-maze`, `alien-wave` (`preview`).
+   Controllalo negli screenshot a 390×844, 320×568 e 844×390 in **ogni** gioco che sistemi.
 4. **Multiplayer** dove ha senso (campo `"multiplayer": true` nel file di stato): online con il modulo
    comune di `pewplay-game-template@preview` → cartella `multiplayer/` (lobby `PewPlayLobby.open({ …,
    gameTitle })`, stanza con codice, partita pubblica, **nessuna chat**). Il gioco resta giocabile
