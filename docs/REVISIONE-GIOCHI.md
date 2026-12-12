@@ -52,6 +52,11 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
    menu). Controllalo negli screenshot a 390×844, 320×568 e 844×390 in **ogni** gioco che sistemi, anche con
    `python3 tools/corner-check/corner-check.py <screenshot>` (lo sfondo a tutto schermo può essere segnalato
    senza problemi: guarda l'angolo ingrandito).
+   Controlla anche il gioco **dentro la pagina del sito** (barra del sito in alto con indietro, tema e schermo
+   intero; barra sotto il gioco), in verticale, in orizzontale e **a schermo intero**, dove gli angoli del
+   gioco sono quelli dello schermo: `node tools/page-preview/page-preview.mjs ../<gioco> /tmp/pagina`, poi
+   servi la cartella e apri `/`. La barra del sito sta già a 24 px dai lati sui dispositivi touch
+   (`src/assets/site.css`, sezione "Angoli arrotondati dei telefoni"): non riportarla a 12 px.
 4. **Multiplayer** dove ha senso (campo `"multiplayer": true` nel file di stato): online con il modulo
    comune di `pewplay-game-template@preview` → cartella `multiplayer/` (lobby `PewPlayLobby.open({ …,
    gameTitle })`, stanza con codice, partita pubblica, **nessuna chat**). Il gioco resta giocabile
