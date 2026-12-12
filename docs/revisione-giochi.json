@@ -8,9 +8,9 @@
    "kind": "special",
    "why": "riscrivere: origine non tua; nuovo multiplayer con il modulo comune (codice + partita pubblica)",
    "multiplayer": true,
-   "status": "todo",
+   "status": "in-progress",
    "licenses_done": false,
-   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto.",
+   "notes": "2026-12-12: in lavorazione.",
    "images_done": false
   },
   {
@@ -19,9 +19,9 @@
    "kind": "special",
    "why": "riscrivere grafica e codice: sprite Google, codice Chromium. Stesso slug e titolo",
    "multiplayer": false,
-   "status": "todo",
+   "status": "in-progress",
    "licenses_done": false,
-   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto.",
+   "notes": "2026-12-12: in lavorazione.",
    "images_done": false
   },
   {
@@ -30,9 +30,9 @@
    "kind": "special",
    "why": "riscrivere da zero: GPL-3.0 + sprite/suoni Namco + marchio. Nuovo gioco a labirinto originale, nuovo titolo \"Maze Muncher\", nuovo slug maze-muncher con redirect 301",
    "multiplayer": false,
-   "status": "todo",
+   "status": "in-progress",
    "licenses_done": false,
-   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto.",
+   "notes": "2026-12-12: in lavorazione.",
    "images_done": false
   },
   {
@@ -41,9 +41,9 @@
    "kind": "special",
    "why": "codice Google proprietario: draft true + redirect 301 a /solitario/",
    "multiplayer": false,
-   "status": "todo",
+   "status": "in-progress",
    "licenses_done": false,
-   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto. Il redirect /solitario-google/* va aggiunto insieme a draft:true.",
+   "notes": "2026-12-12: in lavorazione.",
    "images_done": false
   },
   {
@@ -52,9 +52,9 @@
    "kind": "special",
    "why": "riscrivere: origine sconosciuta (Klondike)",
    "multiplayer": false,
-   "status": "todo",
+   "status": "in-progress",
    "licenses_done": false,
-   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto.",
+   "notes": "2026-12-12: in lavorazione.",
    "images_done": false
   },
   {
