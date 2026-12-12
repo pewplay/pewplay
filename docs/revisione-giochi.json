@@ -10,7 +10,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto."
+   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto.",
+   "images_done": false
   },
   {
    "repo": "dino",
@@ -20,7 +21,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto."
+   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto.",
+   "images_done": false
   },
   {
    "repo": "Pac-Man",
@@ -30,7 +32,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto."
+   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto.",
+   "images_done": false
   },
   {
    "repo": "solitario-google",
@@ -40,7 +43,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto. Il redirect /solitario-google/* va aggiunto insieme a draft:true."
+   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto. Il redirect /solitario-google/* va aggiunto insieme a draft:true.",
+   "images_done": false
   },
   {
    "repo": "solitario",
@@ -50,7 +54,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto."
+   "notes": "2026-12-11: repo non autorizzato in scrittura per l'attività programmata (push rifiutato): da rifare quando il repo viene aggiunto.",
+   "images_done": false
   },
   {
    "repo": "2048",
@@ -60,7 +65,8 @@
    "multiplayer": false,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schermata iniziale a scheda (Classic 4×4, record punti e tempo), pannello unico pausa/vittoria/fine con Main menu, tema chiaro/scuro del sito, tessere piatte con contrasto ≥ 4.5:1, immagini e testi rifatti. Gioco per una persona."
+   "notes": "12/12: FATTO nel modello air-hockey: schermata iniziale a scheda (Classic 4×4, record punti e tempo), pannello unico pausa/vittoria/fine con Main menu, tema chiaro/scuro del sito, tessere piatte con contrasto ≥ 4.5:1, immagini e testi rifatti. Gioco per una persona.",
+   "images_done": false
   },
   {
    "repo": "2048-with-save",
@@ -70,7 +76,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "2048-with-ai",
@@ -80,7 +87,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "capitals-quiz",
@@ -90,7 +98,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "flag-quiz",
@@ -100,7 +109,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "letter-grid",
@@ -110,7 +120,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "word-hive",
@@ -120,7 +131,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "word-ladder",
@@ -130,7 +142,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "word-scramble",
@@ -140,7 +153,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "90-Second-Minesweeper",
@@ -150,7 +164,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "Tower-of-Hanoi",
@@ -160,7 +175,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "angle",
@@ -170,7 +186,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "archery-duel",
@@ -180,7 +197,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "audio-dash",
@@ -190,7 +208,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "back-to-the-island",
@@ -200,7 +219,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "bridge-the-gap",
@@ -210,7 +230,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "castle-conquest",
@@ -220,7 +241,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "catculus",
@@ -230,7 +252,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "cathedral-builder",
@@ -240,7 +263,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "chess-ai",
@@ -250,7 +274,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "click-game",
@@ -260,7 +285,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "color-collision",
@@ -270,7 +296,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "color-guess",
@@ -280,7 +307,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "coloron",
@@ -290,7 +318,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "cosmic-merge",
@@ -300,7 +329,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "cube-ninja",
@@ -310,7 +340,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "datacentre-simulator",
@@ -320,7 +351,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "dont-step-on-thirteen",
@@ -330,7 +362,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "dry-land",
@@ -340,7 +373,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "errands-of-iris",
@@ -350,7 +384,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "escape-from-earth",
@@ -360,7 +395,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "escape-the-pit",
@@ -370,7 +406,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "fall-back-hero",
@@ -380,7 +417,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "fishing",
@@ -390,7 +428,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "get-gerry-home",
@@ -400,7 +439,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "ghost-river",
@@ -410,7 +450,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "glitch-hunter",
@@ -420,7 +461,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "glitched-15-puzzle",
@@ -430,7 +472,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "glyph-o-tron",
@@ -440,7 +483,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "huecorn",
@@ -450,7 +494,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "khan-westward-conquest",
@@ -460,7 +505,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "lock-picking",
@@ -470,7 +516,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "low-battery",
@@ -480,7 +527,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "match-the-color",
@@ -490,7 +538,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "neon-loop",
@@ -500,7 +549,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "number-sort",
@@ -510,7 +560,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "rainbow-runner",
@@ -520,7 +571,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "reconnect",
@@ -530,7 +582,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "rooftop-cat",
@@ -540,7 +593,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "sasso-carta-forbici",
@@ -550,7 +604,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "shooting-ball",
@@ -560,7 +615,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "skull-match",
@@ -570,7 +626,8 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: tre schede (vs Computer Easy/Normal/Hard, 2 giocatori a turni sullo stesso dispositivo, Online con codice/entra con codice/partita pubblica, modulo 1.2.0), host arbitro con seme condiviso e stato completo dopo ogni azione, battito 2 s, attesa 9 s, uscita 30 s, rivincita; tema chiaro/scuro, power-up piatti; playMode Both, FAQ online e locale. Provato con mp-test (diretto e --no-direct)."
+   "notes": "12/12: FATTO nel modello air-hockey: tre schede (vs Computer Easy/Normal/Hard, 2 giocatori a turni sullo stesso dispositivo, Online con codice/entra con codice/partita pubblica, modulo 1.2.0), host arbitro con seme condiviso e stato completo dopo ogni azione, battito 2 s, attesa 9 s, uscita 30 s, rivincita; tema chiaro/scuro, power-up piatti; playMode Both, FAQ online e locale. Provato con mp-test (diretto e --no-direct).",
+   "images_done": false
   },
   {
    "repo": "stacker",
@@ -580,7 +637,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "stranded-in-space",
@@ -590,7 +648,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "sudoku",
@@ -600,7 +659,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "tic-tac-toe",
@@ -610,7 +670,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "tower-blocks",
@@ -620,7 +681,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "train-puzzle",
@@ -630,7 +692,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "typing-race",
@@ -640,7 +703,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "web-crawler",
@@ -650,7 +714,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "air-hockey",
@@ -660,7 +725,8 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: MODELLO approvato dal proprietario. Tavolo chiaro con bordo grafite, schermata iniziale a schede (pp-start), pannello unico per pausa/fine, tema chiaro/scuro del sito, online con collegamento diretto WebRTC + Firebase, previsione del disco, colpi decisi da chi li fa, ping, attesa/uscita avversario, rivincita."
+   "notes": "12/12: MODELLO approvato dal proprietario. Tavolo chiaro con bordo grafite, schermata iniziale a schede (pp-start), pannello unico per pausa/fine, tema chiaro/scuro del sito, online con collegamento diretto WebRTC + Firebase, previsione del disco, colpi decisi da chi li fa, ping, attesa/uscita avversario, rivincita.",
+   "images_done": false
   },
   {
    "repo": "alien-wave",
@@ -670,7 +736,8 @@
    "multiplayer": false,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Classic (Easy/Normal/Hard) e nuovo Last stand, pannello unico pausa/fine, tema chiaro/scuro, cielo a bande piatte senza neon né gradienti, record per modo; cover.png (tolta cover.jpg), preview e screenshot nuovi, testi aggiornati."
+   "notes": "12/12: FATTO nel modello air-hockey: schede Classic (Easy/Normal/Hard) e nuovo Last stand, pannello unico pausa/fine, tema chiaro/scuro, cielo a bande piatte senza neon né gradienti, record per modo; cover.png (tolta cover.jpg), preview e screenshot nuovi, testi aggiornati. 12/12: comandi a schermo sul telefono (regola 3b) con disposizione che lascia il campo più grande: ◀ ▶ + FIRE sotto o ai lati.",
+   "images_done": false
   },
   {
    "repo": "area-claim",
@@ -680,7 +747,8 @@
    "multiplayer": true,
    "status": "in-progress",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Classic e nuovo Relaxed, pannello unico pausa/fine, tema chiaro/scuro, campo pulito, tocco per muoversi oltre allo swipe; corretto bug delle frecce col campo ruotato sul telefono; cover.png (tolta cover.jpg), preview e screenshot nuovi. 12/12: RIAPERTO su richiesta del proprietario: mancano i tre modi per due (vedi why)."
+   "notes": "12/12: FATTO nel modello air-hockey: schede Classic e nuovo Relaxed, pannello unico pausa/fine, tema chiaro/scuro, campo pulito, tocco per muoversi oltre allo swipe; corretto bug delle frecce col campo ruotato sul telefono; cover.png (tolta cover.jpg), preview e screenshot nuovi. 12/12: RIAPERTO su richiesta del proprietario: mancano i tre modi per due (vedi why).",
+   "images_done": false
   },
   {
    "repo": "arena-survivor",
@@ -690,7 +758,8 @@
    "multiplayer": false,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Endless Easy/Normal/Hard e corsa di 5 minuti, pannello unico per pausa, scelta poteri (tasti 1–3) e fine, tema chiaro/scuro con due palette, record per livello; corretti '1 kills' e chiave dei record; immagini e testi SEO nuovi."
+   "notes": "12/12: FATTO nel modello air-hockey: schede Endless Easy/Normal/Hard e corsa di 5 minuti, pannello unico per pausa, scelta poteri (tasti 1–3) e fine, tema chiaro/scuro con due palette, record per livello; corretti '1 kills' e chiave dei record; immagini e testi SEO nuovi.",
+   "images_done": false
   },
   {
    "repo": "backgammon",
@@ -700,7 +769,8 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: tre schede (vs Computer Easy/Normal/Hard, 2 giocatori sullo stesso dispositivo, Online con codice/entra con codice/partita pubblica, modulo 1.2.0), host arbitro che tira i dadi e controlla le mosse, l'ospite gioca il Nero dal suo lato, battito 2 s, attesa 9 s, uscita 30 s, rivincita; pannello unico, tema chiaro/scuro, tavola piatta, Undo/Done come pulsanti; tolto kit.js, testi e immagini nuovi."
+   "notes": "12/12: FATTO nel modello air-hockey: tre schede (vs Computer Easy/Normal/Hard, 2 giocatori sullo stesso dispositivo, Online con codice/entra con codice/partita pubblica, modulo 1.2.0), host arbitro che tira i dadi e controlla le mosse, l'ospite gioca il Nero dal suo lato, battito 2 s, attesa 9 s, uscita 30 s, rivincita; pannello unico, tema chiaro/scuro, tavola piatta, Undo/Done come pulsanti; tolto kit.js, testi e immagini nuovi.",
+   "images_done": false
   },
   {
    "repo": "ball-sort",
@@ -710,7 +780,8 @@
    "multiplayer": false,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Levels (riprende dal livello raggiunto) e nuovo Quick puzzle Small/Medium/Large, pannello unico pausa/fine, tema chiaro/scuro, pulsanti Undo/+ Tube/Restart in HTML, tolto kit.js; immagini e testi SEO nuovi. Gioco per una persona."
+   "notes": "12/12: FATTO nel modello air-hockey: schede Levels (riprende dal livello raggiunto) e nuovo Quick puzzle Small/Medium/Large, pannello unico pausa/fine, tema chiaro/scuro, pulsanti Undo/+ Tube/Restart in HTML, tolto kit.js; immagini e testi SEO nuovi. Gioco per una persona.",
+   "images_done": false
   },
   {
    "repo": "beach-volley",
@@ -720,7 +791,8 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: tre schede (vs Computer Easy/Normal/Hard, 2 giocatori sullo stesso dispositivo con A D W / frecce o pulsanti per lato, Online con codice/entra con codice/partita pubblica), host arbitro, collegamento diretto, previsione della palla, colpi decisi da chi li fa, ping, attesa 4 s / fine 15 s, rivincita; spiaggia piatta, tolti kit.js e art.js; partita fissa al primo a 11 (scarto 2); immagini png e testi nuovi."
+   "notes": "12/12: FATTO nel modello air-hockey: tre schede (vs Computer Easy/Normal/Hard, 2 giocatori sullo stesso dispositivo con A D W / frecce o pulsanti per lato, Online con codice/entra con codice/partita pubblica), host arbitro, collegamento diretto, previsione della palla, colpi decisi da chi li fa, ping, attesa 4 s / fine 15 s, rivincita; spiaggia piatta, tolti kit.js e art.js; partita fissa al primo a 11 (scarto 2); immagini png e testi nuovi.",
+   "images_done": false
   },
   {
    "repo": "blackjack",
@@ -730,7 +802,8 @@
    "multiplayer": false,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Classic (fiches salvate) e Practice (suggerimento della mossa), pannello unico pausa/fine, tema chiaro/scuro, tavolo e carte piatti (cards.js originale tenuto), comandi in pulsanti grandi con tastiera (split su X, P = pausa); tolto kit.js, testi e immagini nuovi. Gioco per una persona contro il banco."
+   "notes": "12/12: FATTO nel modello air-hockey: schede Classic (fiches salvate) e Practice (suggerimento della mossa), pannello unico pausa/fine, tema chiaro/scuro, tavolo e carte piatti (cards.js originale tenuto), comandi in pulsanti grandi con tastiera (split su X, P = pausa); tolto kit.js, testi e immagini nuovi. Gioco per una persona contro il banco.",
+   "images_done": false
   },
   {
    "repo": "blast-maze",
@@ -740,7 +813,8 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: tre schede (vs Computer Easy/Normal/Hard con 1–3 rivali, 2 giocatori sullo stesso dispositivo con tastiere o metà schermo, Online con codice/entra con codice/partita pubblica), host arbitro, collegamento diretto, previsione del proprio bomberino, ping, attesa/uscita, rivincita; campo piatto senza art.js/kit.js; round di 2 minuti; immagini e testi nuovi. Da migliorare: a 844×390 il campo è piccolo (barra in alto ~78 px)."
+   "notes": "12/12: FATTO nel modello air-hockey: tre schede (vs Computer Easy/Normal/Hard con 1–3 rivali, 2 giocatori sullo stesso dispositivo con tastiere o metà schermo, Online con codice/entra con codice/partita pubblica), host arbitro, collegamento diretto, previsione del proprio bomberino, ping, attesa/uscita, rivincita; campo piatto senza art.js/kit.js; round di 2 minuti; immagini e testi nuovi. Da migliorare: a 844×390 il campo è piccolo (barra in alto ~78 px). 12/12: comandi a schermo sul telefono (regola 3b) con disposizione che lascia il campo più grande: croce + bomba per giocatore, in due tutti sotto (P1 sinistra, P2 destra) o ai lati.",
+   "images_done": false
   },
   {
    "repo": "block-drop",
@@ -750,7 +824,8 @@
    "multiplayer": true,
    "status": "in-progress",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Marathon, Sprint e Ultra, pannello unico pausa/fine, tema chiaro/scuro, campo piatto senza texture, pulsanti touch disegnati per telefono verticale e orizzontale (anche Hold), tolto art.js; record per modo, cover.png (tolta cover.jpg), preview e screenshot PNG nuovi, testi SEO aggiornati. 12/12: RIAPERTO su richiesta del proprietario: mancano i tre modi per due (vedi why)."
+   "notes": "12/12: FATTO nel modello air-hockey: schede Marathon, Sprint e Ultra, pannello unico pausa/fine, tema chiaro/scuro, campo piatto senza texture, pulsanti touch disegnati per telefono verticale e orizzontale (anche Hold), tolto art.js; record per modo, cover.png (tolta cover.jpg), preview e screenshot PNG nuovi, testi SEO aggiornati. 12/12: RIAPERTO su richiesta del proprietario: mancano i tre modi per due (vedi why).",
+   "images_done": false
   },
   {
    "repo": "block-fit",
@@ -760,7 +835,8 @@
    "multiplayer": false,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Classic e Three minutes, pannello unico pausa/fine, tema chiaro/scuro, tavola piatta (tolto il legno), gioco anche da tastiera (1–3/Q/E, frecce, Spazio), tolto art.js; record per modo, cover.png (tolta cover.jpg), preview e screenshot nuovi, testi SEO aggiornati. 12/12: corretto il link sbagliato (pewplay.com/./) in CREDITS e README."
+   "notes": "12/12: FATTO nel modello air-hockey: schede Classic e Three minutes, pannello unico pausa/fine, tema chiaro/scuro, tavola piatta (tolto il legno), gioco anche da tastiera (1–3/Q/E, frecce, Spazio), tolto art.js; record per modo, cover.png (tolta cover.jpg), preview e screenshot nuovi, testi SEO aggiornati. 12/12: corretto il link sbagliato (pewplay.com/./) in CREDITS e README.",
+   "images_done": false
   },
   {
    "repo": "bowling",
@@ -770,7 +846,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura. 12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b)."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura. 12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b).",
+   "images_done": false
   },
   {
    "repo": "box-pusher",
@@ -780,7 +857,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "brick-breaker",
@@ -790,7 +868,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "briscola",
@@ -800,7 +879,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "bubble-melon",
@@ -810,7 +890,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "bubble-shooter",
@@ -820,7 +901,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "cave-flyer",
@@ -830,7 +912,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "checkers",
@@ -840,7 +923,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "city-shield",
@@ -850,7 +934,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "clay-shooting",
@@ -860,7 +945,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "code-breaker",
@@ -870,7 +956,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "color-echo",
@@ -880,7 +967,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "crazy-eights",
@@ -890,7 +978,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "curling",
@@ -900,7 +989,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura. 12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b)."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura. 12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b).",
+   "images_done": false
   },
   {
    "repo": "darts",
@@ -910,7 +1000,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura. 12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b)."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura. 12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b).",
+   "images_done": false
   },
   {
    "repo": "dominoes",
@@ -920,7 +1011,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "dots-and-boxes",
@@ -930,7 +1022,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "five-in-a-row",
@@ -940,7 +1033,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "four-in-a-row",
@@ -950,7 +1044,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "fraction-pizza",
@@ -960,7 +1055,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "free-throw",
@@ -970,7 +1066,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "freecell",
@@ -980,7 +1077,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "fruit-slash",
@@ -990,7 +1088,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "gem-swap",
@@ -1000,7 +1099,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "gin-rummy",
@@ -1010,7 +1110,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "go",
@@ -1020,7 +1121,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "golf-solitaire",
@@ -1030,7 +1132,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "hangman",
@@ -1040,7 +1143,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "hearts",
@@ -1050,7 +1154,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "hex",
@@ -1060,7 +1165,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "jigsaw",
@@ -1070,7 +1176,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "light-bikes",
@@ -1080,7 +1187,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "lights-out",
@@ -1090,7 +1198,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "ludo",
@@ -1100,7 +1209,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "magic-cube",
@@ -1110,7 +1220,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "mahjong-connect",
@@ -1120,7 +1231,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "mahjong-solitaire",
@@ -1130,7 +1242,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "mancala",
@@ -1140,7 +1253,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "math-sprint",
@@ -1150,7 +1264,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "memory-match",
@@ -1160,7 +1275,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura. 12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b)."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura. 12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b).",
+   "images_done": false
   },
   {
    "repo": "mill",
@@ -1170,7 +1286,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "mini-golf",
@@ -1180,7 +1297,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura. 12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b)."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura. 12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b).",
+   "images_done": false
   },
   {
    "repo": "moon-lander",
@@ -1190,7 +1308,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "number-path",
@@ -1200,7 +1319,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "paper-plane",
@@ -1210,7 +1330,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "parking-jam",
@@ -1220,7 +1341,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "peg-solitaire",
@@ -1230,7 +1352,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "penalty-shootout",
@@ -1240,7 +1363,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "picture-cross",
@@ -1250,7 +1374,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "pinball",
@@ -1260,7 +1385,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "pool",
@@ -1270,7 +1396,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura. 12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b)."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura. 12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b).",
+   "images_done": false
   },
   {
    "repo": "pyramid-solitaire",
@@ -1280,7 +1407,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "retro-racer",
@@ -1290,7 +1418,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "reversi",
@@ -1300,7 +1429,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "road-hopper",
@@ -1310,7 +1440,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "roll-block",
@@ -1320,7 +1451,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "rubamazzo",
@@ -1330,7 +1462,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "scopa",
@@ -1340,7 +1473,8 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO (approvato dal proprietario) nel modello air-hockey: schermata a schede, tema chiaro/scuro, online con codice/partita pubblica, host arbitro, collegamento diretto. NON ancora sul repo: il proprietario carica lui lo zip sul branch preview (repo non autorizzato per l'attività). Da aggiungere in seguito: 2 giocatori in locale passando il dispositivo."
+   "notes": "12/12: FATTO (approvato dal proprietario) nel modello air-hockey: schermata a schede, tema chiaro/scuro, online con codice/partita pubblica, host arbitro, collegamento diretto. NON ancora sul repo: il proprietario carica lui lo zip sul branch preview (repo non autorizzato per l'attività). Da aggiungere in seguito: 2 giocatori in locale passando il dispositivo.",
+   "images_done": false
   },
   {
    "repo": "sea-battle",
@@ -1350,7 +1484,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "sette-e-mezzo",
@@ -1360,7 +1495,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "ski-slalom",
@@ -1370,7 +1506,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "sky-jumper",
@@ -1380,7 +1517,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "snake",
@@ -1390,7 +1528,8 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey (Solo con Walls/No walls e velocità). 12/12 (richiesta proprietario): aggiunto il duello con tre modi: vs Computer Easy/Normal/Hard, 2 giocatori sullo stesso dispositivo (W A S D + frecce, swipe sulla propria metà), Online con codice/entra con codice/partita pubblica (host arbitro, collegamento diretto + Firebase, ping, attesa 4 s/fine 15 s, rivincita); provato con mp-test con e senza --no-direct. Corretto link in CREDITS/README. 12/12: aggiunte croci direzionali a schermo (una per giocatore in 2 players): modello per la regola 3b."
+   "notes": "12/12: FATTO nel modello air-hockey (Solo con Walls/No walls e velocità). 12/12 (richiesta proprietario): aggiunto il duello con tre modi: vs Computer Easy/Normal/Hard, 2 giocatori sullo stesso dispositivo (W A S D + frecce, swipe sulla propria metà), Online con codice/entra con codice/partita pubblica (host arbitro, collegamento diretto + Firebase, ping, attesa 4 s/fine 15 s, rivincita); provato con mp-test con e senza --no-direct. Corretto link in CREDITS/README. 12/12: aggiunte croci direzionali a schermo (una per giocatore in 2 players): modello per la regola 3b. Croci poi messe tutte e due sotto (P1 sinistra, P2 destra) scegliendo la disposizione col campo più grande.",
+   "images_done": false
   },
   {
    "repo": "snakes-and-ladders",
@@ -1400,7 +1539,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "space-rocks",
@@ -1410,7 +1550,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "spider-solitaire",
@@ -1420,7 +1561,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "star-checkers",
@@ -1430,7 +1572,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "star-dodger",
@@ -1440,7 +1583,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "tangram",
@@ -1450,7 +1594,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "tank-duel",
@@ -1460,7 +1605,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "tap-tiles",
@@ -1470,7 +1616,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "tell-the-time",
@@ -1480,7 +1627,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "tennis",
@@ -1490,7 +1638,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "times-tables",
@@ -1500,7 +1649,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "tower-defense",
@@ -1510,7 +1660,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "tressette",
@@ -1520,7 +1671,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "tripeaks",
@@ -1530,7 +1682,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "umbrella-cat",
@@ -1540,7 +1693,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "video-poker",
@@ -1550,7 +1704,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "whack-a-mole",
@@ -1560,7 +1715,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "word-guess",
@@ -1570,7 +1726,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "word-search",
@@ -1580,7 +1737,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "yacht-dice",
@@ -1590,7 +1748,8 @@
    "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   },
   {
    "repo": "yukon",
@@ -1600,7 +1759,8 @@
    "multiplayer": false,
    "status": "todo",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
+   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "images_done": false
   }
  ]
 }

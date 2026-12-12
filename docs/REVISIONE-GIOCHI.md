@@ -34,11 +34,15 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
    dai pulsanti dopo il clic).
 3b. **Comandi sul telefono** (decisione del proprietario, 12/12): nei giochi in tempo reale lo swipe da
    solo non basta. Segui il punto 9 di "Interfaccia e grafica" nel README del template: croce direzionale
-   (o levetta) e pulsanti disegnati a schermo, solo col touch, in uno spazio riservato che non copre il
-   campo (verticale sotto, orizzontale di lato); **in "2 players" comandi separati per ogni giocatore**
-   (verticale sotto/sopra, orizzontale sinistra/destra, etichette P1/P2, due dita insieme). Modello:
-   `snake@preview`. Prova con due tocchi contemporanei (CDP `Input.dispatchTouchEvent`). Se trovi un gioco
-   "done" in tempo reale che si comanda solo con swipe o trascinando sul campo, rimettilo `in-progress`.
+   (o levetta) e pulsanti disegnati a schermo, solo col touch, in uno spazio riservato che non copre mai il
+   campo. **Usa bene lo spazio**: prova le disposizioni possibili e tieni quella che lascia il campo più
+   grande (il campo prende tutto lo spazio rimasto). **In "2 players" i comandi dei due giocatori stanno
+   tutti e due sotto, P1 a sinistra e P2 a destra** (in orizzontale anche ai due lati del campo), mai uno
+   sopra e uno sotto; colore del giocatore ben visibile, due dita insieme. Modelli (`preview`): `snake`,
+   `blast-maze`, `alien-wave`. Prova a 390×844, 320×568, 844×390 e 768×1024 con touch, e due tocchi
+   contemporanei (CDP `Input.dispatchTouchEvent`). Se trovi un gioco "done" in tempo reale che si comanda
+   solo con swipe o trascinando sul campo, o con i comandi in posti che sprecano spazio, rimettilo
+   `in-progress`.
 4. **Multiplayer** dove ha senso (campo `"multiplayer": true` nel file di stato): online con il modulo
    comune di `pewplay-game-template@preview` → cartella `multiplayer/` (lobby `PewPlayLobby.open({ …,
    gameTitle })`, stanza con codice, partita pubblica, **nessuna chat**). Il gioco resta giocabile
@@ -92,8 +96,9 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
 2. Se `licenses_done` è `false`: copia `LICENSE` e `LICENSE-ASSETS` dal template, scrivi `CREDITS.md`
    e `README.md` come in `tools/apply-ownership.py` (`build_files`), oppure usa quella funzione.
 3. Multiplayer se `multiplayer: true`.
-4. Rifai `cover.png` (1280×720), `preview.png` (512×512) e gli screenshot (1280×720) se l'aspetto è
-   cambiato: catturali dal gioco vero (Playwright + `/usr/bin/google-chrome`).
+4. **Immagini: non rifarle adesso** (decisione del proprietario, 12/12). `cover.png`, `preview.png` e gli
+   screenshot si rifanno tutti insieme alla fine della revisione (vedi "Immagini alla fine"). Lascia
+   `images_done: false` nel file di stato.
 
 ### `original-pieces` — originale con un pezzo di terzi
 - `capitals-quiz`, `flag-quiz`: togli `flags/` (flag-icons, MIT) e disegna le bandiere in codice
@@ -110,8 +115,9 @@ Riscrivi **da zero**: nuovo `index.html`, `style.css`, `game.js` e grafica/suoni
 l'originale per capire regole e sensazione, poi scrivi una tua implementazione. Le meccaniche di gioco si
 possono tenere; codice, immagini, suoni, testi e nomi di personaggi no. Cancella tutti i file del
 vecchio gioco (comprese le cartelle `assets/`, `js/`, font, `PEWPLAY-ADAPTATION.md`, vecchie LICENSE di
-terzi). Poi licenze PewPlay + `CREDITS.md` + `README.md` come per gli originali, e rifai cover,
-preview e screenshot. Mantieni `title` e slug; aggiorna i testi di `game.json`.
+terzi). Poi licenze PewPlay + `CREDITS.md` + `README.md` come per gli originali. Le immagini si rifanno
+alla fine (vedi "Immagini alla fine"): quelle vecchie restano finché non tocca a loro, e sono le prime da
+rifare perché mostrano il gioco di terzi. Mantieni `title` e slug; aggiorna i testi di `game.json`.
 
 ### `special`
 - `ping-pong-multiplayer`: riscrivi un ping pong originale con modalità contro il computer, 2 giocatori
@@ -151,7 +157,10 @@ preview e screenshot. Mantieni `title` e slug; aggiorna i testi di `game.json`.
 ## Ogni esecuzione
 
 1. Clona `pewplay/pewplay` (push), `git checkout preview`, leggi questo file e il file di stato.
-2. Se tutti i giochi sono `done`: lancia la build dell'anteprima (Actions → Deploy → workflow_dispatch,
+2. Se tutti i giochi sono `done` ma qualcuno ha ancora `images_done: false`: fai il giro delle immagini
+   (vedi "Immagini alla fine"), fino a 10 giochi per esecuzione, prima i `rewrite`. Quando le immagini sono
+   tutte fatte, passa al punto seguente.
+2a. Se tutti i giochi sono `done` e hanno `images_done: true`: lancia la build dell'anteprima (Actions → Deploy → workflow_dispatch,
    target preview, oppure `gh workflow run deploy.yml --ref preview -f target=preview` se il workflow lo
    accetta), controllala, invia al proprietario un riepilogo (giochi fatti, note, cosa deve fare lui:
    rinominare `Pac-Man`, lanciare `tools/apply-ownership.py` per il campo Website, poi il merge) e fermati
@@ -170,3 +179,13 @@ preview e screenshot. Mantieni `title` e slug; aggiorna i testi di `game.json`.
 5. A fine esecuzione: se hai cambiato qualcosa nel repo `pewplay` o in almeno un gioco, avvia una build
    dell'anteprima (push di un commit senza `[skip ci]` sul file di stato basta: il sito si ricostruisce
    ai push su `preview`). Invia un breve riepilogo al proprietario con SendUserMessage.
+
+## Immagini alla fine
+
+Decisione del proprietario (12/12): copertine e screenshot si fanno **una volta sola, alla fine**, quando
+tutti i giochi sono sistemati. Per ogni gioco con `images_done: false`, sul branch `preview`:
+1. `cover.png` 1280×720, `screenshots/1-3.png` 1280×720 e `preview.png` 512×512 catturati dal gioco vero con
+   Playwright + `/usr/bin/google-chrome`: momenti di partita belli e diversi, almeno uno in tema scuro; nei
+   giochi per due uno screenshot del duello. `preview.png` è un'icona (soggetto al centro, niente testo).
+2. Guarda davvero le immagini; `node src/check-game.js <cartella>` deve dire "pronto per PewPlay".
+3. Commit "Immagini nuove … [skip ci]", push, poi nel file di stato `images_done: true`.
