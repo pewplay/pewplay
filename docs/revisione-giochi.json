@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "rules": "vedi docs/REVISIONE-GIOCHI.md",
  "games": [
   {
@@ -58,9 +58,9 @@
    "kind": "special",
    "why": "riscrivere da zero (originale di Gabriele Cirulli)",
    "multiplayer": false,
-   "status": "in-progress",
+   "status": "done",
    "licenses_done": true,
-   "notes": "Riscritto da zero (codice, grafica navy/gradiente, suoni generati), undo di una mossa, timer con record di tempo, pausa; non salva la partita in corso (lo fa 2048-with-save). Licenze PewPlay. 12/12: DA RIALLINEARE al modello air-hockey (schermata iniziale a schede, tema chiaro/scuro). Il campo di gioco va bene."
+   "notes": "12/12: FATTO nel modello air-hockey: schermata iniziale a scheda (Classic 4×4, record punti e tempo), pannello unico pausa/vittoria/fine con Main menu, tema chiaro/scuro del sito, tessere piatte con contrasto ≥ 4.5:1, immagini e testi rifatti. Gioco per una persona."
   },
   {
    "repo": "2048-with-save",
@@ -568,9 +568,9 @@
    "kind": "rewrite",
    "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
    "multiplayer": true,
-   "status": "in-progress",
+   "status": "done",
    "licenses_done": true,
-   "notes": "Riscritto da zero: match-3 a turni 7×7 con pezzi disegnati in canvas (teschio, zucca, pipistrello, fantasma, pozione, luna), power-up lama/raggio/scintilla/bomba a catena, bot 3 livelli o 2 giocatori, tastiera+touch, suoni generati. Autore PewPlay, licenze MIT+CC BY. 12/12: DA RIALLINEARE al modello air-hockey (schermata iniziale a schede, tema chiaro/scuro). Il campo di gioco va bene. 12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b)."
+   "notes": "12/12: FATTO nel modello air-hockey: tre schede (vs Computer Easy/Normal/Hard, 2 giocatori a turni sullo stesso dispositivo, Online con codice/entra con codice/partita pubblica, modulo 1.2.0), host arbitro con seme condiviso e stato completo dopo ogni azione, battito 2 s, attesa 9 s, uscita 30 s, rivincita; tema chiaro/scuro, power-up piatti; playMode Both, FAQ online e locale. Provato con mp-test (diretto e --no-direct)."
   },
   {
    "repo": "stacker",
@@ -668,9 +668,9 @@
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
    "multiplayer": false,
-   "status": "in-progress",
+   "status": "done",
    "licenses_done": true,
-   "notes": "Restyling 'tramonto arcade' piatto con contorni (alieni ciclopi, sole a righe, griglia neon, mattoncini viola), tolto art.js, menu del kit con tema proprio, HUD monospace; immagini rifatte in PNG. 12/12: DA RIALLINEARE al modello air-hockey (schermata iniziale a schede, tema chiaro/scuro). Il campo di gioco va bene."
+   "notes": "12/12: FATTO nel modello air-hockey: schede Classic (Easy/Normal/Hard) e nuovo Last stand, pannello unico pausa/fine, tema chiaro/scuro, cielo a bande piatte senza neon né gradienti, record per modo; cover.png (tolta cover.jpg), preview e screenshot nuovi, testi aggiornati."
   },
   {
    "repo": "area-claim",
@@ -678,9 +678,9 @@
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
    "multiplayer": false,
-   "status": "in-progress",
+   "status": "done",
    "licenses_done": true,
-   "notes": "Restyling 'manifesto stampato': pagina color carta, campo ardesia a tratteggio, 4 quadri piatti nuovi (tramonto, barca, montagne, città), groviglio senza arcobaleno, tolto art.js, menu a tema; rinominato 'qix' nel codice; immagini PNG. 12/12: DA RIALLINEARE al modello air-hockey (schermata iniziale a schede, tema chiaro/scuro). Il campo di gioco va bene."
+   "notes": "12/12: FATTO nel modello air-hockey: schede Classic e nuovo Relaxed, pannello unico pausa/fine, tema chiaro/scuro, campo pulito, tocco per muoversi oltre allo swipe; corretto bug delle frecce col campo ruotato sul telefono; cover.png (tolta cover.jpg), preview e screenshot nuovi."
   },
   {
    "repo": "arena-survivor",
@@ -688,9 +688,9 @@
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
    "multiplayer": false,
-   "status": "in-progress",
+   "status": "done",
    "licenses_done": true,
-   "notes": ""
+   "notes": "12/12: FATTO nel modello air-hockey: schede Endless Easy/Normal/Hard e corsa di 5 minuti, pannello unico per pausa, scelta poteri (tasti 1–3) e fine, tema chiaro/scuro con due palette, record per livello; corretti '1 kills' e chiave dei record; immagini e testi SEO nuovi."
   },
   {
    "repo": "backgammon",
