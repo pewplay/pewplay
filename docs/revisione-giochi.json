@@ -1338,9 +1338,9 @@
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
    "multiplayer": true,
-   "status": "in-progress",
-   "licenses_done": false,
-   "notes": "12/12: FATTO nel modello air-hockey (schermata a schede, tema chiaro/scuro, online host arbitro con collegamento diretto, attesa/uscita, rivincita; provato con tools/mp-test, 4 mani e 2 rivincite senza differenze). NON pubblicato: repo scopa non autorizzato in scrittura. Il proprietario ha zip e bundle; quando il repo è collegato, rifai il commit da quei file e segna done. Manca ancora la modalità 2 giocatori in locale (passando il dispositivo, regola 4b)."
+   "status": "done",
+   "licenses_done": true,
+   "notes": "12/12: FATTO (approvato dal proprietario) nel modello air-hockey: schermata a schede, tema chiaro/scuro, online con codice/partita pubblica, host arbitro, collegamento diretto. NON ancora sul repo: il proprietario carica lui lo zip sul branch preview (repo non autorizzato per l'attività). Da aggiungere in seguito: 2 giocatori in locale passando il dispositivo."
   },
   {
    "repo": "sea-battle",

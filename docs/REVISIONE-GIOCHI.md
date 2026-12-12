@@ -141,6 +141,11 @@ preview e screenshot. Mantieni `title` e slug; aggiorna i testi di `game.json`.
    accetta), controllala, invia al proprietario un riepilogo (giochi fatti, note, cosa deve fare lui:
    rinominare `Pac-Man`, lanciare `tools/apply-ownership.py` per il campo Website, poi il merge) e fermati
    senza fare altro.
+2b. **Repo non scrivibili.** Se il push di un gioco viene rifiutato perché il repo non è autorizzato
+   per l'attività, non insistere: lascia quel gioco `todo` con la nota "repo non autorizzato (data)" e
+   passa al successivo nell'ordine del file. Se in questa esecuzione nessun gioco rimasto è scrivibile,
+   non cambiare nulla e manda al proprietario una notifica: deve ricreare l'attività da una chat con
+   **tutti** i repo dei giochi collegati in scrittura.
 3. Altrimenti prendi i prossimi **5** giochi con `status: "todo"` nell'ordine del file (prima quelli
    `in-progress` lasciati a metà). Mettili `in-progress` e committa subito il file di stato.
 4. Per ognuno: lavoro → controlli → commit → push su `preview` → nel file di stato `status: "done"`,
