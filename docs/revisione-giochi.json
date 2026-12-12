@@ -74,9 +74,9 @@
    "kind": "special",
    "why": "riscrivere da zero (Cirulli)",
    "multiplayer": false,
-   "status": "todo",
+   "status": "in-progress",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "notes": "12/12 sera: in lavorazione (repo ora scrivibile).",
    "images_done": false
   },
   {
@@ -85,9 +85,9 @@
    "kind": "special",
    "why": "riscrivere da zero (Cirulli + AI di terzi)",
    "multiplayer": false,
-   "status": "todo",
+   "status": "in-progress",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "notes": "12/12 sera: in lavorazione (repo ora scrivibile).",
    "images_done": false
   },
   {
@@ -96,9 +96,9 @@
    "kind": "original-pieces",
    "why": "originale con pezzi di terzi: bandiere flag-icons (MIT) da ridisegnare | 12/12 PER DUE (richiesta proprietario): quiz a due sulle stesse domande, punti per risposta giusta e veloce: vs computer, 2 in locale, online",
    "multiplayer": true,
-   "status": "todo",
+   "status": "in-progress",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "notes": "12/12 sera: in lavorazione (repo ora scrivibile).",
    "images_done": false
   },
   {
@@ -107,9 +107,9 @@
    "kind": "original-pieces",
    "why": "originale con pezzi di terzi: bandiere flag-icons (MIT) da ridisegnare | 12/12 PER DUE (richiesta proprietario): quiz a due sulle stesse bandiere, punti per risposta giusta e veloce: vs computer, 2 in locale, online",
    "multiplayer": true,
-   "status": "todo",
+   "status": "in-progress",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "notes": "12/12 sera: in lavorazione (repo ora scrivibile).",
    "images_done": false
   },
   {
@@ -118,9 +118,9 @@
    "kind": "original-pieces",
    "why": "originale con pezzi di terzi: dizionario hunspell da sostituire con lista di pubblico dominio o generata",
    "multiplayer": false,
-   "status": "todo",
+   "status": "in-progress",
    "licenses_done": false,
-   "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura.",
+   "notes": "12/12 sera: in lavorazione (repo ora scrivibile).",
    "images_done": false
   },
   {
