@@ -760,7 +760,7 @@
    "multiplayer": false,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Classic e Three minutes, pannello unico pausa/fine, tema chiaro/scuro, tavola piatta (tolto il legno), gioco anche da tastiera (1–3/Q/E, frecce, Spazio), tolto art.js; record per modo, cover.png (tolta cover.jpg), preview e screenshot nuovi, testi SEO aggiornati."
+   "notes": "12/12: FATTO nel modello air-hockey: schede Classic e Three minutes, pannello unico pausa/fine, tema chiaro/scuro, tavola piatta (tolto il legno), gioco anche da tastiera (1–3/Q/E, frecce, Spazio), tolto art.js; record per modo, cover.png (tolta cover.jpg), preview e screenshot nuovi, testi SEO aggiornati. 12/12: corretto il link sbagliato (pewplay.com/./) in CREDITS e README."
   },
   {
    "repo": "bowling",
@@ -1388,9 +1388,9 @@
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): duello sulla stessa tavola: due serpenti, vince chi resta vivo o ha più punti allo scadere; vs computer (serpente IA Easy/Normal/Hard), 2 giocatori in locale (WASD + frecce, swipe su metà schermo), online (host arbitro, tick condiviso)",
    "multiplayer": true,
-   "status": "in-progress",
+   "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Walls e No walls con velocità Relaxed/Normal/Fast, pannello unico pausa/fine, tema chiaro/scuro, campo piatto senza bagliori; licenze PewPlay + CREDITS + README; cover, preview e screenshot nuovi, testi SEO aggiornati. Gioco per uno solo: niente multiplayer. 12/12: RIAPERTO su richiesta del proprietario: mancano i tre modi per due (vedi why)."
+   "notes": "12/12: FATTO nel modello air-hockey (Solo con Walls/No walls e velocità). 12/12 (richiesta proprietario): aggiunto il duello con tre modi: vs Computer Easy/Normal/Hard, 2 giocatori sullo stesso dispositivo (W A S D + frecce, swipe sulla propria metà), Online con codice/entra con codice/partita pubblica (host arbitro, collegamento diretto + Firebase, ping, attesa 4 s/fine 15 s, rivincita); provato con mp-test con e senza --no-direct. Corretto link in CREDITS/README."
   },
   {
    "repo": "snakes-and-ladders",
