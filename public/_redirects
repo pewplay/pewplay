@@ -2,3 +2,9 @@
 /icon-48.png /favicon-48x48.png 301
 /icon-32.png /favicon-32x32.png 301
 /icon-192.png /android-chrome-192x192.png 301
+
+# Revisione giochi (12/12): Pac-Man diventa Maze Muncher (il repo va rinominato in maze-muncher dal proprietario)
+/pac-man/* /maze-muncher/:splat 301
+/Pac-Man/* /maze-muncher/:splat 301
+# Modern Solitaire (codice non PewPlay) non è più pubblicato: rimanda al Klondike PewPlay
+/solitario-google/* /solitario/ 301
