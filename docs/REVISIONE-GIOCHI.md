@@ -47,7 +47,11 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
    bordo. Punto 10 di "Interfaccia e grafica" nel README del template: campo, punteggio e scritte a ≥ 16 px
    dai bordi, comandi a schermo a ≥ 24 px dai lati e ≥ 26 px dal fondo con 14 px dal campo, pulsanti in alto
    a 12 px, più `env(safe-area-inset-*)`. Modelli: `snake`, `blast-maze`, `alien-wave` (`preview`).
-   Controllalo negli screenshot a 390×844, 320×568 e 844×390 in **ogni** gioco che sistemi.
+   **Angoli arrotondati** (fino a ~55 px): negli angoli solo sfondo; la barra in alto (punteggio a sinistra,
+   pausa/audio a destra) a 24 px dai lati e 16 px dall'alto; copia l'ultima `ui/pewplay-ui.css` (margine del
+   menu). Controllalo negli screenshot a 390×844, 320×568 e 844×390 in **ogni** gioco che sistemi, anche con
+   `python3 tools/corner-check/corner-check.py <screenshot>` (lo sfondo a tutto schermo può essere segnalato
+   senza problemi: guarda l'angolo ingrandito).
 4. **Multiplayer** dove ha senso (campo `"multiplayer": true` nel file di stato): online con il modulo
    comune di `pewplay-game-template@preview` → cartella `multiplayer/` (lobby `PewPlayLobby.open({ …,
    gameTitle })`, stanza con codice, partita pubblica, **nessuna chat**). Il gioco resta giocabile

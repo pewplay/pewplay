@@ -736,7 +736,7 @@
    "multiplayer": false,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Classic (Easy/Normal/Hard) e nuovo Last stand, pannello unico pausa/fine, tema chiaro/scuro, cielo a bande piatte senza neon né gradienti, record per modo; cover.png (tolta cover.jpg), preview e screenshot nuovi, testi aggiornati. 12/12: comandi a schermo sul telefono (regola 3b) con disposizione che lascia il campo più grande: ◀ ▶ + FIRE sotto o ai lati. 12/12: margini dal bordo dello schermo e zona sicura (regola 3c).",
+   "notes": "12/12: FATTO nel modello air-hockey: schede Classic (Easy/Normal/Hard) e nuovo Last stand, pannello unico pausa/fine, tema chiaro/scuro, cielo a bande piatte senza neon né gradienti, record per modo; cover.png (tolta cover.jpg), preview e screenshot nuovi, testi aggiornati. 12/12: comandi a schermo sul telefono (regola 3b) con disposizione che lascia il campo più grande: ◀ ▶ + FIRE sotto o ai lati. 12/12: margini dal bordo dello schermo e zona sicura (regola 3c). Barra in alto lontana dagli angoli arrotondati (controllo corner-check).",
    "images_done": false
   },
   {
@@ -813,7 +813,7 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: tre schede (vs Computer Easy/Normal/Hard con 1–3 rivali, 2 giocatori sullo stesso dispositivo con tastiere o metà schermo, Online con codice/entra con codice/partita pubblica), host arbitro, collegamento diretto, previsione del proprio bomberino, ping, attesa/uscita, rivincita; campo piatto senza art.js/kit.js; round di 2 minuti; immagini e testi nuovi. Da migliorare: a 844×390 il campo è piccolo (barra in alto ~78 px). 12/12: comandi a schermo sul telefono (regola 3b) con disposizione che lascia il campo più grande: croce + bomba per giocatore, in due tutti sotto (P1 sinistra, P2 destra) o ai lati. 12/12: margini dal bordo dello schermo e zona sicura (regola 3c).",
+   "notes": "12/12: FATTO nel modello air-hockey: tre schede (vs Computer Easy/Normal/Hard con 1–3 rivali, 2 giocatori sullo stesso dispositivo con tastiere o metà schermo, Online con codice/entra con codice/partita pubblica), host arbitro, collegamento diretto, previsione del proprio bomberino, ping, attesa/uscita, rivincita; campo piatto senza art.js/kit.js; round di 2 minuti; immagini e testi nuovi. Da migliorare: a 844×390 il campo è piccolo (barra in alto ~78 px). 12/12: comandi a schermo sul telefono (regola 3b) con disposizione che lascia il campo più grande: croce + bomba per giocatore, in due tutti sotto (P1 sinistra, P2 destra) o ai lati. 12/12: margini dal bordo dello schermo e zona sicura (regola 3c). Barra in alto lontana dagli angoli arrotondati (controllo corner-check).",
    "images_done": false
   },
   {
@@ -1528,7 +1528,7 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey (Solo con Walls/No walls e velocità). 12/12 (richiesta proprietario): aggiunto il duello con tre modi: vs Computer Easy/Normal/Hard, 2 giocatori sullo stesso dispositivo (W A S D + frecce, swipe sulla propria metà), Online con codice/entra con codice/partita pubblica (host arbitro, collegamento diretto + Firebase, ping, attesa 4 s/fine 15 s, rivincita); provato con mp-test con e senza --no-direct. Corretto link in CREDITS/README. 12/12: aggiunte croci direzionali a schermo (una per giocatore in 2 players): modello per la regola 3b. Croci poi messe tutte e due sotto (P1 sinistra, P2 destra) scegliendo la disposizione col campo più grande. 12/12: margini dal bordo dello schermo e zona sicura (regola 3c).",
+   "notes": "12/12: FATTO nel modello air-hockey (Solo con Walls/No walls e velocità). 12/12 (richiesta proprietario): aggiunto il duello con tre modi: vs Computer Easy/Normal/Hard, 2 giocatori sullo stesso dispositivo (W A S D + frecce, swipe sulla propria metà), Online con codice/entra con codice/partita pubblica (host arbitro, collegamento diretto + Firebase, ping, attesa 4 s/fine 15 s, rivincita); provato con mp-test con e senza --no-direct. Corretto link in CREDITS/README. 12/12: aggiunte croci direzionali a schermo (una per giocatore in 2 players): modello per la regola 3b. Croci poi messe tutte e due sotto (P1 sinistra, P2 destra) scegliendo la disposizione col campo più grande. 12/12: margini dal bordo dello schermo e zona sicura (regola 3c). Barra in alto lontana dagli angoli arrotondati (controllo corner-check).",
    "images_done": false
   },
   {
