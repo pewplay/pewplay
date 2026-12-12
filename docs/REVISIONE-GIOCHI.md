@@ -42,6 +42,13 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
    le fa, ping a schermo, attesa 4 s / fine 15 s, rivincita). Modello: `air-hockey`. Prova sempre con
    `tools/mp-test/online-test.cjs` (con e senza `--no-direct`) e, per lag/rivincita/uscite, con una
    copia del gioco con hook di test.
+4b. **Giochi 1 contro 1: sempre tre modi.** Ogni gioco che si può giocare in due, uno contro l'altro (sport, giochi da tavolo, carte, duelli, a turni o in tempo reale), deve offrire **sempre**:
+   1. **vs Computer** (con livelli), se il gioco lo permette;
+   2. **2 giocatori in locale** sullo stesso dispositivo: metà schermo ciascuno o tastiere diverse nei giochi in tempo reale; a turni passando il dispositivo nei giochi a turni. Se ci sono carte o informazioni nascoste, tra un turno e l'altro mostra una schermata "Pass to Player 2" che copre il tavolo finché il giocatore non tocca "I'm ready";
+   3. **Online** con il modulo comune `multiplayer/`: partita con **codice** da condividere, **entra con un codice** e **partita pubblica** (Quick match). La lobby `PewPlayLobby.open` le offre già tutte e tre.
+   
+   Nella schermata iniziale sono tre schede separate ("vs Computer", "2 players", "Online"). Vale anche se nel file di stato `multiplayer` è `false`. In `game.json`: `"playMode": "Both"`, tag `"multiplayer"` e una FAQ sul gioco online e una sul gioco in due sullo stesso dispositivo.
+   Modelli: `air-hockey` (tempo reale) e `scopa` (a turni, carte nascoste). Se trovi un gioco per due già "done" senza uno dei tre modi, rimettilo `in-progress`.
 5. **SEO**: NON cambiare il nome del repo (= indirizzo) né il `title` se il gioco resta lo stesso.
    Aggiorna `description`, `about`, `howToPlay`, `controls`, `tips`, `faq` perché descrivano il gioco
    com'è dopo le modifiche (in inglese, regole del README del template). Multiplayer: `"playMode":

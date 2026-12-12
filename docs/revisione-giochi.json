@@ -567,10 +567,10 @@
    "title": "Skull Match",
    "kind": "rewrite",
    "why": "derivato da progetto di terzi (MIT License): riscrivere da zero",
-   "multiplayer": false,
+   "multiplayer": true,
    "status": "in-progress",
    "licenses_done": true,
-   "notes": "Riscritto da zero: match-3 a turni 7×7 con pezzi disegnati in canvas (teschio, zucca, pipistrello, fantasma, pozione, luna), power-up lama/raggio/scintilla/bomba a catena, bot 3 livelli o 2 giocatori, tastiera+touch, suoni generati. Autore PewPlay, licenze MIT+CC BY. 12/12: DA RIALLINEARE al modello air-hockey (schermata iniziale a schede, tema chiaro/scuro). Il campo di gioco va bene."
+   "notes": "Riscritto da zero: match-3 a turni 7×7 con pezzi disegnati in canvas (teschio, zucca, pipistrello, fantasma, pozione, luna), power-up lama/raggio/scintilla/bomba a catena, bot 3 livelli o 2 giocatori, tastiera+touch, suoni generati. Autore PewPlay, licenze MIT+CC BY. 12/12: DA RIALLINEARE al modello air-hockey (schermata iniziale a schede, tema chiaro/scuro). Il campo di gioco va bene. 12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b)."
   },
   {
    "repo": "stacker",
@@ -767,10 +767,10 @@
    "title": "Bowling",
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": ""
+   "notes": "12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b)."
   },
   {
    "repo": "box-pusher",
@@ -897,20 +897,20 @@
    "title": "Curling",
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": ""
+   "notes": "12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b)."
   },
   {
    "repo": "darts",
    "title": "Darts",
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": ""
+   "notes": "12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b)."
   },
   {
    "repo": "dominoes",
@@ -1157,10 +1157,10 @@
    "title": "Memory Match",
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": ""
+   "notes": "12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b)."
   },
   {
    "repo": "mill",
@@ -1177,10 +1177,10 @@
    "title": "Mini Golf",
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": ""
+   "notes": "12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b)."
   },
   {
    "repo": "moon-lander",
@@ -1267,10 +1267,10 @@
    "title": "Pool",
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
-   "notes": ""
+   "notes": "12/12: gioco per due → vs computer, 2 giocatori in locale e online (regola 4b)."
   },
   {
    "repo": "pyramid-solitaire",
@@ -1340,7 +1340,7 @@
    "multiplayer": true,
    "status": "in-progress",
    "licenses_done": false,
-   "notes": "12/12: FATTO nel modello air-hockey (schermata a schede, tema chiaro/scuro, online host arbitro con collegamento diretto, attesa/uscita, rivincita; provato con tools/mp-test, 4 mani e 2 rivincite senza differenze). NON pubblicato: repo scopa non autorizzato in scrittura. Il proprietario ha zip e bundle; quando il repo è collegato, rifai il commit da quei file e segna done."
+   "notes": "12/12: FATTO nel modello air-hockey (schermata a schede, tema chiaro/scuro, online host arbitro con collegamento diretto, attesa/uscita, rivincita; provato con tools/mp-test, 4 mani e 2 rivincite senza differenze). NON pubblicato: repo scopa non autorizzato in scrittura. Il proprietario ha zip e bundle; quando il repo è collegato, rifai il commit da quei file e segna done. Manca ancora la modalità 2 giocatori in locale (passando il dispositivo, regola 4b)."
   },
   {
    "repo": "sea-battle",
