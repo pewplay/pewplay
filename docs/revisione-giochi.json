@@ -74,9 +74,9 @@
    "kind": "special",
    "why": "riscrivere da zero (Cirulli)",
    "multiplayer": false,
-   "status": "in-progress",
-   "licenses_done": false,
-   "notes": "12/12 sera: in lavorazione (repo ora scrivibile).",
+   "status": "done",
+   "licenses_done": true,
+   "notes": "12/12: riscritto da zero (special): 2048 originale con salvataggio automatico (Continue), Save/Load della partita come immagine PNG, annulla di una mossa, pp-start/pp-panel e tema chiaro/scuro, licenze PewPlay. I PNG salvati con la vecchia versione non si caricano più. Restano le immagini (mostrano ancora il vecchio gioco di terzi).",
    "images_done": false
   },
   {
@@ -85,9 +85,9 @@
    "kind": "special",
    "why": "riscrivere da zero (Cirulli + AI di terzi)",
    "multiplayer": false,
-   "status": "in-progress",
-   "licenses_done": false,
-   "notes": "12/12 sera: in lavorazione (repo ora scrivibile).",
+   "status": "done",
+   "licenses_done": true,
+   "notes": "12/12: riscritto da zero: schede Play/Watch the AI, pp-panel per pausa/vittoria/fine, tessere verde acqua→blu→viola, AI expectimax propria (Web Worker da Blob), Hint, Auto-play a 3 velocità, si riprende a mano in ogni momento; tolti js/, style/ (font ClearSans), PEWPLAY-ADAPTATION.md; licenze PewPlay. Restano le immagini (vecchio gioco).",
    "images_done": false
   },
   {
@@ -96,9 +96,9 @@
    "kind": "original-pieces",
    "why": "originale con pezzi di terzi: bandiere flag-icons (MIT) da ridisegnare | 12/12 PER DUE (richiesta proprietario): quiz a due sulle stesse domande, punti per risposta giusta e veloce: vs computer, 2 in locale, online",
    "multiplayer": true,
-   "status": "in-progress",
-   "licenses_done": false,
-   "notes": "12/12 sera: in lavorazione (repo ora scrivibile).",
+   "status": "done",
+   "licenses_done": true,
+   "notes": "12/12: bandiere ridisegnate in codice (flagart.js, condiviso con flag-quiz) al posto di flag-icons; tolti kit.js e art.js; schede Solo / vs Computer / 2 players / Online, pp-panel, tema chiaro/scuro; sfida sullo stesso seme al meglio di 3 round, online con host arbitro, battito e rivincita. 155 paesi: tolti 36 con stemmi o scritte (es. Messico, Egitto, Arabia Saudita, Iran); alcune bandiere semplificate o in versione civile: da far guardare al proprietario. Restano le immagini.",
    "images_done": false
   },
   {
@@ -107,9 +107,9 @@
    "kind": "original-pieces",
    "why": "originale con pezzi di terzi: bandiere flag-icons (MIT) da ridisegnare | 12/12 PER DUE (richiesta proprietario): quiz a due sulle stesse bandiere, punti per risposta giusta e veloce: vs computer, 2 in locale, online",
    "multiplayer": true,
-   "status": "in-progress",
-   "licenses_done": false,
-   "notes": "12/12 sera: in lavorazione (repo ora scrivibile).",
+   "status": "done",
+   "licenses_done": true,
+   "notes": "12/12: stesso lavoro di capitals-quiz con lo stesso flagart.js: 160 bandiere, domande 'che paese è' e 'trova la bandiera'; Solo con regione, vs Computer, 2 players, Online; testi, licenze, CREDITS e README PewPlay. Bandiere semplificate da far guardare al proprietario. Restano le immagini.",
    "images_done": false
   },
   {
@@ -117,10 +117,10 @@
    "title": "Letter Grid",
    "kind": "original-pieces",
    "why": "originale con pezzi di terzi: dizionario hunspell da sostituire con lista di pubblico dominio o generata",
-   "multiplayer": false,
-   "status": "in-progress",
-   "licenses_done": false,
-   "notes": "12/12 sera: in lavorazione (repo ora scrivibile).",
+   "multiplayer": true,
+   "status": "done",
+   "licenses_done": true,
+   "notes": "12/12: dizionario nuovo scritto a mano (tools/words + tools/build-dict.py, esclusi dalla pubblicazione; ~10.600 parole base, ~24.300 forme, stessa API di dict.js: da riusare per word-hive, word-ladder, word-scramble); tolti kit.js/art.js, UI modello air-hockey (Solo 4×4/5×5 + tempo); sfida sulla stessa griglia (regola 4c, multiplayer messo a true): vs Computer, 2 players con Pass to Player 2, Online. Restano le immagini.",
    "images_done": false
   },
   {
