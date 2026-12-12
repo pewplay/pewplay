@@ -86,8 +86,8 @@
    "repo": "capitals-quiz",
    "title": "Capitals Quiz",
    "kind": "original-pieces",
-   "why": "originale con pezzi di terzi: bandiere flag-icons (MIT) da ridisegnare",
-   "multiplayer": false,
+   "why": "originale con pezzi di terzi: bandiere flag-icons (MIT) da ridisegnare | 12/12 PER DUE (richiesta proprietario): quiz a due sulle stesse domande, punti per risposta giusta e veloce: vs computer, 2 in locale, online",
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
    "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
@@ -96,8 +96,8 @@
    "repo": "flag-quiz",
    "title": "Flag Quiz",
    "kind": "original-pieces",
-   "why": "originale con pezzi di terzi: bandiere flag-icons (MIT) da ridisegnare",
-   "multiplayer": false,
+   "why": "originale con pezzi di terzi: bandiere flag-icons (MIT) da ridisegnare | 12/12 PER DUE (richiesta proprietario): quiz a due sulle stesse bandiere, punti per risposta giusta e veloce: vs computer, 2 in locale, online",
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
    "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
@@ -676,11 +676,11 @@
    "repo": "area-claim",
    "title": "Area Claim",
    "kind": "original",
-   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
-   "status": "done",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): duello di territorio sulla stessa tavola: chi conquista più area allo scadere o taglia la scia dell'altro; vs computer, 2 in locale, online",
+   "multiplayer": true,
+   "status": "in-progress",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Classic e nuovo Relaxed, pannello unico pausa/fine, tema chiaro/scuro, campo pulito, tocco per muoversi oltre allo swipe; corretto bug delle frecce col campo ruotato sul telefono; cover.png (tolta cover.jpg), preview e screenshot nuovi."
+   "notes": "12/12: FATTO nel modello air-hockey: schede Classic e nuovo Relaxed, pannello unico pausa/fine, tema chiaro/scuro, campo pulito, tocco per muoversi oltre allo swipe; corretto bug delle frecce col campo ruotato sul telefono; cover.png (tolta cover.jpg), preview e screenshot nuovi. 12/12: RIAPERTO su richiesta del proprietario: mancano i tre modi per due (vedi why)."
   },
   {
    "repo": "arena-survivor",
@@ -746,11 +746,11 @@
    "repo": "block-drop",
    "title": "Block Drop",
    "kind": "original",
-   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
-   "status": "done",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): versus: due campi affiancati, le righe fatte mandano righe-spazzatura all'avversario; vs computer (IA con livelli), 2 giocatori in locale (tastiere separate / metà schermo), online",
+   "multiplayer": true,
+   "status": "in-progress",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Marathon, Sprint e Ultra, pannello unico pausa/fine, tema chiaro/scuro, campo piatto senza texture, pulsanti touch disegnati per telefono verticale e orizzontale (anche Hold), tolto art.js; record per modo, cover.png (tolta cover.jpg), preview e screenshot PNG nuovi, testi SEO aggiornati."
+   "notes": "12/12: FATTO nel modello air-hockey: schede Marathon, Sprint e Ultra, pannello unico pausa/fine, tema chiaro/scuro, campo piatto senza texture, pulsanti touch disegnati per telefono verticale e orizzontale (anche Hold), tolto art.js; record per modo, cover.png (tolta cover.jpg), preview e screenshot PNG nuovi, testi SEO aggiornati. 12/12: RIAPERTO su richiesta del proprietario: mancano i tre modi per due (vedi why)."
   },
   {
    "repo": "block-fit",
@@ -856,8 +856,8 @@
    "repo": "clay-shooting",
    "title": "Clay Shooting",
    "kind": "original",
-   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): duello a turni sugli stessi piattelli (seed comune): vs computer, 2 in locale passando il dispositivo, online",
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
    "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
@@ -866,8 +866,8 @@
    "repo": "code-breaker",
    "title": "Code Breaker",
    "kind": "original",
-   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): ognuno nasconde un codice all'altro, vince chi lo indovina in meno tentativi; vs computer, 2 in locale con schermata \"Pass to Player 2\", online",
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
    "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
@@ -876,8 +876,8 @@
    "repo": "color-echo",
    "title": "Color Echo",
    "kind": "original",
-   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): sfida a turni: ognuno ripete la sequenza e aggiunge un colore, sbaglia chi perde; vs computer, 2 in locale, online",
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
    "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
@@ -966,8 +966,8 @@
    "repo": "free-throw",
    "title": "Free Throw",
    "kind": "original",
-   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): sfida a turni (stessi tiri, chi segna di più; variante H-O-R-S-E): vs computer, 2 in locale, online",
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
    "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
@@ -1036,8 +1036,8 @@
    "repo": "hangman",
    "title": "Hangman",
    "kind": "original",
-   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): un giocatore sceglie la parola, l'altro indovina, poi si scambiano; vs computer (sceglie il computer), 2 in locale con schermata che copre la parola, online",
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
    "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
@@ -1146,8 +1146,8 @@
    "repo": "math-sprint",
    "title": "Math Sprint",
    "kind": "original",
-   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): gara sulle stesse domande (seed comune): vs computer con livelli, 2 in locale a metà schermo, online",
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
    "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
@@ -1286,8 +1286,8 @@
    "repo": "retro-racer",
    "title": "Retro Racer",
    "kind": "original",
-   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): gara 1 contro 1: vs auto del computer, 2 giocatori a schermo diviso, online con posizione dell'avversario in tempo reale",
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
    "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
@@ -1356,8 +1356,8 @@
    "repo": "sette-e-mezzo",
    "title": "Sette e Mezzo",
    "kind": "original",
-   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): giocatori contro il banco a turno (o uno fa da banco): vs computer, 2 in locale con carta coperta e \"Pass to Player 2\", online",
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
    "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
@@ -1386,11 +1386,11 @@
    "repo": "snake",
    "title": "Snake",
    "kind": "original",
-   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
-   "status": "done",
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): duello sulla stessa tavola: due serpenti, vince chi resta vivo o ha più punti allo scadere; vs computer (serpente IA Easy/Normal/Hard), 2 giocatori in locale (WASD + frecce, swipe su metà schermo), online (host arbitro, tick condiviso)",
+   "multiplayer": true,
+   "status": "in-progress",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Walls e No walls con velocità Relaxed/Normal/Fast, pannello unico pausa/fine, tema chiaro/scuro, campo piatto senza bagliori; licenze PewPlay + CREDITS + README; cover, preview e screenshot nuovi, testi SEO aggiornati. Gioco per uno solo: niente multiplayer."
+   "notes": "12/12: FATTO nel modello air-hockey: schede Walls e No walls con velocità Relaxed/Normal/Fast, pannello unico pausa/fine, tema chiaro/scuro, campo piatto senza bagliori; licenze PewPlay + CREDITS + README; cover, preview e screenshot nuovi, testi SEO aggiornati. Gioco per uno solo: niente multiplayer. 12/12: RIAPERTO su richiesta del proprietario: mancano i tre modi per due (vedi why)."
   },
   {
    "repo": "snakes-and-ladders",
@@ -1466,8 +1466,8 @@
    "repo": "tap-tiles",
    "title": "Tap Tiles",
    "kind": "original",
-   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): gara sulla stessa sequenza (seed comune): vs computer, 2 in locale a metà schermo, online",
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
    "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
@@ -1496,8 +1496,8 @@
    "repo": "times-tables",
    "title": "Times Tables",
    "kind": "original",
-   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): gara sulle stesse tabelline (seed comune): vs computer con livelli, 2 in locale a metà schermo, online",
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
    "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
@@ -1556,8 +1556,8 @@
    "repo": "whack-a-mole",
    "title": "Whack a Mole",
    "kind": "original",
-   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): sfida a punti: stesse talpe per tutti e due (seed comune), vs computer, 2 in locale a metà schermo, online",
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
    "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
@@ -1566,8 +1566,8 @@
    "repo": "word-guess",
    "title": "Word Guess",
    "kind": "original",
-   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): duello sulla stessa parola segreta: vince chi la trova in meno tentativi (o prima); vs computer, 2 in locale a turni con copertura, online",
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
    "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."
@@ -1576,8 +1576,8 @@
    "repo": "word-search",
    "title": "Word Search",
    "kind": "original",
-   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README",
-   "multiplayer": false,
+   "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): gara sulla stessa griglia: chi trova più parole; vs computer, 2 in locale a turni o metà schermo, online",
+   "multiplayer": true,
    "status": "todo",
    "licenses_done": false,
    "notes": "repo non autorizzato (12/12): l'attività programmata non ha accesso in scrittura."

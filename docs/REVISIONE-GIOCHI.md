@@ -49,6 +49,14 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
    
    Nella schermata iniziale sono tre schede separate ("vs Computer", "2 players", "Online"). Vale anche se nel file di stato `multiplayer` è `false`. In `game.json`: `"playMode": "Both"`, tag `"multiplayer"` e una FAQ sul gioco online e una sul gioco in due sullo stesso dispositivo.
    Modelli: `air-hockey` (tempo reale) e `scopa` (a turni, carte nascoste). Se trovi un gioco per due già "done" senza uno dei tre modi, rimettilo `in-progress`.
+4c. **Anche i giochi "da soli" che hanno una versione a sfida naturale** (decisione del proprietario, 12/12,
+   esempio `snake`): duello sullo stesso campo (snake, area-claim), versus con campi affiancati (block-drop),
+   gara 1 contro 1 (retro-racer), stessa partita con seme comune e chi fa più punti (whack-a-mole, tap-tiles,
+   math-sprint, times-tables, quiz, word-search), a turni (clay-shooting, free-throw, color-echo, hangman,
+   code-breaker, word-guess, sette-e-mezzo). Per questi il file di stato ha `multiplayer: true` e nel campo
+   `why` la sfida da fare. Si tengono i modi da soli che già ci sono **e** si aggiungono le tre schede
+   della regola 4b. Se lavorando su un altro gioco vedi che una sfida a due ha senso, falla anche tu e
+   segnalo nelle `notes`.
 5. **SEO**: NON cambiare il nome del repo (= indirizzo) né il `title` se il gioco resta lo stesso.
    Aggiorna `description`, `about`, `howToPlay`, `controls`, `tips`, `faq` perché descrivano il gioco
    com'è dopo le modifiche (in inglese, regole del README del template). Multiplayer: `"playMode":
