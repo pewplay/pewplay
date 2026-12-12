@@ -65,7 +65,7 @@
    "multiplayer": false,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schermata iniziale a scheda (Classic 4×4, record punti e tempo), pannello unico pausa/vittoria/fine con Main menu, tema chiaro/scuro del sito, tessere piatte con contrasto ≥ 4.5:1, immagini e testi rifatti. Gioco per una persona.",
+   "notes": "12/12: FATTO nel modello air-hockey: schermata iniziale a scheda (Classic 4×4, record punti e tempo), pannello unico pausa/vittoria/fine con Main menu, tema chiaro/scuro del sito, tessere piatte con contrasto ≥ 4.5:1, immagini e testi rifatti. Gioco per una persona. 12/12: margini dal bordo, angoli arrotondati e zona sicura (regola 3c), ui/ aggiornata.",
    "images_done": false
   },
   {
@@ -626,7 +626,7 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: tre schede (vs Computer Easy/Normal/Hard, 2 giocatori a turni sullo stesso dispositivo, Online con codice/entra con codice/partita pubblica, modulo 1.2.0), host arbitro con seme condiviso e stato completo dopo ogni azione, battito 2 s, attesa 9 s, uscita 30 s, rivincita; tema chiaro/scuro, power-up piatti; playMode Both, FAQ online e locale. Provato con mp-test (diretto e --no-direct).",
+   "notes": "12/12: FATTO nel modello air-hockey: tre schede (vs Computer Easy/Normal/Hard, 2 giocatori a turni sullo stesso dispositivo, Online con codice/entra con codice/partita pubblica, modulo 1.2.0), host arbitro con seme condiviso e stato completo dopo ogni azione, battito 2 s, attesa 9 s, uscita 30 s, rivincita; tema chiaro/scuro, power-up piatti; playMode Both, FAQ online e locale. Provato con mp-test (diretto e --no-direct). 12/12: margini dal bordo, angoli arrotondati e zona sicura (regola 3c), ui/ aggiornata.",
    "images_done": false
   },
   {
@@ -725,7 +725,7 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: MODELLO approvato dal proprietario. Tavolo chiaro con bordo grafite, schermata iniziale a schede (pp-start), pannello unico per pausa/fine, tema chiaro/scuro del sito, online con collegamento diretto WebRTC + Firebase, previsione del disco, colpi decisi da chi li fa, ping, attesa/uscita avversario, rivincita.",
+   "notes": "12/12: MODELLO approvato dal proprietario. Tavolo chiaro con bordo grafite, schermata iniziale a schede (pp-start), pannello unico per pausa/fine, tema chiaro/scuro del sito, online con collegamento diretto WebRTC + Firebase, previsione del disco, colpi decisi da chi li fa, ping, attesa/uscita avversario, rivincita. 12/12: margini dal bordo, angoli arrotondati e zona sicura (regola 3c), ui/ aggiornata (tavolo più grande in orizzontale).",
    "images_done": false
   },
   {
@@ -747,7 +747,7 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Classic e nuovo Relaxed, pannello unico pausa/fine, tema chiaro/scuro, campo pulito, tocco per muoversi oltre allo swipe; corretto bug delle frecce col campo ruotato sul telefono; cover.png (tolta cover.jpg), preview e screenshot nuovi. 12/12: RIAPERTO su richiesta del proprietario: mancano i tre modi per due (vedi why). 12/12 (pomeriggio): FATTO per due: scheda Solo (Classic/Relaxed) + vs Computer Easy/Normal/Hard, 2 players (W A S D e frecce, croci P1 a sinistra e P2 a destra o ai lati) e Online (host arbitro, ping, attesa 4 s/fine 15 s, rivincita); margini e angoli; provato con mp-test (diretto e --no-direct) e in chiaro/scuro a 1280×720, 390×844, 360×640, 320×568, 844×390; riga del punteggio accorciata sui telefoni stretti.",
+   "notes": "12/12: FATTO nel modello air-hockey: schede Classic e nuovo Relaxed, pannello unico pausa/fine, tema chiaro/scuro, campo pulito, tocco per muoversi oltre allo swipe; corretto bug delle frecce col campo ruotato sul telefono; cover.png (tolta cover.jpg), preview e screenshot nuovi. 12/12: RIAPERTO su richiesta del proprietario: mancano i tre modi per due (vedi why). 12/12 (pomeriggio): FATTO per due: scheda Solo (Classic/Relaxed) + vs Computer Easy/Normal/Hard, 2 players (W A S D e frecce, croci P1 a sinistra e P2 a destra o ai lati) e Online (host arbitro, ping, attesa 4 s/fine 15 s, rivincita); margini e angoli; provato con mp-test (diretto e --no-direct) e in chiaro/scuro a 1280×720, 390×844, 360×640, 320×568, 844×390; riga del punteggio accorciata sui telefoni stretti. 12/12: FATTO per due: scheda Solo (Classic/Relaxed) + vs Computer Easy/Normal/Hard, 2 players, Online (host arbitro come snake); duello di territorio al meglio di 3, round 90 s; croce direzionale a schermo (due croci sotto o ai lati in 2 players); margini/angoli/zona sicura; online provato anche con hook.",
    "images_done": false
   },
   {
@@ -758,7 +758,7 @@
    "multiplayer": false,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Endless Easy/Normal/Hard e corsa di 5 minuti, pannello unico per pausa, scelta poteri (tasti 1–3) e fine, tema chiaro/scuro con due palette, record per livello; corretti '1 kills' e chiave dei record; immagini e testi SEO nuovi.",
+   "notes": "12/12: FATTO nel modello air-hockey: schede Endless Easy/Normal/Hard e corsa di 5 minuti, pannello unico per pausa, scelta poteri (tasti 1–3) e fine, tema chiaro/scuro con due palette, record per livello; corretti '1 kills' e chiave dei record; immagini e testi SEO nuovi. 12/12: margini dal bordo, angoli arrotondati e zona sicura (regola 3c), ui/ aggiornata, la levetta non nasce più negli angoli.",
    "images_done": false
   },
   {
@@ -769,7 +769,7 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: tre schede (vs Computer Easy/Normal/Hard, 2 giocatori sullo stesso dispositivo, Online con codice/entra con codice/partita pubblica, modulo 1.2.0), host arbitro che tira i dadi e controlla le mosse, l'ospite gioca il Nero dal suo lato, battito 2 s, attesa 9 s, uscita 30 s, rivincita; pannello unico, tema chiaro/scuro, tavola piatta, Undo/Done come pulsanti; tolto kit.js, testi e immagini nuovi.",
+   "notes": "12/12: FATTO nel modello air-hockey: tre schede (vs Computer Easy/Normal/Hard, 2 giocatori sullo stesso dispositivo, Online con codice/entra con codice/partita pubblica, modulo 1.2.0), host arbitro che tira i dadi e controlla le mosse, l'ospite gioca il Nero dal suo lato, battito 2 s, attesa 9 s, uscita 30 s, rivincita; pannello unico, tema chiaro/scuro, tavola piatta, Undo/Done come pulsanti; tolto kit.js, testi e immagini nuovi. 12/12: margini dal bordo, angoli arrotondati e zona sicura (regola 3c), ui/ aggiornata.",
    "images_done": false
   },
   {
@@ -780,7 +780,7 @@
    "multiplayer": false,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Levels (riprende dal livello raggiunto) e nuovo Quick puzzle Small/Medium/Large, pannello unico pausa/fine, tema chiaro/scuro, pulsanti Undo/+ Tube/Restart in HTML, tolto kit.js; immagini e testi SEO nuovi. Gioco per una persona.",
+   "notes": "12/12: FATTO nel modello air-hockey: schede Levels (riprende dal livello raggiunto) e nuovo Quick puzzle Small/Medium/Large, pannello unico pausa/fine, tema chiaro/scuro, pulsanti Undo/+ Tube/Restart in HTML, tolto kit.js; immagini e testi SEO nuovi. Gioco per una persona. 12/12: margini dal bordo, angoli arrotondati e zona sicura (regola 3c), ui/ aggiornata, pulsanti in colonna a destra in orizzontale quando conviene.",
    "images_done": false
   },
   {
@@ -791,7 +791,7 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: tre schede (vs Computer Easy/Normal/Hard, 2 giocatori sullo stesso dispositivo con A D W / frecce o pulsanti per lato, Online con codice/entra con codice/partita pubblica), host arbitro, collegamento diretto, previsione della palla, colpi decisi da chi li fa, ping, attesa 4 s / fine 15 s, rivincita; spiaggia piatta, tolti kit.js e art.js; partita fissa al primo a 11 (scarto 2); immagini png e testi nuovi.",
+   "notes": "12/12: FATTO nel modello air-hockey: tre schede (vs Computer Easy/Normal/Hard, 2 giocatori sullo stesso dispositivo con A D W / frecce o pulsanti per lato, Online con codice/entra con codice/partita pubblica), host arbitro, collegamento diretto, previsione della palla, colpi decisi da chi li fa, ping, attesa 4 s / fine 15 s, rivincita; spiaggia piatta, tolti kit.js e art.js; partita fissa al primo a 11 (scarto 2); immagini png e testi nuovi. 12/12: margini dal bordo, angoli arrotondati e zona sicura (regola 3c), ui/ aggiornata, pulsanti dei due giocatori sotto o ai lati scelti per il campo più grande (regola 3b).",
    "images_done": false
   },
   {
@@ -802,7 +802,7 @@
    "multiplayer": false,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Classic (fiches salvate) e Practice (suggerimento della mossa), pannello unico pausa/fine, tema chiaro/scuro, tavolo e carte piatti (cards.js originale tenuto), comandi in pulsanti grandi con tastiera (split su X, P = pausa); tolto kit.js, testi e immagini nuovi. Gioco per una persona contro il banco.",
+   "notes": "12/12: FATTO nel modello air-hockey: schede Classic (fiches salvate) e Practice (suggerimento della mossa), pannello unico pausa/fine, tema chiaro/scuro, tavolo e carte piatti (cards.js originale tenuto), comandi in pulsanti grandi con tastiera (split su X, P = pausa); tolto kit.js, testi e immagini nuovi. Gioco per una persona contro il banco. 12/12: margini dal bordo, angoli arrotondati e zona sicura (regola 3c), ui/ aggiornata, in orizzontale fiches e pulsanti in colonna (carte più grandi).",
    "images_done": false
   },
   {
@@ -822,9 +822,9 @@
    "kind": "original",
    "why": "originale PewPlay: restyling grafico proprio, fix input, licenze/README | 12/12 PER DUE (richiesta proprietario): versus: due campi affiancati, le righe fatte mandano righe-spazzatura all'avversario; vs computer (IA con livelli), 2 giocatori in locale (tastiere separate / metà schermo), online",
    "multiplayer": true,
-   "status": "in-progress",
+   "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Marathon, Sprint e Ultra, pannello unico pausa/fine, tema chiaro/scuro, campo piatto senza texture, pulsanti touch disegnati per telefono verticale e orizzontale (anche Hold), tolto art.js; record per modo, cover.png (tolta cover.jpg), preview e screenshot PNG nuovi, testi SEO aggiornati. 12/12: RIAPERTO su richiesta del proprietario: mancano i tre modi per due (vedi why).",
+   "notes": "12/12: FATTO nel modello air-hockey: schede Marathon, Sprint e Ultra, pannello unico pausa/fine, tema chiaro/scuro, campo piatto senza texture, pulsanti touch disegnati per telefono verticale e orizzontale (anche Hold), tolto art.js; record per modo, cover.png (tolta cover.jpg), preview e screenshot PNG nuovi, testi SEO aggiornati. 12/12: RIAPERTO su richiesta del proprietario: mancano i tre modi per due (vedi why). 12/12: FATTO per due: scheda Solo (Marathon/Sprint/Ultra) + vs Computer Easy/Normal/Hard, 2 players (tastiere separate, comandi touch separati sotto o ai lati) e Online (ognuno simula il suo pozzo, spazzatura affidabile, host decide i round; ping, attesa/fine, rivincita), al meglio di 3 con round da 90 s; margini/angoli/zona sicura; provato anche con hook (14/14 online).",
    "images_done": false
   },
   {
@@ -835,7 +835,7 @@
    "multiplayer": false,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Classic e Three minutes, pannello unico pausa/fine, tema chiaro/scuro, tavola piatta (tolto il legno), gioco anche da tastiera (1–3/Q/E, frecce, Spazio), tolto art.js; record per modo, cover.png (tolta cover.jpg), preview e screenshot nuovi, testi SEO aggiornati. 12/12: corretto il link sbagliato (pewplay.com/./) in CREDITS e README.",
+   "notes": "12/12: FATTO nel modello air-hockey: schede Classic e Three minutes, pannello unico pausa/fine, tema chiaro/scuro, tavola piatta (tolto il legno), gioco anche da tastiera (1–3/Q/E, frecce, Spazio), tolto art.js; record per modo, cover.png (tolta cover.jpg), preview e screenshot nuovi, testi SEO aggiornati. 12/12: corretto il link sbagliato (pewplay.com/./) in CREDITS e README. 12/12: margini dal bordo, angoli arrotondati e zona sicura (regola 3c), ui/ aggiornata.",
    "images_done": false
   },
   {
