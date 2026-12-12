@@ -8,9 +8,9 @@
    "kind": "special",
    "why": "riscrivere: origine non tua; nuovo multiplayer con il modulo comune (codice + partita pubblica)",
    "multiplayer": true,
-   "status": "in-progress",
-   "licenses_done": false,
-   "notes": "2026-12-12: in lavorazione.",
+   "status": "done",
+   "licenses_done": true,
+   "notes": "2026-12-12: riscritto da zero (tavolo visto dall'alto, vs computer Easy/Normal/Hard, 2 giocatori in locale con due dita o due tastiere, online col modulo comune: host arbitro, WebRTC + Firebase, previsione, colpi decisi da chi li fa, ping, attesa/rivincita; provato con mp-test con e senza --no-direct). Tolto il vecchio Firebase ping-pong-masone. Restano le immagini.",
    "images_done": false
   },
   {
@@ -19,9 +19,9 @@
    "kind": "special",
    "why": "riscrivere grafica e codice: sprite Google, codice Chromium. Stesso slug e titolo",
    "multiplayer": false,
-   "status": "in-progress",
-   "licenses_done": false,
-   "notes": "2026-12-12: in lavorazione.",
+   "status": "done",
+   "licenses_done": true,
+   "notes": "2026-12-12: riscritto da zero (runner originale: T-Rex, rocce, piante spinose, scarabei volanti disegnati in codice, suoni WebAudio), schermata a schede Easy/Normal/Fast, pannello unico pausa/fine, tema chiaro/scuro, pulsanti JUMP/DUCK a schermo sul telefono, licenze PewPlay. Restano le immagini (mostrano ancora il vecchio gioco).",
    "images_done": false
   },
   {
@@ -30,9 +30,9 @@
    "kind": "special",
    "why": "riscrivere da zero: GPL-3.0 + sprite/suoni Namco + marchio. Nuovo gioco a labirinto originale, nuovo titolo \"Maze Muncher\", nuovo slug maze-muncher con redirect 301",
    "multiplayer": false,
-   "status": "in-progress",
-   "licenses_done": false,
-   "notes": "2026-12-12: in lavorazione.",
+   "status": "done",
+   "licenses_done": true,
+   "notes": "2026-12-12: riscritto da zero come Maze Muncher (labirinto originale: muncher e 4 prowler Plum/Cobalt/Moss/Cocoa, 3 labirinti, stelle e gemma, suoni WebAudio), UI PewPlay, tema chiaro/scuro, croce direzionale touch; licenze fatte; redirect /pac-man/ e /Pac-Man/ → /maze-muncher/ aggiunti in public/_redirects. Il PROPRIETARIO deve rinominare il repo in maze-muncher prima del merge (finché non è rinominato il redirect porta a una pagina che non esiste). Restano le immagini.",
    "images_done": false
   },
   {
@@ -41,9 +41,9 @@
    "kind": "special",
    "why": "codice Google proprietario: draft true + redirect 301 a /solitario/",
    "multiplayer": false,
-   "status": "in-progress",
-   "licenses_done": false,
-   "notes": "2026-12-12: in lavorazione.",
+   "status": "done",
+   "licenses_done": true,
+   "notes": "2026-12-12: draft true su preview e redirect /solitario-google/* → /solitario/ in public/_redirects. Dopo il merge il repo può essere archiviato.",
    "images_done": false
   },
   {
@@ -52,9 +52,9 @@
    "kind": "special",
    "why": "riscrivere: origine sconosciuta (Klondike)",
    "multiplayer": false,
-   "status": "in-progress",
-   "licenses_done": false,
-   "notes": "2026-12-12: in lavorazione.",
+   "status": "done",
+   "licenses_done": true,
+   "notes": "2026-12-12: riscritto da zero come Klondike originale (carte disegnate in codice, draw 1/3, trascina o tocca, annulla, suggerimento, chiusura automatica, partita salvata), UI pp-start/pp-panel, tema chiaro/scuro, margini angoli; licenze PewPlay. Restano le immagini (mostrano ancora il vecchio gioco).",
    "images_done": false
   },
   {
