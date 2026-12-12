@@ -747,8 +747,8 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Classic e nuovo Relaxed, pannello unico pausa/fine, tema chiaro/scuro, campo pulito, tocco per muoversi oltre allo swipe; corretto bug delle frecce col campo ruotato sul telefono; cover.png (tolta cover.jpg), preview e screenshot nuovi. 12/12: RIAPERTO su richiesta del proprietario: mancano i tre modi per due (vedi why). 12/12 (pomeriggio): FATTO per due: scheda Solo (Classic/Relaxed) + vs Computer Easy/Normal/Hard, 2 players (W A S D e frecce, croci P1 a sinistra e P2 a destra o ai lati) e Online (host arbitro, ping, attesa 4 s/fine 15 s, rivincita); margini e angoli; provato con mp-test (diretto e --no-direct) e in chiaro/scuro a 1280×720, 390×844, 360×640, 320×568, 844×390; riga del punteggio accorciata sui telefoni stretti. 12/12: FATTO per due: scheda Solo (Classic/Relaxed) + vs Computer Easy/Normal/Hard, 2 players, Online (host arbitro come snake); duello di territorio al meglio di 3, round 90 s; croce direzionale a schermo (due croci sotto o ai lati in 2 players); margini/angoli/zona sicura; online provato anche con hook.",
-   "images_done": false
+   "notes": "12/12: FATTO nel modello air-hockey: schede Classic e nuovo Relaxed, pannello unico pausa/fine, tema chiaro/scuro, campo pulito, tocco per muoversi oltre allo swipe; corretto bug delle frecce col campo ruotato sul telefono; cover.png (tolta cover.jpg), preview e screenshot nuovi. 12/12: RIAPERTO su richiesta del proprietario: mancano i tre modi per due (vedi why). 12/12 (pomeriggio): FATTO per due: scheda Solo (Classic/Relaxed) + vs Computer Easy/Normal/Hard, 2 players (W A S D e frecce, croci P1 a sinistra e P2 a destra o ai lati) e Online (host arbitro, ping, attesa 4 s/fine 15 s, rivincita); margini e angoli; provato con mp-test (diretto e --no-direct) e in chiaro/scuro a 1280×720, 390×844, 360×640, 320×568, 844×390; riga del punteggio accorciata sui telefoni stretti. 12/12: FATTO per due: scheda Solo (Classic/Relaxed) + vs Computer Easy/Normal/Hard, 2 players, Online (host arbitro come snake); duello di territorio al meglio di 3, round 90 s; croce direzionale a schermo (due croci sotto o ai lati in 2 players); margini/angoli/zona sicura; online provato anche con hook. 12/12: immagini rifatte su richiesta del proprietario (copertina, screenshot, preview) dal gioco vero.",
+   "images_done": true
   },
   {
    "repo": "arena-survivor",
@@ -824,8 +824,8 @@
    "multiplayer": true,
    "status": "done",
    "licenses_done": true,
-   "notes": "12/12: FATTO nel modello air-hockey: schede Marathon, Sprint e Ultra, pannello unico pausa/fine, tema chiaro/scuro, campo piatto senza texture, pulsanti touch disegnati per telefono verticale e orizzontale (anche Hold), tolto art.js; record per modo, cover.png (tolta cover.jpg), preview e screenshot PNG nuovi, testi SEO aggiornati. 12/12: RIAPERTO su richiesta del proprietario: mancano i tre modi per due (vedi why). 12/12: FATTO per due: scheda Solo (Marathon/Sprint/Ultra) + vs Computer Easy/Normal/Hard, 2 players (tastiere separate, comandi touch separati sotto o ai lati) e Online (ognuno simula il suo pozzo, spazzatura affidabile, host decide i round; ping, attesa/fine, rivincita), al meglio di 3 con round da 90 s; margini/angoli/zona sicura; provato anche con hook (14/14 online).",
-   "images_done": false
+   "notes": "12/12: FATTO nel modello air-hockey: schede Marathon, Sprint e Ultra, pannello unico pausa/fine, tema chiaro/scuro, campo piatto senza texture, pulsanti touch disegnati per telefono verticale e orizzontale (anche Hold), tolto art.js; record per modo, cover.png (tolta cover.jpg), preview e screenshot PNG nuovi, testi SEO aggiornati. 12/12: RIAPERTO su richiesta del proprietario: mancano i tre modi per due (vedi why). 12/12: FATTO per due: scheda Solo (Marathon/Sprint/Ultra) + vs Computer Easy/Normal/Hard, 2 players (tastiere separate, comandi touch separati sotto o ai lati) e Online (ognuno simula il suo pozzo, spazzatura affidabile, host decide i round; ping, attesa/fine, rivincita), al meglio di 3 con round da 90 s; margini/angoli/zona sicura; provato anche con hook (14/14 online). 12/12: immagini rifatte su richiesta del proprietario (copertina, screenshot, preview) dal gioco vero.",
+   "images_done": true
   },
   {
    "repo": "block-fit",
