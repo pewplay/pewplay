@@ -13,6 +13,8 @@ niente riassunti lunghi tra un passo e l'altro.
 3. Modello `air-hockey@preview`: `index.html` e `style.css` interi; di `game.js` solo le funzioni che ti servono
    (`grep -n "function "`). Se il gioco somiglia a uno già fatto (stato: `python3 pewplay/tools/revisione/stato.py
    vedi <repo>`), riusa il suo codice invece di riscriverlo.
+   Pezzi pronti da copiare: `pewplay/tools/pezzi/` (bandiere, dizionario…; README lì). Accessibilità: punto 11 di
+   "Interfaccia e grafica" (P1/P2 anche senza colori, `prefers-reduced-motion`, tastiera e focus visibile).
 
 ## Git
 - `git checkout preview` (se manca, crealo da main), `git pull --ff-only`.
@@ -43,9 +45,10 @@ niente riassunti lunghi tra un passo e l'altro.
    Prove a mano solo per ciò che i fogli non mostrano (fine partita, tap, comandi touch, due dita).
 3. Online: servi la cartella padre con `python3 -m http.server <porta assegnata>` e lancia
    `node pewplay/tools/mp-test/online-test.cjs http://localhost:<porta>/<repo>/index.html` con e senza `--no-direct`.
-   Giochi in tempo reale: segui "Giochi in tempo reale" di `multiplayer/README.md` (proprio pezzo nello stesso
-   fotogramma, niente inseguimenti a costante fissa, palla prevista in locale, `n`+`t`, `netStats`) e fai la
-   "Prova obbligatoria della latenza" su una copia con hook; numeri prima/dopo nel risultato.
+   Giochi in tempo reale: usa `multiplayer/pewplay-net.js` e segui "Giochi in tempo reale" di `multiplayer/README.md`
+   (proprio pezzo nello stesso fotogramma, niente inseguimenti a costante fissa, palla prevista in locale, sonde
+   `net.probe`), poi `node pewplay/tools/mp-test/lag-test.cjs <url>` (con la sezione `online` nella ricetta): numeri
+   prima/dopo nel risultato.
 4. `node pewplay/tools/revisione/scatti.cjs immagini <gioco> --out <scratch>/<repo>` e guarda `foglio-immagini.png`.
 5. Commit unico (gioco + immagini), push su preview. Chiudi solo i server che hai avviato tu (per PID).
 File temporanei solo nella cartella scratch che ti dà il coordinatore, mai nel repo.

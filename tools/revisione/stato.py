@@ -2,6 +2,7 @@
 """Leggere e aggiornare docs/revisione-giochi.json senza aprirlo tutto.
 
   python3 tools/revisione/stato.py prossimi [N]          # i prossimi N giochi da fare (in-progress prima), compatti
+  python3 tools/revisione/stato.py accesso [N]           # come prossimi, ma salta i repo senza push (prova con gh)
   python3 tools/revisione/stato.py conta                 # quanti per stato e quante immagini mancano
   python3 tools/revisione/stato.py vedi <repo>           # la voce di un gioco
   python3 tools/revisione/stato.py set <repo> chiave=valore ...   # es. status=done images_done=true "notes=..."
@@ -30,6 +31,15 @@ def main(a):
         n = int(a[1]) if len(a) > 1 else 5
         L = [g for g in G if g['status'] == 'in-progress'] + [g for g in G if g['status'] == 'todo']
         for g in L[:n]: print(short(g))
+    elif a[0] == 'accesso':
+        import subprocess
+        n = int(a[1]) if len(a) > 1 else 5; ok = []; no = []
+        for g in [g for g in G if g['status'] == 'in-progress'] + [g for g in G if g['status'] == 'todo']:
+            if len(ok) >= n: break
+            r = subprocess.run(['gh', 'api', f"repos/pewplay/{g['repo']}", '--jq', '.permissions.push'], capture_output=True, text=True)
+            (ok if r.stdout.strip() == 'true' else no).append(g)
+        for g in ok: print(short(g))
+        if no: print('SENZA ACCESSO IN SCRITTURA (saltati):', ', '.join(g['repo'] for g in no))
     elif a[0] == 'vedi':
         for g in G:
             if g['repo'].lower() == a[1].lower(): print(json.dumps(g, ensure_ascii=False, indent=1))

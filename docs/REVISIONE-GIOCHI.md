@@ -16,6 +16,12 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
   licenze, commit), `scatti.cjs prova` (tutte le misure e i due temi, errori, scorrimento, angoli → **un foglio PNG**
   da guardare invece di decine di screenshot), `scatti.cjs immagini` (cover/screenshot/preview dalla ricetta
   `tools/revisione/ricette/<repo>.json`), `licenze.py` (LICENSE, LICENSE-ASSETS, CREDITS.md, README.md).
+- **Prima di scegliere i giochi** usa `python3 tools/revisione/stato.py accesso 5`: prova il push con `gh` e salta da
+  solo i repo non scrivibili (annotali `todo` con "repo non autorizzato (data)" come al punto 2b).
+- **Pezzi comuni** in `tools/pezzi/` (bandiere `flagart.js`, dizionario `dizionario/dict.js`, e quelli che verranno:
+  carte, dadi…): si copiano nei giochi, non si riscrivono; un pezzo nuovo riusabile si aggiunge lì (vedi il README).
+- **Modello dei sotto-agenti:** per i lavori semplici (giro delle immagini, giochi con solo licenze/testi/ritocchi
+  della UI) usa `model: "sonnet"`; riscritture, multiplayer e latenza col modello predefinito.
 - Leggere i file a pezzi (`grep -n`, `sed -n a,bp`), mai stampare file grandi (dizionari, bandiere, minificati);
   riusare il codice già scritto per giochi simili (es. `flagart.js` dei quiz, `dict.js` di letter-grid, l'aggancio
   alla lobby di un gioco già fatto) invece di riscriverlo.
@@ -44,7 +50,8 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
      `air-hockey` (il kit può restare per canvas, loop e audio). Già fatti con il vecchio stile da
      riallineare: `2048`, `skull-match`, `alien-wave`, `area-claim` (+ i 9 kit con solo il contrasto
      sistemato: `arena-survivor` … `snake`).
-3. **Usabilità**: comandi da tastiera, mouse e touch (Pointer Events, bersagli ≥ 44 px), pausa con
+3. **Usabilità e accessibilità** (punto 11 di "Interfaccia e grafica" nel README del template: P1/P2
+   riconoscibili anche senza colori, `prefers-reduced-motion`, menu e pannelli da tastiera con focus visibile): comandi da tastiera, mouse e touch (Pointer Events, bersagli ≥ 44 px), pausa con
    `visibilitychange`, schermate di inizio / pausa / fine dentro la pagina, nessun `alert()`. Spazio e
    frecce non devono attivare pulsanti dell'interfaccia del gioco (usa `preventDefault` e togli il focus
    dai pulsanti dopo il clic).
@@ -76,25 +83,24 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
 4. **Multiplayer** dove ha senso (campo `"multiplayer": true` nel file di stato): online con il modulo
    comune di `pewplay-game-template@preview` → cartella `multiplayer/` (lobby `PewPlayLobby.open({ …,
    gameTitle })`, stanza con codice, partita pubblica, **nessuna chat**). Il gioco resta giocabile
-   offline. Copia sempre l'ultima versione di `multiplayer/` (`pewplay-mp.js` ≥ 1.2.0: collegamento
-   diretto WebRTC con ritorno automatico a Firebase); se trovi giochi con una copia vecchia, aggiornala.
-   Per i giochi in tempo reale segui **"Giochi in tempo reale: come evitare lag e blocchi"** in
-   `multiplayer/README.md` (aggiornata il 13/12). Punti che contano di più: **il proprio pezzo segue il
-   puntatore nello stesso fotogramma** (vietato l'inseguimento `x += (tx - x) * dt * 30` sul proprio pezzo e le
-   interpolazioni a costante fissa su racchetta avversaria e palla), palla prevista in locale con la stessa fisica,
-   messaggi con `n` e orario `t` dell'host, colpi decisi da chi li fa, loop a passo fisso, misura di RTT/jitter/persi
-   (`room.netStats()`, riquadro con `Ctrl + Alt + Shift + N`, mai un tasto singolo). Prima si toglie il ritardo dal codice e si misura; **non** si alza la
-   frequenza oltre 60/s e non si aggiunge TURN per la velocità. Prova sempre con `tools/mp-test/online-test.cjs`
-   (con e senza `--no-direct`) **e** con la "Prova obbligatoria della latenza" (copia con hook, rete simulata
-   0/50/100/150 ms): numeri prima/dopo nel commit e nelle `notes`.
+   offline. Copia sempre l'ultima versione di `multiplayer/` (`pewplay-mp.js` ≥ 1.3.0); se trovi giochi con una
+   copia vecchia, aggiornala.
+   **Giochi in tempo reale** (decisione del proprietario, 13/12): usano **`multiplayer/pewplay-net.js`** (modulo
+   comune: orario e numero dei messaggi, età vera, ritmo 60/30 al secondo, jitter/persi, ping, riquadro di rete con
+   `Ctrl + Alt + Shift + N`, sonde) e seguono **"Giochi in tempo reale"** in `multiplayer/README.md`. Punti che
+   contano di più: **il proprio pezzo segue il puntatore nello stesso fotogramma** (vietato `x += (tx - x) * dt * 30`
+   sul proprio pezzo e le interpolazioni a costante fissa su pezzo avversario e palla), palla prevista in locale con la
+   stessa fisica, colpi decisi da chi li fa, loop a passo fisso. Prima si toglie il ritardo dal codice e si misura;
+   **non** si alza la frequenza oltre 60/s e non si aggiunge TURN per la velocità. Prove: `tools/mp-test/online-test.cjs`
+   (con e senza `--no-direct`) **e** `tools/mp-test/lag-test.cjs` (comando locale + rete simulata 0/50/100/150 ms,
+   senza hook: usa le sonde `net.probe`); numeri prima/dopo nel commit e nelle `notes`.
 4a. **Latenza dei giochi già fatti** (proprietario, 13/12: si sente ritardo anche col collegamento diretto).
-   Riaperti `in-progress`, da fare per primi e in quest'ordine (nell'esecuzione: prima il sotto-agente di
-   `air-hockey` insieme a quelli dei giochi `todo`, poi, quando `air-hockey` è pushato, quelli degli altri due): `air-hockey` (è il modello: va sistemato prima degli
-   altri e gli altri copiano da lui), `ping-pong-multiplayer`, `beach-volley`. Per questi il lavoro è **solo** la
-   rete e i comandi (punti 2–8 della sezione), niente restyling né immagini nuove. Se `pewplay-mp.js` non ha
-   `room.netStats()`, aggiungilo prima nel template (1.3.0) e copialo. Negli altri giochi in tempo reale già fatti
-   (`blast-maze`, `snake`, `area-claim`, `block-drop`) controlla il proprio pezzo e l'inseguimento quando li tocchi;
-   se c'è ritardo, riaprili.
+   Riaperti `in-progress`, da fare per primi: `air-hockey` (è il modello: nell'esecuzione il suo sotto-agente parte
+   insieme a quelli dei giochi `todo`; `ping-pong-multiplayer` e `beach-volley` partono quando `air-hockey` è pushato e
+   copiano da lui). Per questi il lavoro è **solo** rete e comandi: passare a `pewplay-net.js` 1.0.0 e
+   `pewplay-mp.js` 1.3.0, togliere gli inseguimenti, aggiungere le sonde, lag-test prima/dopo; niente restyling né
+   immagini nuove. Negli altri giochi in tempo reale già fatti (`blast-maze`, `snake`, `area-claim`, `block-drop`)
+   controlla il proprio pezzo e gli inseguimenti quando li tocchi; se c'è ritardo, riaprili.
 4b. **Giochi 1 contro 1: sempre tre modi.** Ogni gioco che si può giocare in due, uno contro l'altro (sport, giochi da tavolo, carte, duelli, a turni o in tempo reale), deve offrire **sempre**:
    1. **vs Computer** (con livelli), se il gioco lo permette;
    2. **2 giocatori in locale** sullo stesso dispositivo: metà schermo ciascuno o tastiere diverse nei giochi in tempo reale; a turni passando il dispositivo nei giochi a turni. Se ci sono carte o informazioni nascoste, tra un turno e l'altro mostra una schermata "Pass to Player 2" che copre il tavolo finché il giocatore non tocca "I'm ready";
@@ -146,8 +152,9 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
   (geometrie semplici: bande, croci, cerchi, stelle) per tutti i paesi usati; se una bandiera è troppo
   complessa, togli quel paese dal quiz.
 - `letter-grid`, `word-hive`, `word-ladder`, `word-scramble`: il dizionario viene da hunspell (richiede
-  attribuzione). Sostituiscilo con un elenco che non richieda crediti, costruito da te (parole inglesi
-  comuni) — mantieni il formato di `dict.js`. Niente nomi propri né parole volgari.
+  attribuzione). Sostituiscilo con `tools/pezzi/dizionario/dict.js` (fatto per letter-grid, stessa API); se
+  manca qualche parola utile, aggiungila alle liste in `tools/pezzi/dizionario/words/`, rigenera con `build-dict.py`
+  e ricopia in tutti i giochi di parole. Niente nomi propri né parole volgari.
 - Poi come `original`.
 
 ### `rewrite` — derivato da terzi o senza fonte
@@ -210,7 +217,7 @@ terzi). Poi licenze PewPlay + `CREDITS.md` + `README.md` come per gli originali.
    passa al successivo nell'ordine del file. Se in questa esecuzione nessun gioco rimasto è scrivibile,
    non cambiare nulla e manda al proprietario una notifica: deve ricreare l'attività da una chat con
    **tutti** i repo dei giochi collegati in scrittura.
-3. Altrimenti `python3 tools/revisione/stato.py prossimi 5` (prima quelli `in-progress`). `stato.py set a,b,c,d,e
+3. Altrimenti `python3 tools/revisione/stato.py accesso 5` (prima quelli `in-progress`). `stato.py set a,b,c,d,e
    status=in-progress`, commit e push del file di stato.
 4. Un sotto-agente per gioco, in parallelo (vedi "Come lavorare spendendo pochi token"): lavoro → controlli →
    immagini → commit → push su `preview`. Poi il coordinatore, per ogni gioco riuscito: `stato.py set <repo>
