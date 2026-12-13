@@ -83,7 +83,7 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
    puntatore nello stesso fotogramma** (vietato l'inseguimento `x += (tx - x) * dt * 30` sul proprio pezzo e le
    interpolazioni a costante fissa su racchetta avversaria e palla), palla prevista in locale con la stessa fisica,
    messaggi con `n` e orario `t` dell'host, colpi decisi da chi li fa, loop a passo fisso, misura di RTT/jitter/persi
-   (`room.netStats()`, riquadro col tasto `D`). Prima si toglie il ritardo dal codice e si misura; **non** si alza la
+   (`room.netStats()`, riquadro con `Ctrl + Alt + Shift + N`, mai un tasto singolo). Prima si toglie il ritardo dal codice e si misura; **non** si alza la
    frequenza oltre 60/s e non si aggiunge TURN per la velocità. Prova sempre con `tools/mp-test/online-test.cjs`
    (con e senza `--no-direct`) **e** con la "Prova obbligatoria della latenza" (copia con hook, rete simulata
    0/50/100/150 ms): numeri prima/dopo nel commit e nelle `notes`.
