@@ -14,5 +14,5 @@ n="$(grep -rIlE 'gstatic\.com|firebaseio|firebasedatabase|stun:|googleapis\.com'
 [ -n "$n" ] && { echo "RETE fuori da multiplayer/: $n"; ok=0; }
 for x in art.js PEWPLAY-ADAPTATION.md LICENSE.txt flags js/game_manager.js; do [ -e "$G/$x" ] && echo "DA TOGLIERE? $x"; done
 for x in LICENSE LICENSE-ASSETS CREDITS.md README.md ui/pewplay-ui.css ui/pewplay-theme.js; do [ -e "$G/$x" ] || { echo "MANCA $x"; ok=0; }; done
-grep -q 'Co-Authored-By' <(git -C "$G" log -5 --format=%B) && { echo "COMMIT con Co-Authored-By"; ok=0; }
+[ -d "$G/.git" ] && grep -q "Co-Authored-By" <(git -C "$G" log -5 --format=%B) && { echo "COMMIT con Co-Authored-By"; ok=0; }
 [ $ok = 1 ] && echo "CONTROLLI OK" || { echo "CONTROLLI FALLITI"; exit 1; }
