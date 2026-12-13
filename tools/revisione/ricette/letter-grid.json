@@ -1,0 +1,3 @@
+{"partita":[["click","#btn-solo"],["wait",3500],["keys","T E A R Enter S T A R Enter",80]],
+ "immagini":[{"file":"cover.png","tema":"light","passi":[["click","#btn-solo"],["wait",3500]]},
+             {"file":"preview.png","tema":"dark","passi":[["click","#btn-solo"],["wait",3500]]}]}
