@@ -43,7 +43,9 @@ niente riassunti lunghi tra un passo e l'altro.
    Prove a mano solo per ciò che i fogli non mostrano (fine partita, tap, comandi touch, due dita).
 3. Online: servi la cartella padre con `python3 -m http.server <porta assegnata>` e lancia
    `node pewplay/tools/mp-test/online-test.cjs http://localhost:<porta>/<repo>/index.html` con e senza `--no-direct`.
-   Prova completa con hook su una copia solo per i giochi in tempo reale o se qualcosa non torna.
+   Giochi in tempo reale: segui "Giochi in tempo reale" di `multiplayer/README.md` (proprio pezzo nello stesso
+   fotogramma, niente inseguimenti a costante fissa, palla prevista in locale, `n`+`t`, `netStats`) e fai la
+   "Prova obbligatoria della latenza" su una copia con hook; numeri prima/dopo nel risultato.
 4. `node pewplay/tools/revisione/scatti.cjs immagini <gioco> --out <scratch>/<repo>` e guarda `foglio-immagini.png`.
 5. Commit unico (gioco + immagini), push su preview. Chiudi solo i server che hai avviato tu (per PID).
 File temporanei solo nella cartella scratch che ti dà il coordinatore, mai nel repo.

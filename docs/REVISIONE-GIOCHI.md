@@ -79,10 +79,21 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
    offline. Copia sempre l'ultima versione di `multiplayer/` (`pewplay-mp.js` ≥ 1.2.0: collegamento
    diretto WebRTC con ritorno automatico a Firebase); se trovi giochi con una copia vecchia, aggiornala.
    Per i giochi in tempo reale segui **"Giochi in tempo reale: come evitare lag e blocchi"** in
-   `multiplayer/README.md` (host arbitro, 60/s diretto e 30/s Firebase, previsione, azioni decise da chi
-   le fa, ping a schermo, attesa 4 s / fine 15 s, rivincita). Modello: `air-hockey`. Prova sempre con
-   `tools/mp-test/online-test.cjs` (con e senza `--no-direct`) e, per lag/rivincita/uscite, con una
-   copia del gioco con hook di test.
+   `multiplayer/README.md` (aggiornata il 13/12). Punti che contano di più: **il proprio pezzo segue il
+   puntatore nello stesso fotogramma** (vietato l'inseguimento `x += (tx - x) * dt * 30` sul proprio pezzo e le
+   interpolazioni a costante fissa su racchetta avversaria e palla), palla prevista in locale con la stessa fisica,
+   messaggi con `n` e orario `t` dell'host, colpi decisi da chi li fa, loop a passo fisso, misura di RTT/jitter/persi
+   (`room.netStats()`, riquadro col tasto `D`). Prima si toglie il ritardo dal codice e si misura; **non** si alza la
+   frequenza oltre 60/s e non si aggiunge TURN per la velocità. Prova sempre con `tools/mp-test/online-test.cjs`
+   (con e senza `--no-direct`) **e** con la "Prova obbligatoria della latenza" (copia con hook, rete simulata
+   0/50/100/150 ms): numeri prima/dopo nel commit e nelle `notes`.
+4a. **Latenza dei giochi già fatti** (proprietario, 13/12: si sente ritardo anche col collegamento diretto).
+   Riaperti `in-progress`, da fare per primi e in quest'ordine: `air-hockey` (è il modello: va sistemato prima degli
+   altri e gli altri copiano da lui), `ping-pong-multiplayer`, `beach-volley`. Per questi il lavoro è **solo** la
+   rete e i comandi (punti 2–8 della sezione), niente restyling né immagini nuove. Se `pewplay-mp.js` non ha
+   `room.netStats()`, aggiungilo prima nel template (1.3.0) e copialo. Negli altri giochi in tempo reale già fatti
+   (`blast-maze`, `snake`, `area-claim`, `block-drop`) controlla il proprio pezzo e l'inseguimento quando li tocchi;
+   se c'è ritardo, riaprili.
 4b. **Giochi 1 contro 1: sempre tre modi.** Ogni gioco che si può giocare in due, uno contro l'altro (sport, giochi da tavolo, carte, duelli, a turni o in tempo reale), deve offrire **sempre**:
    1. **vs Computer** (con livelli), se il gioco lo permette;
    2. **2 giocatori in locale** sullo stesso dispositivo: metà schermo ciascuno o tastiere diverse nei giochi in tempo reale; a turni passando il dispositivo nei giochi a turni. Se ci sono carte o informazioni nascoste, tra un turno e l'altro mostra una schermata "Pass to Player 2" che copre il tavolo finché il giocatore non tocca "I'm ready";
