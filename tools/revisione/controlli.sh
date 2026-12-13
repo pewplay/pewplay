@@ -2,7 +2,7 @@
 # Controlli rapidi prima del push, output corto. Uso: bash tools/revisione/controlli.sh ../<gioco>
 # 1) node --check su ogni JS  2) check-game.js (solo righe utili)  3) grep di nomi di terzi
 # 4) Google/gstatic/Firebase/STUN solo dentro multiplayer/  5) file da togliere (art.js, PEWPLAY-ADAPTATION.md, flags/…)
-G="${1:?cartella del gioco}"; ROOT="$(cd "$(dirname "$0")/../.." && pwd)"; ok=1
+G="$(cd "${1:?cartella del gioco}" && pwd)"; ROOT="$(cd "$(dirname "$0")/../.." && pwd)"; ok=1
 while IFS= read -r f; do node --check "$f" 2>/dev/null || { echo "JS ERRATO: $f"; ok=0; }; done < <(find "$G" -name '*.js' -not -path '*/.git/*' -not -path '*/node_modules/*')
 out="$(cd "$ROOT" && node src/check-game.js "$G" 2>&1)"
 echo "$out" | grep -E 'ERR|ERRORE|WARN|AVVISO|Risultato' | head -20
