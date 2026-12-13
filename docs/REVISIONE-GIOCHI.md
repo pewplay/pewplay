@@ -88,7 +88,8 @@ del repo `pewplay/pewplay`), lavora sui prossimi giochi, salva i risultati e agg
    (con e senza `--no-direct`) **e** con la "Prova obbligatoria della latenza" (copia con hook, rete simulata
    0/50/100/150 ms): numeri prima/dopo nel commit e nelle `notes`.
 4a. **Latenza dei giochi già fatti** (proprietario, 13/12: si sente ritardo anche col collegamento diretto).
-   Riaperti `in-progress`, da fare per primi e in quest'ordine: `air-hockey` (è il modello: va sistemato prima degli
+   Riaperti `in-progress`, da fare per primi e in quest'ordine (nell'esecuzione: prima il sotto-agente di
+   `air-hockey` insieme a quelli dei giochi `todo`, poi, quando `air-hockey` è pushato, quelli degli altri due): `air-hockey` (è il modello: va sistemato prima degli
    altri e gli altri copiano da lui), `ping-pong-multiplayer`, `beach-volley`. Per questi il lavoro è **solo** la
    rete e i comandi (punti 2–8 della sezione), niente restyling né immagini nuove. Se `pewplay-mp.js` non ha
    `room.netStats()`, aggiungilo prima nel template (1.3.0) e copialo. Negli altri giochi in tempo reale già fatti
