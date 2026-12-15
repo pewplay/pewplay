@@ -1,0 +1,42 @@
+# Licenze, crediti e link a pewplay.com in tutti i repo dei giochi (branch preview).
+# Lancialo a mano: Actions → "Licenze e link nei giochi" → Run workflow.
+# Prima volta: crea il secret PEWPLAY_BATCH_TOKEN (vedi tools/licenses-and-links.py).
+name: Licenze e link nei giochi
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Solo questi repo (separati da virgola). Vuoto = tutti'
+        required: false
+        default: ''
+      apply:
+        description: 'Applica davvero (altrimenti è una prova)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  batch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Controlla il token
+        env:
+          GH_TOKEN: ${{ secrets.PEWPLAY_BATCH_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error title=Token mancante::Crea il secret PEWPLAY_BATCH_TOKEN (fine-grained, org pewplay, tutti i repo, Contents + Administration: Read and write)."
+            exit 1
+          fi
+      - name: Esegui
+        env:
+          GH_TOKEN: ${{ secrets.PEWPLAY_BATCH_TOKEN }}
+        run: |
+          ARGS="--clone"
+          if [ "${{ inputs.apply }}" = "true" ]; then ARGS="$ARGS --apply"; fi
+          if [ -n "${{ inputs.only }}" ]; then ARGS="$ARGS --only ${{ inputs.only }}"; fi
+          python3 tools/licenses-and-links.py $ARGS | tee result.txt
+          { echo '```'; cat result.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

@@ -30,7 +30,7 @@ import { readGameJson, validateGameJson, normalizeGame, findSiteImages, DEFAULT_
 import { buildGameImages } from './images.js';
 import { renderHome } from './render/home.js';
 import { renderCategory, renderAllCategories } from './render/category.js';
-import { CATEGORIES, categorySlug, categoryInfo } from './strings.js';
+import { CATEGORIES, categorySlug, categoryInfo, MULTIPLAYER_COLLECTION } from './strings.js';
 import { renderGame } from './render/game.js';
 import { renderPrivacy, renderNotFound } from './render/privacy.js';
 import { renderAbout, renderContact, renderTerms } from './render/site-pages.js';
@@ -41,7 +41,7 @@ import { copyFiltered, makeMatcher, writeFile, formatBytes, shortHash, stableRan
 const PAGES_MAX_FILES = 20000;             // limite Cloudflare Pages (piano gratuito)
 const PAGES_MAX_FILE_SIZE = 25 * 1024 * 1024;
 // Nomi che un repo di gioco non può avere: sono pagine del sito (comprese le pagine di categoria)
-const RESERVED_SLUGS = new Set(['assets', 'privacy-policy', 'about', 'contact', 'terms-of-service', 'categories', 'play', 'img', '404.html', ...CATEGORIES.map(categorySlug)]);
+const RESERVED_SLUGS = new Set(['assets', 'privacy-policy', 'about', 'contact', 'terms-of-service', 'categories', 'play', 'img', '404.html', MULTIPLAYER_COLLECTION.slug, ...CATEGORIES.map(categorySlug)]);
 
 /** Problema di un singolo gioco: il gioco viene saltato, la build continua. */
 class GameProblem extends Error {}
@@ -212,12 +212,19 @@ async function main() {
     .sort((a, b) => b.games.length - a.games.length || a.name.localeCompare(b.name));
   for (const g of games) g.categoryPage = site.categories.find(c => c.name === g.category) || null;
 
+  // Raccolta "Multiplayer": tutti i giochi con playMode MultiPlayer o Both, in una pagina in più.
+  const multiplayer = games.filter(g => g.playMode === 'MultiPlayer' || g.playMode === 'Both');
+  site.collections = multiplayer.length && !bySlug.has(MULTIPLAYER_COLLECTION.slug)
+    ? [{ ...MULTIPLAYER_COLLECTION, games: multiplayer }]
+    : [];
+  for (const g of games) g.multiplayerPage = site.collections.find(c => c.games.includes(g)) || null;
+
   writeFile(path.join(opt.outDir, 'index.html'), renderHome(site, games));
   writeFile(path.join(opt.outDir, 'privacy-policy', 'index.html'), renderPrivacy(site));
   writeFile(path.join(opt.outDir, 'about', 'index.html'), renderAbout(site));
   writeFile(path.join(opt.outDir, 'contact', 'index.html'), renderContact(site));
   writeFile(path.join(opt.outDir, 'terms-of-service', 'index.html'), renderTerms(site));
-  for (const cat of site.categories) {
+  for (const cat of [...site.categories, ...site.collections]) {
     writeFile(path.join(opt.outDir, cat.slug, 'index.html'), renderCategory(site, cat));
   }
   if (site.categories.length) writeFile(path.join(opt.outDir, 'categories', 'index.html'), renderAllCategories(site));

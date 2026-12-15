@@ -455,3 +455,32 @@ a.tag:hover{border-color:var(--accent)}
     background: transparent;
   }
 }
+
+/* ── Angoli arrotondati dei telefoni ──
+   Sui dispositivi touch la barra del sito (indietro, titolo, aiuto, condividi, tema, schermo intero)
+   e la barra sotto il gioco stanno ad almeno 24 px dai lati: negli angoli arrotondati (raggio fino a
+   ~55 px) con 12 px i pulsanti venivano tagliati, soprattutto in orizzontale e a schermo intero.
+   A schermo intero la barra è alta come normalmente e scende sotto la zona sicura in alto. */
+@media (pointer: coarse) {
+  .header-inner,
+  .site-header--game .header-inner {
+    padding-left: max(24px, calc(env(safe-area-inset-left) + 12px));
+    padding-right: max(24px, calc(env(safe-area-inset-right) + 12px));
+  }
+  .game-bar {
+    padding-left: max(24px, calc(env(safe-area-inset-left) + 12px));
+    padding-right: max(24px, calc(env(safe-area-inset-right) + 12px));
+  }
+  .game-shell:fullscreen,
+  .game-shell:-webkit-full-screen { --header-h: calc(56px + env(safe-area-inset-top)); padding-top: var(--header-h); }
+  .game-shell:fullscreen .site-header,
+  .game-shell:-webkit-full-screen .site-header { height: var(--header-h); padding-top: env(safe-area-inset-top); }
+  .game-shell:fullscreen .game-container,
+  .game-shell:-webkit-full-screen .game-container { height: calc(100vh - var(--header-h)); height: calc(100dvh - var(--header-h)); }
+}
+/* telefono in verticale: nella barra del gioco l'etichetta "Preview" toglierebbe spazio al titolo
+   (l'avviso dell'anteprima resta sotto il gioco) */
+@media (pointer: coarse) and (max-width: 520px) {
+  .site-header--game .preview-pill { display: none; }
+  .site-header--game .header-inner { gap: 6px; }
+}

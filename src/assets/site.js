@@ -103,6 +103,55 @@
     playBtn.addEventListener('click', start);
     // Link diretto con #play: parte subito
     if (location.hash === '#play') start();
+
+    // Tasti del gioco premuti mentre il focus è fuori dall'iframe (dopo un clic sulla pagina,
+    // sulla barra o su un pulsante): Spazio e frecce farebbero scorrere la pagina fino alle
+    // informazioni, o premerebbero il pulsante col focus. Se il gioco è visibile, il tasto va
+    // al gioco e il focus torna dentro l'iframe. Chi usa Tab per muoversi tra i pulsanti
+    // (focus visibile) continua a usarli normalmente.
+    var GAME_KEYS = { ' ': 1, Spacebar: 1, ArrowUp: 1, ArrowDown: 1, ArrowLeft: 1, ArrowRight: 1 };
+    var KEY_CODES = { ' ': 32, Spacebar: 32, ArrowLeft: 37, ArrowUp: 38, ArrowRight: 39, ArrowDown: 40 };
+    var gameVisible = function () {
+      var r = container.getBoundingClientRect();
+      var mid = window.innerHeight / 2;
+      return r.top < mid && r.bottom > mid;
+    };
+    var outsideGame = function (el) {
+      if (!el || el === document.body || el === document.documentElement) return true;
+      if (el === frame) return false;
+      if (el.closest && el.closest('dialog[open]')) return false;
+      if (/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) || el.isContentEditable) return false;
+      var interactive = /^(BUTTON|A|SUMMARY)$/.test(el.tagName) || el.getAttribute('role') === 'button' || el.tabIndex >= 0;
+      if (!interactive) return true;
+      try { return !el.matches(':focus-visible'); } catch (e) { return false; }
+    };
+    var forward = function (ev) {
+      try {
+        var win = frame.contentWindow, doc = frame.contentDocument;
+        if (!win || !doc) return;
+        var Ctor = win.KeyboardEvent || KeyboardEvent;
+        var e = new Ctor(ev.type, {
+          key: ev.key, code: ev.code, location: ev.location, repeat: ev.repeat,
+          shiftKey: ev.shiftKey, ctrlKey: ev.ctrlKey, altKey: ev.altKey, metaKey: ev.metaKey,
+          bubbles: true, cancelable: true, composed: true,
+        });
+        var kc = KEY_CODES[ev.key] || ev.keyCode || 0;
+        try {
+          Object.defineProperty(e, 'keyCode', { get: function () { return kc; } });
+          Object.defineProperty(e, 'which', { get: function () { return kc; } });
+        } catch (err) {}
+        (doc.activeElement || doc.body || doc).dispatchEvent(e);
+      } catch (err) {}
+    };
+    var onKey = function (ev) {
+      if (!frame || !GAME_KEYS[ev.key] || ev.ctrlKey || ev.metaKey || ev.altKey) return;
+      if (!gameVisible() || !outsideGame(document.activeElement)) return;
+      ev.preventDefault();
+      forward(ev);
+      if (ev.type === 'keydown') { try { frame.focus({ preventScroll: true }); } catch (err) {} }
+    };
+    document.addEventListener('keydown', onKey, true);
+    document.addEventListener('keyup', onKey, true);
   }
 
   // Regole comuni a tutti i giochi, applicate solo dentro PewPlay (il repo del gioco resta intatto):
