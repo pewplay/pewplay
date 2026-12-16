@@ -128,7 +128,7 @@
     "cover": {
       "type": "string",
       "pattern": "\\.(png|jpe?g|webp)$",
-      "description": "Cover image 16:9 (recommended 1280×720). Default: cover.png in the repo root. Used for the Play screen, featured games and shared links."
+      "description": "Square cover artwork (recommended 1280×1280, whole subject centred, no text; preview.png is the same artwork at 512×512). Default: cover.png in the repo root. Used for the Play screen, featured games and shared links."
     },
     "screenshots": {
       "type": "array",

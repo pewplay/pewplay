@@ -152,7 +152,7 @@ export const DEFAULT_EXCLUDE = [
   '.DS_Store', 'Thumbs.db', 'desktop.ini', '.vscode', '.idea', 'node_modules', '.sass-cache',
   '*.md', '*.scss', '*.sass', 'package.json', 'package-lock.json', 'yarn.lock', 'pnpm-lock.yaml',
   'Rakefile', 'Gemfile', 'Gemfile.lock', '*.py',
-  '/game.json', '/og.png', '/og.jpg', '/og.jpeg', '/og.webp',
+  '/game.json', '/tests', '/og.png', '/og.jpg', '/og.jpeg', '/og.webp',
   // immagini per il sito (copertina e screenshot): vengono ottimizzate a parte, non servono al gioco
   '/cover.png', '/cover.jpg', '/cover.jpeg', '/cover.webp', '/screenshots',
 ];

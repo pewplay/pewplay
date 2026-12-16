@@ -115,6 +115,10 @@ export const CATEGORY_INFO = {
     label: 'Sports Games',
     intro: 'Play free sports games online: quick matches, simple controls and plenty of competition, alone or with a friend on the same device.',
   },
+  Word: {
+    label: 'Word Games',
+    intro: 'Letter by letter: free online word games to guess, build and find words against the clock or a friend. Play instantly in your browser — no download, no sign-up.',
+  },
   Strategy: {
     label: 'Strategy Games',
     intro: 'Plan, adapt and outsmart your opponent. Free strategy games that reward careful thinking, playable instantly in your browser.',

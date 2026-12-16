@@ -73,11 +73,11 @@ if (game) {
   for (const m of imgs.missing) errors.push(`il file "${m}" indicato in game.json non esiste`);
   if (imgs.cover) {
     const s = imgs.cover.endsWith('.png') ? pngSize(path.join(dir, imgs.cover)) : null;
-    if (s && Math.abs(s.w / s.h - 16 / 9) > 0.05) warnings.push(`copertina ${imgs.cover} non è 16:9 (${s.w}×${s.h}): verrà ritagliata`);
-    else if (s && s.w < 1280) warnings.push(`copertina ${imgs.cover} è piccola (${s.w}×${s.h}), consigliato 1280×720`);
+    if (s && s.w !== s.h) warnings.push(`copertina ${imgs.cover} non è quadrata (${s.w}×${s.h}): consigliata 1280×1280 con soggetto intero centrato`);
+    else if (s && s.w < 1280) warnings.push(`copertina ${imgs.cover} è piccola (${s.w}×${s.h}), consigliato 1280×1280`);
     else ok.push(`copertina: ${imgs.cover}${s ? ` ${s.w}×${s.h}` : ''}`);
   } else if (!imgs.missing.length) {
-    warnings.push('manca la copertina (cover.png 1280×720): verrà generata dalla preview');
+    warnings.push('manca la copertina (cover.png quadrata 1280×1280): verrà generata dalla preview');
   }
   if (imgs.screenshots.length) ok.push(`screenshot: ${imgs.screenshots.length}`);
   else warnings.push('nessuno screenshot (cartella screenshots/ o campo "screenshots"): consigliati 2–4');
