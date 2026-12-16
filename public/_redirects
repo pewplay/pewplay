@@ -8,3 +8,7 @@
 /Pac-Man/* /maze-muncher/:splat 301
 # Modern Solitaire (codice non PewPlay) non è più pubblicato: rimanda al Klondike PewPlay
 /solitario-google/* /solitario/ 301
+
+# Vecchi percorsi internal indicizzati da Google (404 in Search Console 16/12/2026): rimanda alla pagina del gioco
+/:game/internal.html /:game/ 301
+/:game/internal /:game/ 301
