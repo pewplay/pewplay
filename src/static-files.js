@@ -21,13 +21,14 @@ ${games.map(g => entry(`/${g.slug}/`, day(g), [g.images.cover.webp[1280], g.imag
 ${entry('/about/')}
 ${entry('/contact/')}
 ${entry('/terms-of-service/', site.config.termsUpdated)}
+${entry('/privacy-policy/', site.config.privacy?.updated)}
 </urlset>
 `;
 }
 
 /** Tutti gli URL pubblici del sito (per IndexNow). */
 export function siteUrls(site, games) {
-  return ['/', ...((site.categories || []).length ? ['/categories/'] : []), ...[...(site.categories || []), ...(site.collections || [])].map(c => `/${c.slug}/`), ...games.map(g => `/${g.slug}/`), '/about/', '/contact/', '/terms-of-service/']
+  return ['/', ...((site.categories || []).length ? ['/categories/'] : []), ...[...(site.categories || []), ...(site.collections || [])].map(c => `/${c.slug}/`), ...games.map(g => `/${g.slug}/`), '/about/', '/contact/', '/terms-of-service/', '/privacy-policy/']
     .map(p => site.baseUrl + p);
 }
 
