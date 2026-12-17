@@ -42,7 +42,7 @@
         if (!card.hidden) shown++;
       });
       if (count && fmt) count.textContent = shown + ' ' + (shown === 1 ? fmt[0] : fmt[1]);
-      // Durante ricerca o filtro l'apertura (titolo e copertine grandi) si nasconde
+      // Durante ricerca o filtro il titolo della home si nasconde
       if (home) home.classList.toggle('is-filtering', !!q || active !== 'all');
       if (empty) empty.hidden = shown !== 0;
     }

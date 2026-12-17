@@ -66,37 +66,15 @@ main{margin-top:var(--header-h)}
 .search-kbd{position:absolute;right:10px;top:50%;transform:translateY(-50%);min-width:22px;padding:2px 6px;border:1px solid var(--border);border-radius:6px;color:var(--text-3);font-size:12px;font-weight:700;text-align:center;pointer-events:none}
 .search-box input:focus~.search-kbd,.search-box input:not(:placeholder-shown)~.search-kbd{display:none}
 
-/* Apertura: titolo breve, poi le copertine grandi dei giochi (la parte che si ricorda) */
+/* Apertura: titolo breve, poi subito i giochi */
 .intro{padding:clamp(22px,3.4vw,40px) var(--gutter) clamp(14px,2vw,22px);display:flex;flex-wrap:wrap;align-items:baseline;column-gap:24px;row-gap:6px}
 .intro h1{font-size:clamp(26px,3.4vw,44px);line-height:1.08;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
 .intro p{color:var(--text-2);font-size:clamp(15px,1.5vw,17px);line-height:1.5;max-width:46ch}
-.spotlight{padding:0 var(--gutter)}
-.spotlight__title{font-size:15px;font-weight:700;color:var(--text-2);margin:0 0 10px}
-.spotlight__row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,20px)}
-.spot{position:relative;display:block;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:var(--bg-card);color:#fff;text-decoration:none;isolation:isolate}
-.spot picture,.spot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.spot img{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.spot::after{content:'';position:absolute;inset:35% 0 0;background:linear-gradient(to top,rgba(8,10,18,.88) 0,rgba(8,10,18,.5) 45%,rgba(8,10,18,0));z-index:0}
-.spot__text{position:absolute;left:16px;right:96px;bottom:14px;z-index:1;text-shadow:0 1px 8px rgba(0,0,0,.45);display:flex;flex-direction:column;gap:2px;min-width:0}
-.spot__name{font-size:clamp(17px,1.5vw,22px);font-weight:800;letter-spacing:-.01em;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.spot__cat{font-size:13px;font-weight:600;color:rgba(255,255,255,.78)}
-.spot__play{position:absolute;right:14px;bottom:14px;z-index:1;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 15px 0 12px;border-radius:999px;background:#fff;color:#141622;font-size:14px;font-weight:800}
-.spot__play svg{width:15px;height:15px;color:var(--accent)}
-.spot:hover img,.spot:focus-visible img{transform:scale(1.04)}
-.spot:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-@media(max-width:1099px){.spotlight__row{grid-template-columns:repeat(2,minmax(0,1fr))}.spot:nth-child(n+3){display:none}}
-@media(max-width:699px){
-  .spotlight{padding:0}
-  .spotlight__title{padding:0 var(--gutter)}
-  .spotlight__row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gutter);padding:0 var(--gutter) 4px;scrollbar-width:none;overscroll-behavior-x:contain}
-  .spotlight__row::-webkit-scrollbar{display:none}
-  .spot,.spot:nth-child(n+3){display:block;flex:0 0 84%;scroll-snap-align:start;border-radius:16px}
-}
-/* Durante ricerca o filtro l'apertura sparisce: i risultati salgono in alto */
-.home.is-filtering .intro,.home.is-filtering .spotlight{display:none}
+/* Durante ricerca o filtro il titolo sparisce: i risultati salgono in alto */
+.home.is-filtering .intro{display:none}
 
 /* Tutti i giochi */
-.library{padding:clamp(26px,3vw,40px) var(--gutter) 64px}
+.library{padding:clamp(8px,1.4vw,16px) var(--gutter) 64px}
 .library-head{display:flex;align-items:baseline;gap:10px;margin-bottom:14px}
 .library-head h2{font-size:clamp(20px,1.8vw,24px);font-weight:800;letter-spacing:-.02em}
 .library-head p{font-size:14px;color:var(--text-3);font-weight:600}
@@ -297,7 +275,6 @@ a.tag:hover{border-color:var(--accent)}
   .category-chip:hover{border-color:var(--border);color:var(--text-2);transform:none}
   .category-chip--more:hover{color:var(--text-3)}
   .game-card:hover img{transform:none;filter:none}
-  .spot:hover img{transform:none}
   .game-card:hover .game-card__name{color:var(--text)}
   .shot:hover img{transform:none}
   .btn:hover{transform:none;box-shadow:none}
