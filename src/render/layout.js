@@ -114,7 +114,7 @@ ${p.body}
 `;
 }
 
-export function header(site, { variant = 'site', gameTitle = '', hasHelp = false } = {}) {
+export function header(site, { variant = 'site', gameTitle = '', hasHelp = false, liveSearch = false } = {}) {
   const s = T;
   const left = variant === 'game'
     ? `<a href="/" class="header-btn" aria-label="${esc(s.backHome)}" title="${esc(s.home)}">${ICONS.back}</a>
@@ -125,11 +125,17 @@ export function header(site, { variant = 'site', gameTitle = '', hasHelp = false
         <button class="header-btn" type="button" id="share-btn" aria-label="${esc(s.share)}" title="${esc(s.share)}" data-copied="${esc(s.linkCopied)}">${ICONS.share}</button>`
     : '';
   // Schermo intero: solo il pulsante dentro il gioco (uno solo, niente doppioni).
+  // Ricerca sempre a portata di mano nell'intestazione: in home filtra subito, altrove apre la home con ?q=
+  const search = variant === 'game' ? '' : `<form class="search-box" role="search" action="/" method="get"${liveSearch ? ' onsubmit="return false"' : ''}>
+          ${ICONS.search.replace('<svg', '<svg class="search-icon"')}
+          <input type="search" id="search" name="q" placeholder="${esc(s.searchPlaceholder)}" aria-label="${esc(s.searchLabel)}" autocomplete="off" enterkeyhint="search">
+          <span class="search-kbd" aria-hidden="true">/</span>
+        </form>`;
   return `<header class="site-header site-header--${variant}">
     <div class="header-inner">
         ${left}
         ${site.isPreview ? `<span class="preview-pill" title="${esc(s.previewNotice)}">${esc(s.previewBadge)}</span>` : ''}
-        <span class="spacer"></span>
+        ${variant === 'game' ? '<span class="spacer"></span>' : search}
         ${gameButtons}
         <button class="header-btn" type="button" id="theme-toggle" aria-label="${esc(s.toggleTheme)}" title="${esc(s.toggleTheme)}">${ICONS.moon}${ICONS.sun}</button>
     </div>

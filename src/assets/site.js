@@ -30,6 +30,7 @@
     var empty = $('no-results');
     var active = 'all';
     var fmt = count ? JSON.parse(count.getAttribute('data-format')) : null;
+    var home = document.querySelector('main.home');
 
     function render() {
       var q = search.value.trim().toLowerCase();
@@ -41,6 +42,8 @@
         if (!card.hidden) shown++;
       });
       if (count && fmt) count.textContent = shown + ' ' + (shown === 1 ? fmt[0] : fmt[1]);
+      // Durante ricerca o filtro l'apertura (titolo e copertine grandi) si nasconde
+      if (home) home.classList.toggle('is-filtering', !!q || active !== 'all');
       if (empty) empty.hidden = shown !== 0;
     }
     chips.forEach(function (chip) {
@@ -48,6 +51,11 @@
         active = chip.getAttribute('data-category');
         chips.forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
         render();
+        var head = document.querySelector('.site-header');
+        var lib2 = document.querySelector('.library');
+        if (lib2 && lib2.getBoundingClientRect().top < (head ? head.offsetHeight : 0)) {
+          window.scrollTo({ top: window.scrollY + lib2.getBoundingClientRect().top - (head ? head.offsetHeight : 0) });
+        }
       });
     });
     // "+N more": mostra o nasconde le categorie con meno giochi
@@ -63,11 +71,11 @@
     var lib = document.querySelector('.library');
     search.addEventListener('input', function () {
       render();
-      // Se si cerca dopo aver scorso in basso, i risultati restano subito sotto la ricerca
-      if (lib && lib.getBoundingClientRect().top < 0) {
-        var bar = document.querySelector('.search-sticky');
-        var off = (bar ? bar.getBoundingClientRect().bottom : 0) + 8;
-        window.scrollTo({ top: window.scrollY + lib.getBoundingClientRect().top - off });
+      // Risultati subito sotto l'intestazione, anche se si cerca dopo aver scorso in basso
+      if (lib) {
+        var head = document.querySelector('.site-header');
+        var top = window.scrollY + lib.getBoundingClientRect().top - (head ? head.offsetHeight : 0);
+        if (window.scrollY > top) window.scrollTo({ top: top });
       }
       var p = new URLSearchParams(location.search);
       if (search.value) p.set('q', search.value); else p.delete('q');
