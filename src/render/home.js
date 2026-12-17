@@ -46,13 +46,15 @@ export function renderHome(site, games) {
         <div class="eyebrow"><span class="eyebrow-dot"></span>${esc(T.gamesReady(games.length))}</div>
         <h1>${T.heroTitle}</h1>
         <p>${esc(T.heroText)}</p>
-        <form class="search-box" role="search" action="/" method="get" onsubmit="return false">
+      </div>
+    </section>
+    <div class="search-sticky">
+      <form class="search-box" role="search" action="/" method="get" onsubmit="return false">
           ${ICONS.search.replace('<svg', '<svg class="search-icon"')}
           <input type="search" id="search" name="q" placeholder="${esc(T.searchPlaceholder)}" aria-label="${esc(T.searchLabel)}" autocomplete="off">
           <span class="search-kbd" aria-hidden="true">/</span>
         </form>
-      </div>
-    </section>
+    </div>
     <section class="library" aria-labelledby="games-heading">
       <div class="library-head">
         <h2 id="games-heading">${esc(T.exploreGames)}</h2>

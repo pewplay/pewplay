@@ -60,8 +60,15 @@
         $('category-row').classList.toggle('is-expanded', open);
       });
     }
+    var lib = document.querySelector('.library');
     search.addEventListener('input', function () {
       render();
+      // Se si cerca dopo aver scorso in basso, i risultati restano subito sotto la ricerca
+      if (lib && lib.getBoundingClientRect().top < 0) {
+        var bar = document.querySelector('.search-sticky');
+        var off = (bar ? bar.getBoundingClientRect().bottom : 0) + 8;
+        window.scrollTo({ top: window.scrollY + lib.getBoundingClientRect().top - off });
+      }
       var p = new URLSearchParams(location.search);
       if (search.value) p.set('q', search.value); else p.delete('q');
       history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
@@ -213,31 +220,6 @@
     });
     window.addEventListener('scroll', syncBar, { passive: true });
     syncBar();
-  }
-
-  // ── Schermo intero ──
-  var shell = $('game-shell');
-  var fsBtn = $('fs-btn');
-  if (shell && fsBtn) {
-    var isFull = function () { return document.fullscreenElement === shell || document.webkitFullscreenElement === shell; };
-    var syncFs = function () {
-      var on = isFull();
-      fsBtn.classList.toggle('is-fullscreen', on);
-      var label = fsBtn.getAttribute(on ? 'data-label-exit' : 'data-label-enter');
-      fsBtn.setAttribute('aria-label', label);
-      fsBtn.setAttribute('title', label);
-    };
-    fsBtn.addEventListener('click', function () {
-      if (isFull()) {
-        (document.exitFullscreen || document.webkitExitFullscreen).call(document);
-      } else {
-        var req = shell.requestFullscreen || shell.webkitRequestFullscreen;
-        if (req) req.call(shell);
-      }
-      if (frame) frame.focus();
-    });
-    document.addEventListener('fullscreenchange', syncFs);
-    document.addEventListener('webkitfullscreenchange', syncFs);
   }
 
   // ── Condividi ──

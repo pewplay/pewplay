@@ -124,9 +124,7 @@ export function header(site, { variant = 'site', gameTitle = '', hasHelp = false
     ? `${hasHelp ? `<button class="header-btn" type="button" id="help-btn" aria-haspopup="dialog" aria-controls="help-dialog" aria-label="${esc(s.help)}" title="${esc(s.help)}">${ICONS.help}</button>` : ''}
         <button class="header-btn" type="button" id="share-btn" aria-label="${esc(s.share)}" title="${esc(s.share)}" data-copied="${esc(s.linkCopied)}">${ICONS.share}</button>`
     : '';
-  const fs = variant === 'game'
-    ? `<button class="header-btn" type="button" id="fs-btn" aria-label="${esc(s.fullscreen)}" title="${esc(s.fullscreen)}" data-label-enter="${esc(s.fullscreen)}" data-label-exit="${esc(s.exitFullscreen)}">${ICONS.fsEnter}${ICONS.fsExit}</button>`
-    : '';
+  // Schermo intero: solo il pulsante dentro il gioco (uno solo, niente doppioni).
   return `<header class="site-header site-header--${variant}">
     <div class="header-inner">
         ${left}
@@ -134,7 +132,6 @@ export function header(site, { variant = 'site', gameTitle = '', hasHelp = false
         <span class="spacer"></span>
         ${gameButtons}
         <button class="header-btn" type="button" id="theme-toggle" aria-label="${esc(s.toggleTheme)}" title="${esc(s.toggleTheme)}">${ICONS.moon}${ICONS.sun}</button>
-        ${fs}
     </div>
   </header>`;
 }
