@@ -253,15 +253,22 @@
   }
 
   // ── Finestre (aiuto, screenshot) ──
+  // Pagina ferma mentre una finestra è aperta (anche nei browser senza :has() nel CSS)
   var openDialog = function (dlg) {
     if (!dlg) return;
+    root.classList.add('is-modal-open');
     if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+    var body = dlg.querySelector('.modal__body');
+    if (body) body.scrollTop = 0;
   };
   [].slice.call(document.querySelectorAll('dialog')).forEach(function (dlg) {
     dlg.addEventListener('click', function (e) {
       if (e.target === dlg || e.target.closest('[data-close]')) dlg.close();
     });
-    dlg.addEventListener('close', function () { if (frame) frame.focus(); });
+    dlg.addEventListener('close', function () {
+      root.classList.remove('is-modal-open');
+      if (frame) { try { frame.focus({ preventScroll: true }); } catch (e) {} }
+    });
   });
   var helpBtn = $('help-btn');
   if (helpBtn) helpBtn.addEventListener('click', function () { openDialog($('help-dialog')); });

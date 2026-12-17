@@ -82,8 +82,8 @@ export function renderGame(site, game, related) {
     : '';
 
   const body = `
+  ${header(site, { variant: 'game', gameTitle: name, gameCategory: game.category, hasHelp })}
   <section class="game-shell" id="game-shell" aria-label="${esc(T.player(name))}">
-    ${header(site, { variant: 'game', gameTitle: name, hasHelp })}
     <div class="game-container" id="game-container" data-orientation="${game.orientation}" data-src="${playUrl}" data-title="${esc(name)}">
       <div class="facade" id="facade">
         ${picture(game.images.cover, { alt: '', sizes: '100vw', width: 1280, height: 720, lazy: false, priority: true, className: 'facade__bg' })}
@@ -98,10 +98,6 @@ export function renderGame(site, game, related) {
       <div class="rotate-hint">${esc(T.rotate)}</div>
     </div>
   </section>
-  <div class="game-bar" id="game-bar">
-    <span class="game-bar__title">${esc(name)}</span><span class="game-bar__cat">${esc(game.category)}</span>
-    <a class="game-bar__more" id="bar-toggle" href="#game-info" data-down="${esc(T.moreInfo)}" data-up="${esc(T.backToGame)}"><span>${esc(T.moreInfo)}</span>${ICONS.down}</a>
-  </div>
   <main id="main" class="main--flush">
     ${site.isPreview ? `<div class="preview-bar" role="note">${esc(T.previewNotice)} · ${esc(game.ref)}@${esc(game.sha.slice(0, 7))}${game.draft ? ` · ${esc(T.badgeDraft)}` : ''}</div>` : ''}
     <div class="game-page">

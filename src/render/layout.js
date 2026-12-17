@@ -114,18 +114,25 @@ ${p.body}
 `;
 }
 
-export function header(site, { variant = 'site', gameTitle = '', hasHelp = false, liveSearch = false } = {}) {
+export function header(site, { variant = 'site', gameTitle = '', gameCategory = '', hasHelp = false, liveSearch = false } = {}) {
   const s = T;
-  const left = variant === 'game'
-    ? `<a href="/" class="header-btn" aria-label="${esc(s.backHome)}" title="${esc(s.home)}">${ICONS.back}</a>
-        <span class="header-game-title">${esc(gameTitle)}</span>`
-    : `<a href="/" class="logo" aria-label="${esc(site.config.name)} — ${esc(s.home)}"><img src="/favicon-32x32.png" alt="" width="32" height="32"><span class="logo-text">${esc(site.config.name)}</span></a>`;
-  const gameButtons = variant === 'game'
-    ? `${hasHelp ? `<button class="header-btn" type="button" id="help-btn" aria-haspopup="dialog" aria-controls="help-dialog" aria-label="${esc(s.help)}" title="${esc(s.help)}">${ICONS.help}</button>` : ''}
-        <button class="header-btn" type="button" id="share-btn" aria-label="${esc(s.share)}" title="${esc(s.share)}" data-copied="${esc(s.linkCopied)}">${ICONS.share}</button>`
+  const name = esc(site.config.name);
+  // Stessa intestazione in tutte le pagine: stesso colore, altezza, logo e pulsanti.
+  // Cambia solo cosa c'è dopo il logo: ricerca e tema nel sito; nome del gioco e comandi nella pagina del gioco.
+  // Nella pagina del gioco il logo ha la freccia ‹ davanti (torna alla home) e niente tema/ricerca:
+  // l'angolo in alto a destra del gioco resta ai suoi pulsanti (fullscreen, pausa, audio).
+  const logo = variant === 'game'
+    ? `<a href="/" class="logo logo--back" aria-label="${esc(s.backHome)}" title="${esc(s.home)}">${ICONS.back}<img src="/favicon-32x32.png" alt="" width="32" height="32"><span class="logo-text">${name}</span></a>`
+    : `<a href="/" class="logo" aria-label="${name} — ${esc(s.home)}"><img src="/favicon-32x32.png" alt="" width="32" height="32"><span class="logo-text">${name}</span></a>`;
+  const gameParts = variant === 'game'
+    ? `<span class="header-sep" aria-hidden="true"></span>
+        <span class="header-game-title">${esc(gameTitle)}</span>${gameCategory ? `<span class="header-game-cat">${esc(gameCategory)}</span>` : ''}
+        <span class="header-actions">
+          ${hasHelp ? `<button class="bar-btn" type="button" id="help-btn" aria-haspopup="dialog" aria-controls="help-dialog">${ICONS.help}<span>${esc(s.help)}</span></button>` : ''}
+          <button class="bar-btn" type="button" id="share-btn" data-copied="${esc(s.linkCopied)}">${ICONS.share}<span>${esc(s.share)}</span></button>
+          <a class="bar-btn bar-more" id="bar-toggle" href="#game-info" data-down="${esc(s.moreInfo)}" data-up="${esc(s.backToGame)}"><span>${esc(s.moreInfo)}</span>${ICONS.down}</a>
+        </span>`
     : '';
-  // Schermo intero: solo il pulsante dentro il gioco (uno solo, niente doppioni).
-  // Ricerca sempre a portata di mano nell'intestazione: in home filtra subito, altrove apre la home con ?q=
   const search = variant === 'game' ? '' : `<form class="search-box" role="search" action="/" method="get"${liveSearch ? ' onsubmit="return false"' : ''}>
           ${ICONS.search.replace('<svg', '<svg class="search-icon"')}
           <input type="search" id="search" name="q" placeholder="${esc(s.searchPlaceholder)}" aria-label="${esc(s.searchLabel)}" autocomplete="off" enterkeyhint="search">
@@ -133,11 +140,10 @@ export function header(site, { variant = 'site', gameTitle = '', hasHelp = false
         </form>`;
   return `<header class="site-header site-header--${variant}">
     <div class="header-inner">
-        ${left}
+        ${logo}
         ${site.isPreview ? `<span class="preview-pill" title="${esc(s.previewNotice)}">${esc(s.previewBadge)}</span>` : ''}
-        ${variant === 'game' ? '<span class="spacer"></span>' : search}
-        ${gameButtons}
-        <button class="header-btn" type="button" id="theme-toggle" aria-label="${esc(s.toggleTheme)}" title="${esc(s.toggleTheme)}">${ICONS.moon}${ICONS.sun}</button>
+        ${variant === 'game' ? gameParts : `${search}
+        <button class="header-btn" type="button" id="theme-toggle" aria-label="${esc(s.toggleTheme)}" title="${esc(s.toggleTheme)}">${ICONS.moon}${ICONS.sun}</button>`}
     </div>
   </header>`;
 }
