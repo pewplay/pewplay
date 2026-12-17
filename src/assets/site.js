@@ -30,6 +30,7 @@
     var empty = $('no-results');
     var active = 'all';
     var fmt = count ? JSON.parse(count.getAttribute('data-format')) : null;
+    var home = document.querySelector('main.home');
 
     function render() {
       var q = search.value.trim().toLowerCase();
@@ -41,6 +42,8 @@
         if (!card.hidden) shown++;
       });
       if (count && fmt) count.textContent = shown + ' ' + (shown === 1 ? fmt[0] : fmt[1]);
+      // Durante ricerca o filtro il titolo della home si nasconde
+      if (home) home.classList.toggle('is-filtering', !!q || active !== 'all');
       if (empty) empty.hidden = shown !== 0;
     }
     chips.forEach(function (chip) {
@@ -48,6 +51,11 @@
         active = chip.getAttribute('data-category');
         chips.forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
         render();
+        var head = document.querySelector('.site-header');
+        var lib2 = document.querySelector('.library');
+        if (lib2 && lib2.getBoundingClientRect().top < (head ? head.offsetHeight : 0)) {
+          window.scrollTo({ top: window.scrollY + lib2.getBoundingClientRect().top - (head ? head.offsetHeight : 0) });
+        }
       });
     });
     // "+N more": mostra o nasconde le categorie con meno giochi
@@ -60,8 +68,15 @@
         $('category-row').classList.toggle('is-expanded', open);
       });
     }
+    var lib = document.querySelector('.library');
     search.addEventListener('input', function () {
       render();
+      // Risultati subito sotto l'intestazione, anche se si cerca dopo aver scorso in basso
+      if (lib) {
+        var head = document.querySelector('.site-header');
+        var top = window.scrollY + lib.getBoundingClientRect().top - (head ? head.offsetHeight : 0);
+        if (window.scrollY > top) window.scrollTo({ top: top });
+      }
       var p = new URLSearchParams(location.search);
       if (search.value) p.set('q', search.value); else p.delete('q');
       history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
@@ -213,31 +228,6 @@
     });
     window.addEventListener('scroll', syncBar, { passive: true });
     syncBar();
-  }
-
-  // ── Schermo intero ──
-  var shell = $('game-shell');
-  var fsBtn = $('fs-btn');
-  if (shell && fsBtn) {
-    var isFull = function () { return document.fullscreenElement === shell || document.webkitFullscreenElement === shell; };
-    var syncFs = function () {
-      var on = isFull();
-      fsBtn.classList.toggle('is-fullscreen', on);
-      var label = fsBtn.getAttribute(on ? 'data-label-exit' : 'data-label-enter');
-      fsBtn.setAttribute('aria-label', label);
-      fsBtn.setAttribute('title', label);
-    };
-    fsBtn.addEventListener('click', function () {
-      if (isFull()) {
-        (document.exitFullscreen || document.webkitExitFullscreen).call(document);
-      } else {
-        var req = shell.requestFullscreen || shell.webkitRequestFullscreen;
-        if (req) req.call(shell);
-      }
-      if (frame) frame.focus();
-    });
-    document.addEventListener('fullscreenchange', syncFs);
-    document.addEventListener('webkitfullscreenchange', syncFs);
   }
 
   // ── Condividi ──

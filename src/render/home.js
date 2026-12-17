@@ -1,12 +1,13 @@
-// Home page: hero con ricerca, filtri per categoria, griglia di tutti i giochi.
+// Home page: titolo breve, filtri per categoria, griglia di tutti i giochi.
+// La ricerca sta nell'intestazione (layout.js) e qui filtra la griglia mentre si scrive.
 import { esc } from '../util.js';
 import { T } from '../strings.js';
 import { layout, header, footer, previewBar, picture, ICONS } from './layout.js';
 
 // Filtri di categoria visibili in home prima di "+N more"
 const HOME_CHIPS_SHOWN = 8;
-const CARD_SIZES = '(min-width:1100px) 220px, (min-width:820px) 24vw, (min-width:560px) 31vw, 46vw';
-
+// Griglia a colonne automatiche: card tra ~150 e ~240px, sul telefono metà schermo.
+const CARD_SIZES = '(min-width:560px) 220px, 48vw';
 /** Card quadrata di un gioco (home, categorie, correlati, 404). */
 export function gameCard(game, { lazy = true, sizes = CARD_SIZES, filterable = false } = {}) {
   const badges = [
@@ -21,7 +22,6 @@ export function gameCard(game, { lazy = true, sizes = CARD_SIZES, filterable = f
         ${picture(game.images.preview, { alt: T.cardAlt(game.title), sizes, width: 512, height: 512, lazy })}
         <span class="game-card__shade"></span>
         ${badges ? `<span class="game-card__badges">${badges}</span>` : ''}
-        <span class="game-card__play" aria-hidden="true">${ICONS.play}</span>
       </div>
       <div class="game-card__body"><span class="game-card__name">${esc(game.title)}</span><span class="game-card__category">${esc(game.category)}</span></div>
     </a>`;
@@ -32,35 +32,27 @@ export function renderHome(site, games) {
   const categories = site.categories || [];
   // Filtri: le categorie con più giochi sono sempre visibili, le altre si aprono con "+N more"
   const hidden = Math.max(0, categories.length - HOME_CHIPS_SHOWN);
-  const chips = [['all', T.all], ...categories.map(cat => [cat.name, cat.name])]
-    .map(([key, label], i) => `<button class="category-chip${i > HOME_CHIPS_SHOWN ? ' is-extra' : ''}" type="button" data-category="${esc(key)}" aria-pressed="${i === 0}">${esc(label)}</button>`)
+  const chips = [['all', T.all, games.length], ...categories.map(cat => [cat.name, cat.name, cat.games ? cat.games.length : 0])]
+    .map(([key, label, n], i) => `<button class="category-chip${i > HOME_CHIPS_SHOWN ? ' is-extra' : ''}" type="button" data-category="${esc(key)}" aria-pressed="${i === 0}">${esc(label)}${n ? `<span class="chip-n">${n}</span>` : ''}</button>`)
     .join('')
     + (hidden ? `<button class="category-chip category-chip--more" type="button" id="chips-more" aria-expanded="false" data-more="${esc(T.moreCategories(hidden))}" data-less="${esc(T.fewerCategories)}">${esc(T.moreCategories(hidden))}</button>` : '');
 
   const body = `
-  ${header(site)}
-  <main id="main">
+  ${header(site, { liveSearch: true })}
+  <main id="main" class="home">
     ${previewBar(site)}
-    <section class="hero">
-      <div class="hero__inner">
-        <div class="eyebrow"><span class="eyebrow-dot"></span>${esc(T.gamesReady(games.length))}</div>
-        <h1>${T.heroTitle}</h1>
-        <p>${esc(T.heroText)}</p>
-        <form class="search-box" role="search" action="/" method="get" onsubmit="return false">
-          ${ICONS.search.replace('<svg', '<svg class="search-icon"')}
-          <input type="search" id="search" name="q" placeholder="${esc(T.searchPlaceholder)}" aria-label="${esc(T.searchLabel)}" autocomplete="off">
-          <span class="search-kbd" aria-hidden="true">/</span>
-        </form>
-      </div>
+    <section class="intro">
+      <h1>${esc(T.homeHeading)}</h1>
+      <p>${esc(T.homeIntro(games.length))}</p>
     </section>
     <section class="library" aria-labelledby="games-heading">
       <div class="library-head">
-        <h2 id="games-heading">${esc(T.exploreGames)}</h2>
+        <h2 id="games-heading">${esc(T.allGames)}</h2>
         <p id="result-count" aria-live="polite" data-format="${esc(JSON.stringify(T.countWords))}">${esc(T.gamesCount(games.length))}</p>
       </div>
       ${games.length ? `<div class="category-row" id="category-row" role="group" aria-label="${esc(T.filterLabel)}">${chips}</div>` : ''}
       <div class="grid" id="grid">
-        ${games.map((g, i) => gameCard(g, { lazy: i > 4, filterable: true })).join('')}
+        ${games.map((g, i) => gameCard(g, { lazy: i > 11, filterable: true })).join('')}
         ${games.length
     ? `<div class="no-results" id="no-results" hidden><strong>${esc(T.noResults)}</strong>${esc(T.tryAnother)}</div>`
     : `<div class="no-results"><strong>${esc(T.emptyTitle)}</strong>${esc(T.emptyText)}</div>`}
