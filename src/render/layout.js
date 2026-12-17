@@ -118,12 +118,10 @@ export function header(site, { variant = 'site', gameTitle = '', hasHelp = false
   const s = T;
   const left = variant === 'game'
     ? `<a href="/" class="header-btn" aria-label="${esc(s.backHome)}" title="${esc(s.home)}">${ICONS.back}</a>
-        <span class="header-game-title">${esc(gameTitle)}</span>`
+        <a href="/" class="logo" aria-label="${esc(site.config.name)} — ${esc(s.home)}"><img src="/favicon-32x32.png" alt="" width="32" height="32"><span class="logo-text">${esc(site.config.name)}</span></a>`
     : `<a href="/" class="logo" aria-label="${esc(site.config.name)} — ${esc(s.home)}"><img src="/favicon-32x32.png" alt="" width="32" height="32"><span class="logo-text">${esc(site.config.name)}</span></a>`;
-  const gameButtons = variant === 'game'
-    ? `${hasHelp ? `<button class="header-btn" type="button" id="help-btn" aria-haspopup="dialog" aria-controls="help-dialog" aria-label="${esc(s.help)}" title="${esc(s.help)}">${ICONS.help}</button>` : ''}
-        <button class="header-btn" type="button" id="share-btn" aria-label="${esc(s.share)}" title="${esc(s.share)}" data-copied="${esc(s.linkCopied)}">${ICONS.share}</button>`
-    : '';
+  // Pagina gioco: l'angolo in alto a destra è del gioco (fullscreen, pausa, audio).
+  // Aiuto e Condividi stanno nella barra sotto il gioco (game.js); il tema qui non serve.
   // Schermo intero: solo il pulsante dentro il gioco (uno solo, niente doppioni).
   // Ricerca sempre a portata di mano nell'intestazione: in home filtra subito, altrove apre la home con ?q=
   const search = variant === 'game' ? '' : `<form class="search-box" role="search" action="/" method="get"${liveSearch ? ' onsubmit="return false"' : ''}>
@@ -136,8 +134,7 @@ export function header(site, { variant = 'site', gameTitle = '', hasHelp = false
         ${left}
         ${site.isPreview ? `<span class="preview-pill" title="${esc(s.previewNotice)}">${esc(s.previewBadge)}</span>` : ''}
         ${variant === 'game' ? '<span class="spacer"></span>' : search}
-        ${gameButtons}
-        <button class="header-btn" type="button" id="theme-toggle" aria-label="${esc(s.toggleTheme)}" title="${esc(s.toggleTheme)}">${ICONS.moon}${ICONS.sun}</button>
+        ${variant === 'game' ? '' : `<button class="header-btn" type="button" id="theme-toggle" aria-label="${esc(s.toggleTheme)}" title="${esc(s.toggleTheme)}">${ICONS.moon}${ICONS.sun}</button>`}
     </div>
   </header>`;
 }

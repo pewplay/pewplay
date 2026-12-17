@@ -47,7 +47,7 @@ export const T = {
   coverAlt: name => `${name} game cover`,
   cardAlt: name => `${name} game`,
   moreGames: 'More games',
-  moreInfo: 'Game info & more games',
+  moreInfo: 'Info & more games',
   backToGame: 'Back to game',
   otherCategories: 'Other categories',
   allCategories: 'All categories',

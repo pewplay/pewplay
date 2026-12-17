@@ -4,7 +4,7 @@
 //   - giochi correlati, finestra "How to play", visualizzatore screenshot
 import { esc } from '../util.js';
 import { T } from '../strings.js';
-import { layout, header, footer, abs, picture, breadcrumb, breadcrumbLd, ICONS } from './layout.js';
+import { layout, footer, abs, picture, breadcrumb, breadcrumbLd, ICONS } from './layout.js';
 import { gameCard } from './home.js';
 
 const paragraphs = text => text.split(/\n\s*\n/).map(p => p.trim()).filter(Boolean)
@@ -82,8 +82,17 @@ export function renderGame(site, game, related) {
     : '';
 
   const body = `
+  <div class="game-bar" id="game-bar">
+    <a class="bar-home" href="/" aria-label="${esc(T.backHome)}">${ICONS.back}<img src="/favicon-32x32.png" alt="" width="24" height="24"><span>${esc(c.name)}</span></a>
+    <span class="game-bar__sep" aria-hidden="true"></span>
+    <span class="game-bar__title">${esc(name)}</span><span class="game-bar__cat">${esc(game.category)}</span>
+    <span class="game-bar__actions">
+      ${hasHelp ? `<button class="bar-btn" type="button" id="help-btn" aria-haspopup="dialog" aria-controls="help-dialog">${ICONS.help}<span>${esc(T.help)}</span></button>` : ''}
+      <button class="bar-btn" type="button" id="share-btn" data-copied="${esc(T.linkCopied)}">${ICONS.share}<span>${esc(T.share)}</span></button>
+    </span>
+    <a class="game-bar__more" id="bar-toggle" href="#game-info" data-down="${esc(T.moreInfo)}" data-up="${esc(T.backToGame)}"><span>${esc(T.moreInfo)}</span>${ICONS.down}</a>
+  </div>
   <section class="game-shell" id="game-shell" aria-label="${esc(T.player(name))}">
-    ${header(site, { variant: 'game', gameTitle: name, hasHelp })}
     <div class="game-container" id="game-container" data-orientation="${game.orientation}" data-src="${playUrl}" data-title="${esc(name)}">
       <div class="facade" id="facade">
         ${picture(game.images.cover, { alt: '', sizes: '100vw', width: 1280, height: 720, lazy: false, priority: true, className: 'facade__bg' })}
@@ -98,10 +107,6 @@ export function renderGame(site, game, related) {
       <div class="rotate-hint">${esc(T.rotate)}</div>
     </div>
   </section>
-  <div class="game-bar" id="game-bar">
-    <span class="game-bar__title">${esc(name)}</span><span class="game-bar__cat">${esc(game.category)}</span>
-    <a class="game-bar__more" id="bar-toggle" href="#game-info" data-down="${esc(T.moreInfo)}" data-up="${esc(T.backToGame)}"><span>${esc(T.moreInfo)}</span>${ICONS.down}</a>
-  </div>
   <main id="main" class="main--flush">
     ${site.isPreview ? `<div class="preview-bar" role="note">${esc(T.previewNotice)} · ${esc(game.ref)}@${esc(game.sha.slice(0, 7))}${game.draft ? ` · ${esc(T.badgeDraft)}` : ''}</div>` : ''}
     <div class="game-page">
