@@ -1,8 +1,8 @@
 /* PewPlay — stili del sito (home, pagina gioco, privacy, 404). Servito come file statico con cache lunga. */
 :root{
   --accent:#7C5CFC;--accent-2:#A78BFA;--accent-soft:rgba(124,92,252,.11);--accent-glow:rgba(124,92,252,.28);--accent-haze:rgba(124,92,252,.12);
-  --header-h:60px;--gutter:clamp(14px,2.6vw,44px);--bar-h:46px;--font:'Outfit',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-  --bg:#f3f4f7;--bg-card:#fff;--bg-header:rgba(243,244,247,.88);--bg-input:#e8e9ef;
+  --header-h:56px;--gutter:clamp(14px,2.6vw,44px);--bar-h:46px;--font:'Outfit',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --bg:#f3f4f7;--bg-card:#fff;--bg-header:#fff;--bg-input:#e8e9ef;
   --surface-elevated:#fff;--surface-glass:rgba(255,255,255,.72);
   --border:#e2e1e8;--border-soft:#ebeaf0;--text:#161622;--text-2:#5f5f73;--text-3:#6e6e82;
   --shadow-sm:0 1px 2px rgba(30,20,60,.04);--shadow-md:0 10px 30px rgba(35,25,70,.08);--shadow-lg:0 18px 60px rgba(35,25,70,.12);
@@ -11,7 +11,7 @@
   color-scheme:light;
 }
 :root[data-theme="dark"]{
-  --bg:#11131b;--bg-card:#1a1d28;--bg-header:rgba(17,19,27,.86);--bg-input:#1c2030;
+  --bg:#11131b;--bg-card:#1a1d28;--bg-header:#181b26;--bg-input:#1c2030;
   --surface-elevated:#181b26;--surface-glass:rgba(24,27,38,.72);
   --border:#2a2f40;--border-soft:#222634;--text:#f1f2f6;--text-2:#a8adbf;--text-3:#8a90a4;
   --shadow-sm:0 1px 2px rgba(0,0,0,.16);--shadow-md:0 10px 30px rgba(0,0,0,.18);--shadow-lg:0 18px 60px rgba(0,0,0,.28);
@@ -20,7 +20,7 @@
   color-scheme:dark;
 }
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#11131b;--bg-card:#1a1d28;--bg-header:rgba(17,19,27,.86);--bg-input:#1c2030;
+  --bg:#11131b;--bg-card:#1a1d28;--bg-header:#181b26;--bg-input:#1c2030;
   --surface-elevated:#181b26;--surface-glass:rgba(24,27,38,.72);
   --border:#2a2f40;--border-soft:#222634;--text:#f1f2f6;--text-2:#a8adbf;--text-3:#8a90a4;
   --shadow-sm:0 1px 2px rgba(0,0,0,.16);--shadow-md:0 10px 30px rgba(0,0,0,.18);--shadow-lg:0 18px 60px rgba(0,0,0,.28);
@@ -37,7 +37,7 @@ button,input{font:inherit}a,button{-webkit-tap-highlight-color:transparent}
 main{margin-top:var(--header-h)}
 
 /* ── Header ── */
-.site-header{position:fixed;inset:0 0 auto;z-index:1000;height:var(--header-h);background:var(--bg-header);border-bottom:1px solid var(--border);backdrop-filter:blur(16px) saturate(1.25);-webkit-backdrop-filter:blur(16px) saturate(1.25);box-shadow:var(--header-shadow)}
+.site-header{position:fixed;inset:0 0 auto;z-index:1000;height:var(--header-h);background:var(--bg-header);border-bottom:1px solid var(--border);box-shadow:var(--header-shadow)}
 .header-inner{width:100%;height:100%;margin:0;padding:0 var(--gutter);display:flex;align-items:center;gap:10px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:800;font-size:20px;letter-spacing:-.45px}
 .logo img{width:32px;height:32px;border-radius:9px;box-shadow:var(--shadow-sm)}
@@ -157,9 +157,8 @@ main{margin-top:var(--header-h)}
 
 /* ── Pagina gioco ── */
 .game-shell .header-inner{max-width:none}
-.game-shell{position:relative;width:100%;background:var(--bg)}
+.game-shell{position:relative;width:100%;padding-top:var(--header-h);background:var(--bg)}
 /* Pagina gioco: niente intestazione in alto, tutto nella barra sotto il gioco */
-:root:has(.game-shell){--header-h:0px}
 .game-shell:fullscreen,.game-shell:-webkit-full-screen{width:100vw;height:100vh;height:100dvh;padding-top:48px;overflow:hidden;--header-h:48px}
 .game-shell:fullscreen .site-header,.game-shell:-webkit-full-screen .site-header{position:absolute;height:48px}
 .game-shell:fullscreen .game-container,.game-shell:-webkit-full-screen .game-container{height:calc(100dvh - 48px)}
@@ -380,8 +379,6 @@ a.tag:hover{border-color:var(--accent)}
   .facade__loading, .rotate-hint, .modal__body h3 { font-size: 16px; }
 }
 
-@media (max-width: 767px) { :root { --header-h: 56px; } }
-
 /* ── Angoli arrotondati dei telefoni ──
    Sui dispositivi touch la barra del sito (indietro, titolo, aiuto, condividi, tema, schermo intero)
    e la barra sotto il gioco stanno ad almeno 24 px dai lati: negli angoli arrotondati (raggio fino a
@@ -400,34 +397,30 @@ a.tag:hover{border-color:var(--accent)}
   .game-shell:-webkit-full-screen .game-container { height: calc(100vh - var(--header-h)); height: calc(100dvh - var(--header-h)); }
 }
 
-/* ── Barra del gioco (in alto, unica) ──
-   Sinistra: indietro alla home + logo, poi nome e categoria del gioco.
-   Destra: aiuto, condividi, info. Stessa altezza e stesso stile per tutti i comandi.
-   I margini laterali sono quelli dei pulsanti dentro i giochi (20px), sui touch almeno 24px
-   per gli angoli arrotondati dei telefoni. */
-:root{--bar-h:52px}
-.game-bar{position:sticky;top:0;z-index:900;height:var(--bar-h);display:flex;align-items:center;gap:12px;padding:0 20px;background:var(--surface-elevated);border-bottom:1px solid var(--border);color:var(--text)}
-.bar-home{display:inline-flex;align-items:center;gap:8px;flex:0 0 auto;height:40px;padding:0 12px 0 6px;margin-left:-6px;border-radius:10px;color:var(--text);text-decoration:none;font-weight:800;font-size:16px;letter-spacing:-.01em}
-.bar-home svg{width:20px;height:20px;color:var(--text-2)}
-.bar-home img{width:24px;height:24px;border-radius:6px}
-.game-bar__sep{flex:0 0 auto;width:1px;height:22px;background:var(--border)}
-.game-bar__title{min-width:0;font-weight:800;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.game-bar__cat{flex:0 0 auto;font-size:14px;font-weight:600;color:var(--text-3);white-space:nowrap}
-.game-bar__actions{display:flex;align-items:center;gap:4px;margin-left:auto;flex:0 0 auto}
-.bar-btn,.game-bar__more{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:7px;flex:0 0 auto;height:40px;padding:0 12px;border:0;border-radius:10px;background:transparent;color:var(--text-2);font:700 14px var(--font);text-decoration:none;cursor:pointer;transition:background .15s,color .15s}
-.game-bar__more{margin-left:-8px}
-.bar-home:hover,.bar-home:focus-visible,.bar-btn:hover,.bar-btn:focus-visible,.game-bar__more:hover,.game-bar__more:focus-visible{background:var(--bg-input);color:var(--text)}
-.bar-btn svg,.game-bar__more svg{width:18px;height:18px;flex:0 0 auto}
-.game-bar__more svg{transition:transform .25s}
-.game-bar__more.is-up svg{transform:rotate(180deg)}
-#game-info{scroll-margin-top:calc(var(--bar-h) + 16px)}
-@media (pointer:coarse){.game-bar{padding-left:max(24px,calc(env(safe-area-inset-left) + 12px));padding-right:max(24px,calc(env(safe-area-inset-right) + 12px))}}
-@media (max-width:900px){.bar-home span{display:none}}
+/* ── Intestazione (uguale in tutte le pagine) ──
+   Colore pieno come la barra del gioco, 56px, logo e pulsanti identici ovunque.
+   Pagina gioco: ‹ logo | nome e categoria … How to play, Share, Info. */
+:root{--bar-h:0px}
+.site-header{background:var(--surface-elevated)}
+.header-inner{gap:12px}
+.header-btn{min-width:40px;height:40px;border-radius:10px}
+.logo--back{gap:10px}
+.logo--back svg{width:16px;height:16px;flex:0 0 auto;margin-right:-4px;color:var(--text-2)}
+@media (min-width:900px){.logo--back{margin-left:-22px}} /* la freccia sporge nel margine: il logo resta allineato a quello delle altre pagine */
+.header-sep{flex:0 0 auto;width:1px;height:22px;background:var(--border)}
+.header-game-title{min-width:0;max-width:none;font-weight:800;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.header-game-cat{flex:0 0 auto;font-size:14px;font-weight:600;color:var(--text-3);white-space:nowrap}
+.header-actions{display:flex;align-items:center;gap:4px;margin-left:auto;flex:0 0 auto}
+.bar-btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:7px;flex:0 0 auto;height:40px;padding:0 12px;border:0;border-radius:10px;background:transparent;color:var(--text-2);font:700 14px var(--font);text-decoration:none;cursor:pointer;transition:background .15s,color .15s}
+.bar-btn:hover,.bar-btn:focus-visible,.logo:focus-visible{background:var(--bg-input);color:var(--text)}
+.bar-btn svg{width:18px;height:18px;flex:0 0 auto}
+.bar-more svg{transition:transform .25s}
+.bar-more.is-up svg{transform:rotate(180deg)}
+#game-info{scroll-margin-top:calc(var(--header-h) + 16px)}
 @media (max-width:640px){
-  :root{--bar-h:56px}
-  .game-bar{gap:8px;padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}
-  .game-bar__cat,.bar-btn span,.game-bar__more span{display:none}
-  .bar-btn,.game-bar__more,.bar-home{width:44px;height:44px;padding:0;margin:0}
-  .bar-home{width:auto;padding:0 6px;gap:6px}
-  .game-bar__actions{gap:2px}
+  .header-game-cat,.bar-btn span{display:none}
+  .bar-btn{width:44px;height:44px;padding:0}
+  .header-actions{gap:2px}
+  .header-inner{gap:8px}
 }
+@media (max-width:767px){.bar-btn{min-width:48px;height:48px}}
