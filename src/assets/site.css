@@ -424,3 +424,30 @@ a.tag:hover{border-color:var(--accent)}
   .header-inner{gap:8px}
 }
 @media (max-width:767px){.bar-btn{min-width:48px;height:48px}}
+
+/* ── Finestre (How to play, screenshot) ──
+   Mentre una finestra è aperta la pagina dietro resta ferma; nella finestra il titolo con la ✕
+   resta in alto e scorre solo il contenuto, senza "trascinare" la pagina quando arriva in fondo.
+   Sul telefono How to play è un pannello che sale dal basso. */
+html:has(dialog[open]),html.is-modal-open{overflow:hidden}
+.modal[open]{display:flex;flex-direction:column;overflow:hidden;overscroll-behavior:contain}
+.modal__head{flex:0 0 auto;padding:14px 14px 14px 20px}
+.modal__head h2{font-size:19px;font-weight:800;letter-spacing:-.01em}
+.modal__body{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:18px 20px 24px;gap:10px}
+.modal__body h3{margin-top:12px;padding-top:16px;border-top:1px solid var(--border-soft);font-size:15px;font-weight:800;color:var(--text)}
+.modal__body .controls{gap:10px 16px}
+.controls kbd{font-family:var(--font);font-size:13px;letter-spacing:0}
+.modal__body .tips{gap:8px}
+.modal[open]{animation:modal-in .18s ease-out}
+@keyframes modal-in{from{opacity:0;transform:translateY(8px) scale(.98)}}
+.lightbox[open]{overscroll-behavior:contain}
+@media (max-width:640px){
+  .modal{width:100%;max-width:100%;max-height:85dvh;margin:auto 0 0;border-radius:20px 20px 0 0;border-bottom:0}
+  .modal__head{position:relative;padding-top:20px}
+  .modal__head::before{content:'';position:absolute;top:8px;left:50%;width:40px;height:4px;margin-left:-20px;border-radius:2px;background:var(--border)}
+  .modal__body{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+  .modal__body .controls{grid-template-columns:1fr;gap:4px}
+  .modal__body .controls dd{margin-bottom:10px}
+  .modal[open]{animation:sheet-in .22s cubic-bezier(.2,.8,.2,1)}
+  @keyframes sheet-in{from{transform:translateY(100%)}}
+}
