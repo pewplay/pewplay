@@ -8,18 +8,28 @@ import { layout, header, footer, previewBar, picture, ICONS } from './layout.js'
 const HOME_CHIPS_SHOWN = 8;
 // Griglia a colonne automatiche: card tra ~150 e ~240px, sul telefono metà schermo.
 const CARD_SIZES = '(min-width:560px) 220px, 48vw';
-// Giochi in apertura (copertine grandi): quelli "featured", poi i nuovi, poi i primi in elenco, categorie diverse
+// Giochi in apertura ("Today's picks"): 4 copertine grandi che cambiano ogni giorno.
+// Non ripetono l'inizio della griglia: si escludono i giochi in evidenza, i nuovi e i primi in elenco.
+// Il gruppo di candidati alterna le categorie, così 4 giochi consecutivi sono di categorie diverse;
+// La scelta si fa alla build (niente JavaScript): la build notturna pubblica ogni giorno i 4 successivi.
 const SPOTLIGHT = 4;
+const SPOTLIGHT_POOL = 28;       // 7 giorni di giochi diversi prima di ricominciare
+const GRID_TOP = 14;             // i primi giochi della griglia (circa due righe) non vanno in apertura
+const DAY = 86400000;
 
-function spotlightGames(games) {
-  const pool = [...games.filter(g => g.featured), ...games.filter(g => !g.featured && g.isNew), ...games];
-  const out = [], cats = new Set();
-  for (const g of pool) {
-    if (out.length >= SPOTLIGHT) break;
-    if (out.includes(g) || cats.has(g.category)) continue;
-    out.push(g); cats.add(g.category);
+function spotlightPool(games) {
+  const skip = new Set(games.slice(0, GRID_TOP));
+  const rest = games.filter(g => !skip.has(g) && !g.featured && !g.isNew && !g.draft);
+  const src = rest.length >= SPOTLIGHT ? rest : games;
+  // giro tra le categorie: una per categoria, poi si ricomincia
+  const byCat = new Map();
+  for (const g of src) { if (!byCat.has(g.category)) byCat.set(g.category, []); byCat.get(g.category).push(g); }
+  const lists = [...byCat.values()];
+  const out = [];
+  for (let i = 0; out.length < SPOTLIGHT_POOL && lists.some(l => l.length); i++) {
+    const l = lists[i % lists.length];
+    if (l.length) out.push(l.shift());
   }
-  for (const g of pool) { if (out.length >= SPOTLIGHT) break; if (!out.includes(g)) out.push(g); }
   return out;
 }
 
@@ -59,7 +69,10 @@ export function renderHome(site, games) {
     .map(([key, label, n], i) => `<button class="category-chip${i > HOME_CHIPS_SHOWN ? ' is-extra' : ''}" type="button" data-category="${esc(key)}" aria-pressed="${i === 0}">${esc(label)}${n ? `<span class="chip-n">${n}</span>` : ''}</button>`)
     .join('')
     + (hidden ? `<button class="category-chip category-chip--more" type="button" id="chips-more" aria-expanded="false" data-more="${esc(T.moreCategories(hidden))}" data-less="${esc(T.fewerCategories)}">${esc(T.moreCategories(hidden))}</button>` : '');
-  const spot = games.length >= 4 ? spotlightGames(games) : [];
+  // i 4 del giorno della build (UTC): ogni giorno i 4 successivi del giro
+  const pool = games.length >= 8 ? spotlightPool(games) : [];
+  const first = pool.length ? (Math.floor(Date.now() / DAY) * SPOTLIGHT) % pool.length : 0;
+  const spot = pool.length ? Array.from({ length: Math.min(SPOTLIGHT, pool.length) }, (_, k) => pool[(first + k) % pool.length]) : [];
 
   const body = `
   ${header(site, { liveSearch: true })}
@@ -69,7 +82,8 @@ export function renderHome(site, games) {
       <h1>${esc(T.homeHeading)}</h1>
       <p>${esc(T.homeIntro(games.length))}</p>
     </section>
-    ${spot.length ? `<section class="spotlight" aria-label="${esc(T.spotlight)}">
+    ${spot.length ? `<section class="spotlight" aria-labelledby="spot-h">
+      <h2 class="spotlight__title" id="spot-h">${esc(T.spotlight)}</h2>
       <div class="spotlight__row">
       ${spot.map(spotlightCard).join('\n      ')}
       </div>

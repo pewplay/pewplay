@@ -10,7 +10,7 @@ export const T = {
   searchLabel: 'Search games',
   homeHeading: 'Free games to play in your browser',
   homeIntro: n => `${n} games, no downloads and no sign-ups. Pick one and play.`,
-  spotlight: 'Start here',
+  spotlight: 'Today\'s picks',
   allGames: 'All games',
   playNowShort: 'Play',
   exploreGames: 'Explore games',
