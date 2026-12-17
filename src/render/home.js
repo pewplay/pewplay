@@ -5,7 +5,8 @@ import { layout, header, footer, previewBar, picture, ICONS } from './layout.js'
 
 // Filtri di categoria visibili in home prima di "+N more"
 const HOME_CHIPS_SHOWN = 8;
-const CARD_SIZES = '(min-width:1100px) 220px, (min-width:820px) 24vw, (min-width:560px) 31vw, 46vw';
+// Griglia a colonne automatiche: le card restano tra ~150 e ~260px, sul telefono metà schermo.
+const CARD_SIZES = '(min-width:560px) 230px, 48vw';
 
 /** Card quadrata di un gioco (home, categorie, correlati, 404). */
 export function gameCard(game, { lazy = true, sizes = CARD_SIZES, filterable = false } = {}) {
