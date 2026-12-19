@@ -44,6 +44,13 @@ export default {
     updated: '2026-09-26',          // data ultima revisione della policy
   },
 
+  // Aspetto delle card dei giochi su schermi grandi (computer, da 1100px di larghezza in su).
+  // Sul telefono e sui tablet le card restano sempre quadrate.
+  cards: {
+    largeScreens: 'wide',   // 'wide' = rettangoli orizzontali più grandi · 'square' = quadrati
+    wideRatio: '16/9',      // forma dei rettangoli: '16/9', oppure '3/2' (più alti: tagliano meno la copertina)
+  },
+
   // Opzioni di build
   build: {
     concurrency: 6,     // download di giochi in parallelo

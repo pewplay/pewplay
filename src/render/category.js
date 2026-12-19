@@ -1,7 +1,7 @@
 // Pagina di categoria (/puzzle-games/ …): introduzione, tutti i giochi della categoria, altre categorie.
 import { esc } from '../util.js';
 import { T } from '../strings.js';
-import { layout, header, footer, previewBar, breadcrumb, breadcrumbLd, abs, picture, ICONS } from './layout.js';
+import { layout, header, footer, previewBar, breadcrumb, breadcrumbLd, abs, picture, ICONS, wideCards } from './layout.js';
 
 // Quante altre categorie mostrare in fondo alla pagina di una categoria; le altre sono in /categories/
 const OTHER_CATEGORIES_SHOWN = 12;
@@ -25,7 +25,7 @@ export function renderCategory(site, cat) {
         <p class="page-intro">${esc(cat.intro)}</p>
         <p class="page-count">${esc(T.gamesCount(cat.games.length))}</p>
       </header>
-      <div class="grid">${cat.games.map((g, i) => gameCard(g, { lazy: i > 9 })).join('')}</div>
+      <div class="grid">${cat.games.map((g, i) => gameCard(g, { lazy: i > 9, wide: wideCards(site) })).join('')}</div>
       ${others.length ? `<nav class="other-cats" aria-label="${esc(T.categoriesLabel)}"><h2>${esc(T.otherCategories)}</h2><div class="pill-row">${others.slice(0, OTHER_CATEGORIES_SHOWN).map(o => `<a class="pill" href="/${o.slug}/">${esc(o.label)} <span>${o.games.length}</span></a>`).join('')}<a class="pill pill--all" href="/categories/">${esc(T.allCategories)} ${ICONS.arrow}</a></div></nav>` : ''}
     </div>
   </main>

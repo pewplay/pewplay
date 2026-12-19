@@ -53,6 +53,14 @@ function validateConfig(c) {
   if (c.gaMeasurementId && !/^G-[A-Z0-9]+$/.test(c.gaMeasurementId)) problems.push('"gaMeasurementId" deve essere tipo G-XXXXXXXXXX (oppure vuoto)');
   if (!c.privacy || !c.privacy.updated) problems.push('"privacy.updated" è vuoto');
   if (!c.build) problems.push('manca il blocco "build"');
+  if (c.cards !== undefined) {
+    if (typeof c.cards !== 'object' || !['square', 'wide'].includes(c.cards.largeScreens || 'square')) {
+      problems.push('"cards.largeScreens" deve essere \'square\' (quadrati) oppure \'wide\' (rettangoli)');
+    }
+    if (c.cards && c.cards.wideRatio !== undefined && !/^\d{1,2}\/\d{1,2}$/.test(c.cards.wideRatio)) {
+      problems.push('"cards.wideRatio" deve essere tipo \'16/9\' o \'3/2\'');
+    }
+  }
   return problems;
 }
 

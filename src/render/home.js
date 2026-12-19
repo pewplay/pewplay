@@ -2,14 +2,31 @@
 // La ricerca sta nell'intestazione (layout.js) e qui filtra la griglia mentre si scrive.
 import { esc } from '../util.js';
 import { T } from '../strings.js';
-import { layout, header, footer, previewBar, picture, ICONS } from './layout.js';
+import { layout, header, footer, previewBar, picture, ICONS, wideCards } from './layout.js';
 
 // Filtri di categoria visibili in home prima di "+N more"
 const HOME_CHIPS_SHOWN = 8;
 // Griglia a colonne automatiche: card tra ~150 e ~240px, sul telefono metà schermo.
 const CARD_SIZES = '(min-width:560px) 220px, 48vw';
 /** Card quadrata di un gioco (home, categorie, correlati, 404). */
-export function gameCard(game, { lazy = true, sizes = CARD_SIZES, filterable = false } = {}) {
+// Card rettangolare: da 1100px usa la copertina (640/1280px, più nitida nel rettangolo grande);
+// sotto resta l'immagine quadrata 512px.
+const WIDE_MEDIA = '(min-width:1100px)';
+const WIDE_SIZES = '360px';
+function cardPicture(game, { sizes, lazy, wide }) {
+  const alt = T.cardAlt(game.title);
+  if (!wide || !game.images.cover) return picture(game.images.preview, { alt, sizes, width: 512, height: 512, lazy });
+  const srcset = obj => Object.entries(obj || {}).map(([w, url]) => `${url} ${w}w`).join(', ');
+  const cov = game.images.cover, pre = game.images.preview;
+  const widths = Object.keys(pre.webp).map(Number).sort((a, b) => a - b);
+  return '<picture>'
+    + (Object.keys(cov.avif || {}).length ? `<source media="${WIDE_MEDIA}" type="image/avif" srcset="${srcset(cov.avif)}" sizes="${WIDE_SIZES}">` : '')
+    + `<source media="${WIDE_MEDIA}" type="image/webp" srcset="${srcset(cov.webp)}" sizes="${WIDE_SIZES}">`
+    + (Object.keys(pre.avif || {}).length ? `<source type="image/avif" srcset="${srcset(pre.avif)}" sizes="${sizes}">` : '')
+    + `<img src="${pre.webp[widths[widths.length - 1]]}" srcset="${srcset(pre.webp)}" sizes="${sizes}" alt="${esc(alt)}" width="512" height="512"${lazy ? ' loading="lazy" decoding="async"' : ''}></picture>`;
+}
+
+export function gameCard(game, { lazy = true, sizes = CARD_SIZES, filterable = false, wide = false } = {}) {
   const badges = [
     game.draft ? `<span class="badge badge--draft">${esc(T.badgeDraft)}</span>` : '',
     game.isNew ? `<span class="badge">${esc(T.badgeNew)}</span>` : '',
@@ -19,7 +36,7 @@ export function gameCard(game, { lazy = true, sizes = CARD_SIZES, filterable = f
     : '';
   return `<a href="/${game.slug}/" class="game-card"${data}>
       <div class="game-card__media">
-        ${picture(game.images.preview, { alt: T.cardAlt(game.title), sizes, width: 512, height: 512, lazy })}
+        ${cardPicture(game, { sizes, lazy, wide })}
         <span class="game-card__shade"></span>
         ${badges ? `<span class="game-card__badges">${badges}</span>` : ''}
       </div>
@@ -52,7 +69,7 @@ export function renderHome(site, games) {
       </div>
       ${games.length ? `<div class="category-row" id="category-row" role="group" aria-label="${esc(T.filterLabel)}">${chips}</div>` : ''}
       <div class="grid" id="grid">
-        ${games.map((g, i) => gameCard(g, { lazy: i > 11, filterable: true })).join('')}
+        ${games.map((g, i) => gameCard(g, { lazy: i > 11, filterable: true, wide: wideCards(site) })).join('')}
         ${games.length
     ? `<div class="no-results" id="no-results" hidden><strong>${esc(T.noResults)}</strong>${esc(T.tryAnother)}</div>`
     : `<div class="no-results"><strong>${esc(T.emptyTitle)}</strong>${esc(T.emptyText)}</div>`}

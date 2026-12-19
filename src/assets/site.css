@@ -91,6 +91,8 @@ main{margin-top:var(--header-h)}
 .grid{--card-min:148px;display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--card-min),1fr));gap:18px 12px}
 @media(min-width:560px){.grid{--card-min:164px;gap:24px 16px}}
 @media(min-width:1100px){.grid{--card-min:178px;gap:28px 18px}}
+/* Card a rettangolo sugli schermi grandi (site.config.js → cards.largeScreens: 'wide'); non per i "giochi correlati" */
+@media(min-width:1100px){[data-cards="wide"] .grid:not(.grid--related){--card-min:250px;gap:28px 20px}[data-cards="wide"] .grid:not(.grid--related) .game-card__media{aspect-ratio:var(--card-ratio,16 / 9)}[data-cards="wide"] .grid:not(.grid--related) .game-card__name{font-size:16px}}
 .game-card{min-width:0;text-decoration:none;color:inherit;display:block;outline:none}
 .game-card[hidden]{display:none}
 .game-card__media{aspect-ratio:1;position:relative;overflow:hidden;border-radius:16px;background:var(--bg-card)}

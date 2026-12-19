@@ -64,6 +64,11 @@ function googleTags(site) {
 }
 
 /** Pagina HTML completa. */
+// Card a rettangolo sugli schermi grandi (site.config.js → cards.largeScreens = 'wide')
+export function wideCards(site) {
+  return !!(site.config.cards && site.config.cards.largeScreens === 'wide');
+}
+
 export function layout(site, p) {
   const canonical = abs(site, p.path);
   const og = p.ogImage;
@@ -106,7 +111,7 @@ export function layout(site, p) {
   <meta name="twitter:image" content="${esc(abs(site, og.url))}">
   ${jsonLd}${googleTags(site)}
 </head>
-<body>
+<body${wideCards(site) ? ` data-cards="wide" style="--card-ratio:${esc((site.config.cards.wideRatio || '16/9').replace('/', ' / '))}"` : ''}>
 <a class="skip-link" href="#main">${esc(T.skipToContent)}</a>
 ${p.body}
 </body>
