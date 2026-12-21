@@ -12,7 +12,7 @@ export default {
   previewUrl: 'https://preview.pewplay.pages.dev',     // sito di anteprima (branch preview)
   themeColor: '#6C5CE7',
   contactEmail: 'contact@pewplay.com',
-  termsUpdated: '2026-10-23', // data dell'ultima revisione delle condizioni d'uso
+  termsUpdated: '2026-12-21', // data dell'ultima revisione delle condizioni d'uso
 
   // Testi principali (home, link condivisi, manifest)
   tagline: 'Free Online Games',
@@ -41,6 +41,7 @@ export default {
   privacy: {
     controllerName: 'Alessandro Masone', // persona/azienda che gestisce il sito
     controllerAddress: '',          // indirizzo (consigliato)
+    country: 'Italy',               // paese del gestore: legge applicabile nelle condizioni d'uso
     updated: '2026-12-21',          // data ultima revisione della policy
   },
 
