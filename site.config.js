@@ -39,9 +39,9 @@ export default {
 
   // Privacy policy
   privacy: {
-    controllerName: 'PewPlay',      // persona/azienda che gestisce il sito
+    controllerName: 'Alessandro Masone', // persona/azienda che gestisce il sito
     controllerAddress: '',          // indirizzo (consigliato)
-    updated: '2026-09-26',          // data ultima revisione della policy
+    updated: '2026-12-21',          // data ultima revisione della policy
   },
 
   // Aspetto delle card dei giochi su schermi grandi (computer, da 1100px di larghezza in su).
