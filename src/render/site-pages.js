@@ -39,7 +39,7 @@ export function renderAbout(site) {
     description: `${site.config.name} makes and publishes free games that you play in your browser, with no downloads and no sign-ups.`,
     html: `
       <h2>What is ${name}?</h2>
-      <p>${name} is a website of ${count}${cats.length ? ` in ${cats.length} categories` : ''}. You can play every game directly in your web browser, on a computer, a tablet or a phone, without downloading anything or creating an account.</p>
+      <p>${name} is a website of ${count}${cats.length ? ` in ${cats.length} ${cats.length === 1 ? 'category' : 'categories'}` : ''}. You can play every game directly in your web browser, on a computer, a tablet or a phone, without downloading anything or creating an account.</p>
       <h2>We make our own games</h2>
       <p>Every game on ${name} is made by the ${name} team. We design each game, write its code, prepare its artwork and test it on different devices before it goes online. Games are not copied from other portals: they are built for this website and updated over time, when we fix problems or add improvements.${github ? ` The source code of every game is published on <a href="${github}" rel="noopener">GitHub</a>, so anyone can see how it works.` : ''}</p>
       <h2>How game pages work</h2>
