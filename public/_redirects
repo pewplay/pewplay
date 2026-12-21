@@ -12,3 +12,12 @@
 # Vecchi percorsi internal indicizzati da Google (404 in Search Console 16/12/2026): rimanda alla pagina del gioco
 /:game/internal.html /:game/ 301
 /:game/internal /:game/ 301
+
+
+/stacker-arcade-game /stacker/ 301
+/stacker-arcade-game/* /stacker/ 301
+/duck-duck-clicker /click-game/ 301
+/duck-duck-clicker/* /click-game/ 301
+/2048-ai /2048-with-ai/ 301
+/2048-ai/* /2048-with-ai/ 301
+/terms /terms-of-service/ 301
