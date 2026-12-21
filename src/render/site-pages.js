@@ -26,21 +26,28 @@ function renderSitePage(site, { path, title, kicker, heading, description, html,
 
 export function renderAbout(site) {
   const name = esc(site.config.name);
+  // Le categorie contengono ogni gioco una volta sola: la somma è il totale dei giochi.
+  const games = { length: (site.categories || []).reduce((n, c) => n + c.games.length, 0) };
+  const cats = site.categories || [];
+  const github = site.config.github?.org ? `https://github.com/${encodeURIComponent(site.config.github.org)}` : '';
+  const count = games.length ? `${games.length} free browser games` : 'free browser games';
   return renderSitePage(site, {
     path: '/about/',
     title: `About ${site.config.name}`,
     kicker: 'About',
     heading: `About ${name}`,
-    description: `Learn about ${site.config.name}, a place to discover and play free browser games.`,
+    description: `${site.config.name} makes and publishes free games that you play in your browser, with no downloads and no sign-ups.`,
     html: `
       <h2>What is ${name}?</h2>
-      <p>${name} is a browser-games website built to make discovering and playing games simple. Browse the available games, explore categories, and start playing in your browser without creating an account or downloading a separate app.</p>
-      <h2>Finding and playing games</h2>
-      <p>Game pages provide information to help you choose what to play. The available controls, features, and device compatibility can vary from one game to another.</p>
-      <h2>Game creators and content</h2>
-      <p>Games may be created by independent developers and their content may be subject to the rights and notices of their respective creators or owners. Please contact us if you have a question about content published on this site.</p>
+      <p>${name} is a website of ${count}${cats.length ? ` in ${cats.length} categories` : ''}. You can play every game directly in your web browser, on a computer, a tablet or a phone, without downloading anything or creating an account.</p>
+      <h2>We make our own games</h2>
+      <p>Every game on ${name} is made by the ${name} team. We design each game, write its code, prepare its artwork and test it on different devices before it goes online. Games are not copied from other portals: they are built for this website and updated over time, when we fix problems or add improvements.${github ? ` The source code of every game is published on <a href="${github}" rel="noopener">GitHub</a>, so anyone can see how it works.` : ''}</p>
+      <h2>How game pages work</h2>
+      <p>Each game has its own page with a short description, step-by-step instructions on how to play, the controls for keyboard, mouse and touch screens, tips to improve and answers to common questions. The game itself loads only when you press Play, so pages open quickly even on slow connections.</p>
+      <h2>Free and safe to play</h2>
+      <p>All games are free. ${name} is supported by advertising, which is shown according to our <a href="/privacy-policy/">Privacy &amp; Cookie Policy</a>. Games do not ask for an account or personal data, and there is no chat.</p>
       <h2>Get in touch</h2>
-      <p>For questions, feedback, or content-related requests, visit our <a href="/contact/">Contact page</a> or email <a href="mailto:${esc(site.config.contactEmail)}">${esc(site.config.contactEmail)}</a>.</p>`,
+      <p>For questions, feedback, bug reports or content-related requests, visit our <a href="/contact/">Contact page</a> or email <a href="mailto:${esc(site.config.contactEmail)}">${esc(site.config.contactEmail)}</a>.</p>`,
   });
 }
 

@@ -91,7 +91,6 @@ export function renderGame(site, game, related) {
           ${picture(game.images.preview, { alt: '', sizes: '112px', width: 512, height: 512, lazy: false, className: 'facade__icon' })}
           <p class="facade__title">${esc(name)}</p>
           <button type="button" class="play-btn" id="play-btn">${ICONS.play}<span>${esc(T.playNow)}</span></button>
-          <noscript><a class="play-btn" href="${playUrl}">${esc(T.playNow)}</a></noscript>
         </div>
         <div class="facade__loading" aria-live="polite"><div class="spinner"></div><span>${esc(T.loading)}</span></div>
       </div>

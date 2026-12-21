@@ -44,6 +44,26 @@ export function gameCard(game, { lazy = true, sizes = CARD_SIZES, filterable = f
     </a>`;
 }
 
+/**
+ * Testo in fondo alla home: chi siamo, come funzionano i giochi, link alle categorie.
+ * I numeri (giochi, categorie) vengono dai dati, così il testo resta sempre vero.
+ */
+function homeAbout(site, games, categories) {
+  if (!games.length) return '';
+  const name = esc(site.config.name);
+  const github = site.config.github?.org ? `https://github.com/${encodeURIComponent(site.config.github.org)}` : '';
+  const catLinks = categories.map(cat => `<a href="/${cat.slug}/">${esc(cat.label || cat.name)}</a>`).join(', ');
+  const multi = (site.collections || [])[0];
+  return `<section class="home-about" aria-labelledby="home-about-h">
+      <h2 id="home-about-h">${esc(T.homeAboutTitle(site.config.name))}</h2>
+      <p>${name} is a collection of ${games.length} free games that you play directly in your web browser. There is nothing to download or install and no account to create: open a game, press Play and you are in. Every game works on computers, tablets and phones, with keyboard, mouse or touch controls.</p>
+      <p>All the games on ${name} are made by the ${name} team. We design and build each one ourselves, test it on different devices and keep improving it after release${github ? `, and the source code of every game is public on <a href="${github}" rel="noopener">GitHub</a>` : ''}. New games are added regularly and are marked with a <strong>New</strong> badge.</p>
+      <p>Every game has its own page that explains how to play, which controls to use, a few tips to get better and answers to common questions, so you know what to expect before you start.${multi ? ` Some games can be played with friends: you will find them in <a href="/${multi.slug}/">${esc(multi.label)}</a>.` : ''}</p>
+      ${catLinks ? `<p>Browse by category: ${catLinks}.</p>` : ''}
+      <p><a href="/about/">${esc(T.homeAboutMore)}</a></p>
+    </section>`;
+}
+
 export function renderHome(site, games) {
   const c = site.config;
   const categories = site.categories || [];
@@ -75,6 +95,7 @@ export function renderHome(site, games) {
     : `<div class="no-results"><strong>${esc(T.emptyTitle)}</strong>${esc(T.emptyText)}</div>`}
       </div>
     </section>
+    ${homeAbout(site, games, categories)}
   </main>
   ${footer(site)}`;
 

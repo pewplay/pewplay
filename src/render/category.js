@@ -7,6 +7,20 @@ import { layout, header, footer, previewBar, breadcrumb, breadcrumbLd, abs, pict
 const OTHER_CATEGORIES_SHOWN = 12;
 import { gameCard } from './home.js';
 
+/**
+ * Testo sotto la griglia di una categoria: spiega il genere (strings.js → CATEGORY_INFO.guide)
+ * e consiglia da quali giochi partire, presi dalla categoria stessa (sempre aggiornati).
+ */
+function categoryGuide(cat) {
+  if (!cat.guide || !cat.guide.length) return '';
+  const picks = cat.games.slice(0, 6);
+  return `<section class="page-guide" aria-labelledby="guide-h">
+        <h2 id="guide-h">${esc(T.categoryGuideTitle(cat.label))}</h2>
+        ${cat.guide.map(p => `<p>${esc(p)}</p>`).join('')}
+        ${picks.length > 1 ? `<h3>${esc(T.categoryPicks)}</h3><ul class="guide-picks">${picks.map(g => `<li><a href="/${g.slug}/">${esc(g.title)}</a>${g.description ? ` — ${esc(g.description)}` : ''}</li>`).join('')}</ul>` : ''}
+      </section>`;
+}
+
 export function renderCategory(site, cat) {
   const c = site.config;
   const url = `/${cat.slug}/`;
@@ -26,6 +40,7 @@ export function renderCategory(site, cat) {
         <p class="page-count">${esc(T.gamesCount(cat.games.length))}</p>
       </header>
       <div class="grid">${cat.games.map((g, i) => gameCard(g, { lazy: i > 9, wide: wideCards(site) })).join('')}</div>
+      ${categoryGuide(cat)}
       ${others.length ? `<nav class="other-cats" aria-label="${esc(T.categoriesLabel)}"><h2>${esc(T.otherCategories)}</h2><div class="pill-row">${others.slice(0, OTHER_CATEGORIES_SHOWN).map(o => `<a class="pill" href="/${o.slug}/">${esc(o.label)} <span>${o.games.length}</span></a>`).join('')}<a class="pill pill--all" href="/categories/">${esc(T.allCategories)} ${ICONS.arrow}</a></div></nav>` : ''}
     </div>
   </main>
