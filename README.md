@@ -123,6 +123,7 @@ Tutti i campi sono facoltativi (tranne che serve un `title` sensato). Il riferim
 | Campo | Cosa fa |
 |---|---|
 | `title`, `description` | titolo e descrizione (pagina, Google, link condivisi) |
+| `seoTitle` | titolo su Google, massimo 50 caratteri (facoltativo: se manca è automatico) |
 | `about` | sezione "About": testo lungo, il più importante per Google |
 | `howToPlay`, `controls`, `tips` | sezioni della pagina e finestra **?** nella barra del gioco |
 | `faq` | domande e risposte (anche come dati strutturati FAQPage) |

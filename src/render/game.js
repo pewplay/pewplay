@@ -36,16 +36,16 @@ export function renderGame(site, game, related) {
 
   const sections = [];
   if (game.about) sections.push(`<section class="game-section" aria-labelledby="about-h"><h2 id="about-h">${esc(T.about(name))}</h2>${paragraphs(game.about)}</section>`);
-  if (game.howToPlay) sections.push(`<section class="game-section" aria-labelledby="how-h"><h2 id="how-h">${esc(T.howToPlay)}</h2>${paragraphs(game.howToPlay)}</section>`);
-  if (game.controls.length) sections.push(`<section class="game-section" aria-labelledby="ctrl-h"><h2 id="ctrl-h">${esc(T.controls)}</h2>${controlsList(game.controls)}</section>`);
-  if (game.tips.length) sections.push(`<section class="game-section" aria-labelledby="tips-h"><h2 id="tips-h">${esc(T.tips)}</h2><ul class="tips">${game.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></section>`);
+  if (game.howToPlay) sections.push(`<section class="game-section" aria-labelledby="how-h"><h2 id="how-h">${esc(T.howToPlayTitle(name))}</h2>${paragraphs(game.howToPlay)}</section>`);
+  if (game.controls.length) sections.push(`<section class="game-section" aria-labelledby="ctrl-h"><h2 id="ctrl-h">${esc(T.controlsTitle(name))}</h2>${controlsList(game.controls)}</section>`);
+  if (game.tips.length) sections.push(`<section class="game-section" aria-labelledby="tips-h"><h2 id="tips-h">${esc(T.tipsTitle(name))}</h2><ul class="tips">${game.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul></section>`);
   if (shots.length) {
     sections.push(`<section class="game-section" aria-labelledby="shots-h"><h2 id="shots-h">${esc(T.screenshots)}</h2>
       <ul class="shots">${shots.map((s, i) => `<li><button type="button" class="shot" data-full="${s.full}" data-index="${i}" aria-label="${esc(T.screenshotAlt(name, i + 1, shots.length))}">
         <img src="${s.thumb}" alt="${esc(T.screenshotAlt(name, i + 1, shots.length))}" width="480" height="270" loading="lazy" decoding="async"></button></li>`).join('')}</ul></section>`);
   }
   if (game.faq.length) {
-    sections.push(`<section class="game-section" aria-labelledby="faq-h"><h2 id="faq-h">${esc(T.faq)}</h2>
+    sections.push(`<section class="game-section" aria-labelledby="faq-h"><h2 id="faq-h">${esc(T.faqTitle(name))}</h2>
       <div class="faq">${game.faq.map(f => `<details><summary>${esc(f.question)}</summary>${paragraphs(f.answer)}</details>`).join('')}</div></section>`);
   }
 
@@ -153,7 +153,8 @@ export function renderGame(site, game, related) {
   const coverSet = game.images.cover.avif;
   return layout(site, {
     path: url,
-    title: `${T.pageTitle(name, game.category)} | ${c.name}`,
+    // "seoTitle" (facoltativo in game.json) = titolo su Google; senza, si usa quello automatico
+    title: `${game.seoTitle || T.pageTitle(name, game.category)} | ${c.name}`,
     ogTitle: `${name} – Play Free Online | ${c.name}`,
     description,
     author: game.author,
