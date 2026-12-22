@@ -53,9 +53,9 @@ function content(v) {
       <h2>10. Your privacy rights</h2>
       <p>Depending on where you live, you may have rights over your personal data. Under the GDPR these include access, rectification, erasure, restriction, objection, portability and withdrawal of consent, plus the right to lodge a complaint with your data-protection authority.</p>
       <p>For requests about data controlled directly by ${v.name}, contact ${mail}. For data controlled independently by Google or another provider, you may need to use that provider's privacy controls.</p>
-      <h2>11. Changes to this policy</h2>
+      <h2>11. Children and parental supervision</h2> <p>PewPlay is a general-audience website. Children should use the site with the permission and supervision of a parent or guardian. We do not knowingly collect personal information from children. If you believe a child has provided personal information through this site, contact us at contact@pewplay.com and we will delete it.</p> <h2>12. Changes to this policy</h2>
       <p>We may update this policy when the website, the services we use or legal requirements change. The date at the top shows the latest revision.</p>
-      <h2>12. Contact</h2>
+      <h2>13. Contact</h2>
       <p>Privacy questions can be sent to ${mail}.</p>`,
   };
 }
