@@ -141,7 +141,7 @@ export const CATEGORY_INFO = {
   },
   Puzzle: {
     label: 'Puzzle Games',
-    intro: 'Train your brain with free puzzle games: numbers, logic, memory and more. Every puzzle runs in your browser, saves nothing to your device and is ready in a click.',
+    intro: 'Train your brain with free puzzle games: numbers, logic, memory and more. Every puzzle runs in your browser and is ready in a click. Scores, settings and progress may be saved in your browser, so you can pick up where you left off. No account is needed.',
     guide: [
       'Puzzle games reward patience more than speed. You will find logic puzzles, sliding and tile puzzles, picture puzzles, sorting and matching games and memory challenges, from relaxing to really tricky.',
       'Most puzzles have several levels that slowly get harder, and you can usually retry a level as many times as you like. Each game page explains the rules and shares strategies for the hardest situations.',
