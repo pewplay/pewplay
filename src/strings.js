@@ -38,6 +38,11 @@ export const T = {
   help: 'How to play',
   close: 'Close',
   about: name => `About ${name}`,
+  // Titoli delle sezioni della pagina, con il nome del gioco
+  howToPlayTitle: name => `How to play ${name}`,
+  controlsTitle: name => `${name} controls`,
+  tipsTitle: name => `${name} tips`,
+  faqTitle: name => `${name} FAQ`,
   howToPlay: 'How to play',
   controls: 'Controls',
   tips: 'Tips',

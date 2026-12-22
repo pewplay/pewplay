@@ -9,7 +9,7 @@ import { CATEGORIES, normalizeCategory, categorySlug } from './strings.js';
 export const PLAY_MODES = ['SinglePlayer', 'MultiPlayer', 'Both'];
 export const ORIENTATIONS = ['any', 'landscape', 'portrait'];
 const KNOWN_KEYS = new Set([
-  '$schema', 'title', 'description', 'about', 'howToPlay', 'controls', 'tips', 'faq',
+  '$schema', 'title', 'seoTitle', 'description', 'about', 'howToPlay', 'controls', 'tips', 'faq',
   'category', 'tags', 'author', 'playMode', 'orientation', 'cover', 'screenshots',
   'featured', 'added', 'draft', 'exclude',
 ]);
@@ -42,7 +42,7 @@ export function validateGameJson(raw) {
   }
   // Testi in più lingue (formato vecchio { "en": "...", "it": "..." }): il sito è solo in inglese
   const multiLang = v => isObj(v) && typeof v.en === 'string';
-  for (const key of ['title', 'description', 'about', 'howToPlay', 'category', 'author', 'cover']) {
+  for (const key of ['title', 'seoTitle', 'description', 'about', 'howToPlay', 'category', 'author', 'cover']) {
     if (raw[key] === undefined || typeof raw[key] === 'string') continue;
     if (multiLang(raw[key])) {
       errors.push(`"${key}" è nel formato vecchio con più lingue: il sito è solo in inglese, scrivi "${key}": ${JSON.stringify(raw[key].en).slice(0, 60)}${raw[key].en.length > 55 ? '…"' : ''}`);
@@ -54,6 +54,9 @@ export function validateGameJson(raw) {
   if (raw.description === undefined || raw.description === '') warnings.push('manca "description": importante per Google e per i link condivisi');
   else if (typeof raw.description === 'string' && (raw.description.length < 50 || raw.description.length > 170)) {
     warnings.push(`"description" dovrebbe essere lunga 50–160 caratteri (ora ${raw.description.length})`);
+  }
+  if (typeof raw.seoTitle === 'string' && raw.seoTitle.trim().length > 50) {
+    warnings.push(`"seoTitle" dovrebbe stare entro 50 caratteri (ora ${raw.seoTitle.trim().length}): Google taglia i titoli lunghi`);
   }
   if (typeof raw.category === 'string' && raw.category.trim()) {
     const cat = normalizeCategory(raw.category);
@@ -122,6 +125,7 @@ export function normalizeGame(raw, { slug, repoDescription = '' }) {
   return {
     slug,
     title: str(c.title) || prettifySlug(slug),
+    seoTitle: str(c.seoTitle),
     description: str(c.description) || str(repoDescription),
     about: str(c.about),
     howToPlay: str(c.howToPlay),

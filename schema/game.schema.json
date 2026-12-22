@@ -12,6 +12,10 @@
       "type": "string",
       "description": "Game name (20–50 characters is ideal)."
     },
+    "seoTitle": {
+      "type": "string",
+      "description": "Page title for Google (30–50 characters, starts with the game name; \" | PewPlay\" is added by the site). Default: automatic title."
+    },
     "description": {
       "type": "string",
       "description": "Short description for Google and shared links (50–160 characters)."
