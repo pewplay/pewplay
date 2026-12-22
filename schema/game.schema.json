@@ -132,7 +132,7 @@
     "cover": {
       "type": "string",
       "pattern": "\\.(png|jpe?g|webp)$",
-      "description": "Square cover artwork (recommended 1280×1280, whole subject centred, no text; preview.png is the same artwork at 512×512). Default: cover.png in the repo root. Used for the Play screen, featured games and shared links."
+      "description": "16:9 cover artwork (recommended 1920×1080, main subject inside the central square, centre kept free for the site icon and button, no text; preview.png is the 512×512 central crop). Default: cover.png in the repo root. Used for the Play screen, featured games and shared links."
     },
     "screenshots": {
       "type": "array",
