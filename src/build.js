@@ -185,7 +185,7 @@ async function main() {
   if (fs.existsSync(publicDir)) {
     for (const f of fs.readdirSync(publicDir)) fs.cpSync(path.join(publicDir, f), path.join(opt.outDir, f), { recursive: true });
   }
-  for (const needed of ['favicon.ico', 'favicon-32x32.png', 'og-image.png']) {
+  for (const needed of ['favicon.ico', 'favicon-96x96.png', 'og-image.png']) {
     if (!fs.existsSync(path.join(opt.outDir, needed))) warn(`public/${needed} mancante`, 'il sito funziona, ma l\'icona o l\'immagine social non verrà mostrata');
   }
 

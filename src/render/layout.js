@@ -148,8 +148,8 @@ export function header(site, { variant = 'site', gameTitle = '', gameCategory = 
   // Nella pagina del gioco il logo ha la freccia ‹ davanti (torna alla home) e niente tema/ricerca:
   // l'angolo in alto a destra del gioco resta ai suoi pulsanti (fullscreen, pausa, audio).
   const logo = variant === 'game'
-    ? `<a href="/" class="logo logo--back" aria-label="${esc(s.backHome)}" title="${esc(s.home)}">${ICONS.back}<img src="/favicon-32x32.png" alt="" width="32" height="32"><span class="logo-text">${name}</span></a>`
-    : `<a href="/" class="logo" aria-label="${name} — ${esc(s.home)}"><img src="/favicon-32x32.png" alt="" width="32" height="32"><span class="logo-text">${name}</span></a>`;
+    ? `<a href="/" class="logo logo--back" aria-label="${esc(s.backHome)}" title="${esc(s.home)}">${ICONS.back}<img src="/favicon-96x96.png" alt="" width="32" height="32"><span class="logo-text">${name}</span></a>`
+    : `<a href="/" class="logo" aria-label="${name} — ${esc(s.home)}"><img src="/favicon-96x96.png" alt="" width="32" height="32"><span class="logo-text">${name}</span></a>`;
   const gameParts = variant === 'game'
     ? `<span class="header-sep" aria-hidden="true"></span>
         <span class="header-game-title">${esc(gameTitle)}</span>${gameCategory ? `<span class="header-game-cat">${esc(gameCategory)}</span>` : ''}
@@ -186,7 +186,7 @@ export function footer(site) {
   return `<footer class="footer">
     <div class="footer__inner">
       <div class="footer__left">
-        <div class="footer__brand"><img src="/favicon-32x32.png" alt="" width="30" height="30"><span>${esc(c.name)}</span></div>
+        <div class="footer__brand"><img src="/favicon-96x96.png" alt="" width="30" height="30"><span>${esc(c.name)}</span></div>
         <div class="footer__copy">${s.footerText}</div>
       </div>
       <div class="footer__right">
