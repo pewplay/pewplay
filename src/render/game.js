@@ -121,7 +121,7 @@ export function renderGame(site, game, related) {
   const images = [game.images.cover.webp[1280], game.images.preview.webp[512], game.images.og].map(u => abs(site, u));
   const videoGame = {
     '@context': 'https://schema.org',
-    '@type': 'VideoGame',
+    '@type': ['VideoGame', 'WebApplication'], // Google non mostra risultati avanzati per il solo VideoGame
     name,
     description,
     url: abs(site, url),
@@ -130,14 +130,19 @@ export function renderGame(site, game, related) {
     playMode: game.playMode === 'Both' ? ['SinglePlayer', 'MultiPlayer'] : game.playMode,
     gamePlatform: ['Web browser', 'Desktop', 'Mobile', 'Tablet'],
     operatingSystem: 'Any',
-    applicationCategory: 'Game',
+    applicationCategory: 'GameApplication',
     inLanguage: 'en',
     isAccessibleForFree: true,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock' },
     publisher: { '@type': 'Organization', name: c.name, url: `${site.baseUrl}/` },
   };
   if (shots.length) videoGame.screenshot = shots.map(s => ({ '@type': 'ImageObject', url: abs(site, s.full), width: s.width, height: s.height }));
-  if (game.author) videoGame.author = { '@type': 'Person', name: game.author };
+  if (game.author) {
+    // "PewPlay" è il sito, non una persona
+    videoGame.author = game.author === c.name
+      ? { '@type': 'Organization', name: c.name, url: `${site.baseUrl}/` }
+      : { '@type': 'Person', name: game.author };
+  }
   if (game.tags.length) videoGame.keywords = game.tags.join(', ');
   if (game.updatedAt) videoGame.dateModified = game.updatedAt;
   if (game.added) videoGame.datePublished = game.added;

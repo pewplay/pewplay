@@ -216,6 +216,7 @@
       var down = isDown();
       barToggle.classList.toggle('is-up', down);
       label.textContent = barToggle.getAttribute(down ? 'data-up' : 'data-down');
+      barToggle.setAttribute('aria-label', label.textContent);
     };
     barToggle.addEventListener('click', function (e) {
       e.preventDefault();

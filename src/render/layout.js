@@ -36,10 +36,31 @@ export function picture(set, { alt = '', sizes = '100vw', width, height, lazy = 
   return `<picture>${avif}<img src="${fallback}" srcset="${srcset(set.webp)}" sizes="${sizes}" alt="${esc(alt)}" width="${width}" height="${height}"${className ? ` class="${className}"` : ''}${lazy ? ' loading="lazy" decoding="async"' : ''}${priority ? ' fetchpriority="high"' : ''}></picture>`;
 }
 
+// Paesi in cui serve il consenso: Spazio economico europeo, Regno Unito e Svizzera.
+const CONSENT_REGIONS = [
+  'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU',
+  'MT', 'NL', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH',
+];
+
 function googleTags(site) {
   if (site.isPreview) return '';
   const { adsensePublisherId, gaMeasurementId } = site.config;
   let out = '';
+  if (adsensePublisherId || gaMeasurementId) {
+    // Consenso predefinito "negato" nei Paesi qui sopra: deve stare PRIMA di ogni tag Google.
+    // Lo aggiorna il messaggio di AdSense, se in Privacy e messaggi → Normative europee → Impostazioni
+    // la modalità di consenso è attiva per pubblicità e analisi.
+    const consent = {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      wait_for_update: 500,
+      region: CONSENT_REGIONS,
+    };
+    out += `
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',${JSON.stringify(consent)});</script>`;
+  }
   if (adsensePublisherId) {
     const publisher = adsensePublisherId.replace(/^ca-/, '');
     const client = `ca-${publisher}`;
@@ -58,7 +79,7 @@ function googleTags(site) {
   if (gaMeasurementId) {
     out += `
   <script async src="https://www.googletagmanager.com/gtag/js?id=${esc(gaMeasurementId)}"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config',${JSON.stringify(gaMeasurementId)});</script>`;
+  <script>gtag('js',new Date());gtag('config',${JSON.stringify(gaMeasurementId)});</script>`;
   }
   return out;
 }
@@ -133,9 +154,9 @@ export function header(site, { variant = 'site', gameTitle = '', gameCategory = 
     ? `<span class="header-sep" aria-hidden="true"></span>
         <span class="header-game-title">${esc(gameTitle)}</span>${gameCategory ? `<span class="header-game-cat">${esc(gameCategory)}</span>` : ''}
         <span class="header-actions">
-          ${hasHelp ? `<button class="bar-btn" type="button" id="help-btn" aria-haspopup="dialog" aria-controls="help-dialog">${ICONS.help}<span>${esc(s.help)}</span></button>` : ''}
-          <button class="bar-btn" type="button" id="share-btn" data-copied="${esc(s.linkCopied)}">${ICONS.share}<span>${esc(s.share)}</span></button>
-          <a class="bar-btn bar-more" id="bar-toggle" href="#game-info" data-down="${esc(s.moreInfo)}" data-up="${esc(s.backToGame)}"><span>${esc(s.moreInfo)}</span>${ICONS.down}</a>
+          ${hasHelp ? `<button class="bar-btn" type="button" id="help-btn" aria-label="${esc(s.help)}" aria-haspopup="dialog" aria-controls="help-dialog">${ICONS.help}<span>${esc(s.help)}</span></button>` : ''}
+          <button class="bar-btn" type="button" id="share-btn" aria-label="${esc(s.share)}" data-copied="${esc(s.linkCopied)}">${ICONS.share}<span>${esc(s.share)}</span></button>
+          <a class="bar-btn bar-more" id="bar-toggle" href="#game-info" aria-label="${esc(s.moreInfo)}" data-down="${esc(s.moreInfo)}" data-up="${esc(s.backToGame)}"><span>${esc(s.moreInfo)}</span>${ICONS.down}</a>
         </span>`
     : '';
   const search = variant === 'game' ? '' : `<form class="search-box" role="search" action="/" method="get"${liveSearch ? ' onsubmit="return false"' : ''}>

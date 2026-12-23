@@ -228,8 +228,9 @@ async function main() {
     writeFile(path.join(opt.outDir, cat.slug, 'index.html'), renderCategory(site, cat));
   }
   if (site.categories.length) writeFile(path.join(opt.outDir, 'categories', 'index.html'), renderAllCategories(site));
+  const related = relatedGames(games, config.build.relatedGames);
   for (const game of games) {
-    writeFile(path.join(opt.outDir, game.slug, 'index.html'), renderGame(site, game, relatedFor(game, games, config.build.relatedGames)));
+    writeFile(path.join(opt.outDir, game.slug, 'index.html'), renderGame(site, game, related.get(game.slug)));
   }
   // Vecchi indirizzi con le maiuscole (es. /Pac-Man/) → redirect al nuovo in minuscolo.
   // Su un disco che non distingue maiuscole/minuscole (Windows, macOS) la cartella sarebbe
@@ -396,11 +397,43 @@ function installFont(outDir) {
   return { url, css };
 }
 
-/** Giochi correlati: prima la stessa categoria, poi gli altri. Ordine stabile tra una build e l'altra. */
-function relatedFor(game, games, count) {
-  const others = games.filter(g => g.slug !== game.slug);
-  const score = g => (g.category === game.category ? 0 : 1) + stableRandom(game.slug + g.slug);
-  return others.sort((a, b) => score(a) - score(b)).slice(0, count);
+/**
+ * Giochi correlati a ogni gioco: Map slug → lista di giochi.
+ * Contano i tag in comune (più un tag è raro, più pesa) e la stessa categoria; a parità di punteggio
+ * decide un valore casuale ma stabile tra una build e l'altra.
+ * Ogni gioco compare tra i correlati di almeno un altro gioco.
+ */
+function relatedGames(games, count) {
+  const tags = new Map(games.map(g => [g.slug, new Set(g.tags.map(t => t.toLowerCase()))]));
+  const uses = new Map();
+  for (const set of tags.values()) for (const t of set) uses.set(t, (uses.get(t) || 0) + 1);
+  const score = (a, b) => {
+    let points = a.category === b.category ? 1.5 : 0;
+    for (const t of tags.get(a.slug)) if (tags.get(b.slug).has(t)) points += Math.log(games.length / uses.get(t));
+    return points;
+  };
+  const ranked = game => games.filter(g => g !== game)
+    .map(g => ({ g, points: score(game, g), tie: stableRandom(game.slug + g.slug) }))
+    .sort((a, b) => b.points - a.points || a.tie - b.tie)
+    .map(x => x.g);
+
+  const related = new Map(games.map(g => [g.slug, ranked(g).slice(0, count)]));
+  const links = new Map(games.map(g => [g.slug, 0]));
+  for (const list of related.values()) for (const g of list) links.set(g.slug, links.get(g.slug) + 1);
+
+  // Gioco mai proposto: prende l'ultimo posto nella pagina più simile, senza lasciarne scoperto un altro.
+  for (const game of games.filter(g => !links.get(g.slug))) {
+    for (const host of ranked(game)) {
+      const list = related.get(host.slug);
+      const last = list[list.length - 1];
+      if (!last || links.get(last.slug) < 2) continue;
+      list[list.length - 1] = game;
+      links.set(last.slug, links.get(last.slug) - 1);
+      links.set(game.slug, 1);
+      break;
+    }
+  }
+  return related;
 }
 
 const STATUS = { ok: 'OK', draft: 'BOZZA', skipped: 'SALTATO' };
