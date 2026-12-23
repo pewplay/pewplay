@@ -55,7 +55,7 @@ export default {
   // Opzioni di build
   build: {
     concurrency: 6,     // download di giochi in parallelo
-    relatedGames: 6,    // quanti "altri giochi" mostrare sotto ogni gioco
-    newGameDays: 30,    // per quanti giorni un gioco ha il badge "New" (campo "added")
+    relatedGames: 12,    // quanti "altri giochi" mostrare sotto ogni gioco
+    newGameDays: 7,    // per quanti giorni un gioco ha il badge "New" (campo "added")
   },
 };
